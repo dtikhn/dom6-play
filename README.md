@@ -85,7 +85,7 @@ shows where things stand.
 ## Known gaps
 
 - **National guides** exist only for MA Ulm, MA Marignon and MA Asphodel, and for Hellenika's Makedon, Karanaac and
-  U. Every other nation plays without one: add guides for other nations first, following the game nations naming. 
+  U. Every other nation plays without one: add guides for nations planned for LLM play first, following the game nations naming. 
 - **Mods**: support is generic (mod data is compiled from the `.dm`), but only Hellenika has been played, with LLM
   seats as Makedon and Karanaac.
 - **Backends**: only `claude-code` (Claude models, or GLM through z.ai) has played real games. The `anthropic` API
