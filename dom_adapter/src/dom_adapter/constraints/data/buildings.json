@@ -1,0 +1,11 @@
+{
+  "_source": "game manual 3.4.4 Temples and 3.4.5 Laboratories; modding manual p48 (#templecost / #labcost default 600). Nation prices and terrain variants come from the manual's nation chapter (manual_nations.json) and the nation attributes 133/134.",
+  "defaults": {"temple": 600, "lab": 600},
+  "notes": [
+    "one temple per province; temples only in friendly provinces (manual 3.4.4)",
+    "a temple needs a sacred commander, a lab a mage, a fort anyone (manual 6.3.0.24)",
+    "labs allow research, gem transfers from the national inventory and rituals (manual 3.4.5, 8.8)",
+    "rituals can only be cast in provinces with a lab and gems come only from the lab (manual 8.5.2; user 2026-11-08: every ritual, every nation)",
+    "forging needs a lab (user 2026-11-08)"
+  ]
+}

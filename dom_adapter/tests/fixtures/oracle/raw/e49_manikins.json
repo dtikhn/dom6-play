@@ -1,0 +1,442 @@
+{
+ "23": {
+  "hosted": true,
+  "rejected": [],
+  "log": [
+   "ai_reanimate"
+  ],
+  "cd_key": [],
+  "unit_changes": {
+   "22:Longdead": 1
+  },
+  "priest_after": {
+   "province": 22,
+   "order": [
+    23,
+    0,
+    0,
+    0
+   ]
+  },
+  "messages": [
+   "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+   "An unexpected event has occured in Asphodel.\n\nThe forest has expanded unnaturally, encroaching on arable land. People have been forced to move.##EFF1190 people left\nProvince income +-3\n",
+   "An unexpected event has occured in Asphodel.\n\nLocust swarms are eating the crops and causing widespread panic.##EFFUnrest +20\nTax +-50%\n"
+  ]
+ },
+ "26": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Harpy Manikin": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     26,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  },
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Commander": 1,
+    "22:Carrion Boar": 2,
+    "22:Sagittarian Carcass": 2
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     26,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+    "An unexpected event has occured in Asphodel.\n\nA festival was held in the honor of Probe, Friend of the Dead. Everyone was celebrating and faith has increased in the province.##EFFDominion +3\n"
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "0": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Boar": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+    "An unexpected event has occured in Asphodel.\n\nThe forest has expanded unnaturally, encroaching on arable land. People have been forced to move.##EFF1190 people left\nProvince income +-3\n"
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "20": {
+  "hosted": true,
+  "rejected": [],
+  "log": [],
+  "cd_key": [],
+  "unit_changes": {},
+  "priest_after": {
+   "province": 22,
+   "order": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "messages": [
+   "In the beginning, there was Chaos.\n\nOut of Chaos rose worlds populated with multitudes of beings. Wars were fought, kings and emperors rose and fell and civilizations were built and crumbled as millennia passed. Gods, dark and strange, were worshiped in pagan temples. Still there was Chaos. The gods fought among themselves, bringing even greater ruin to those who would serve them. At last there was One, a being of great power and enlightenment, who rose above His immortal peers and cast them out of the Heavens into Oblivion. From Chaos came Order, and with Order came peace, and the creatures of the worlds flourished. The Age of Chaos had ended.",
+   "Now the Wheel has turned once again.\n\nThe Supreme God has suddenly disappeared. Prayers are left unanswered and the smoke of offerings rises in vain to the heavens. No one knows why He disappeared, but it is certain that the people of the worlds are once again left without direction, without guiding principle, without order. Now is the time for the beings of great power and ambition to try their strength. The Throne of the Heavens stands empty and only the strongest can rise to supremacy over all. Only the most powerful can ascend to take the place of He Who Came Before. This is a time of great strife and suffering. This is a time of magic unequaled. This is - The Ascension Wars!"
+  ]
+ },
+ "21": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Ghoul": 5,
+    "22:Carrion Wolf": 1,
+    "22:Carrion Horse": 1,
+    "22:Sagittarian Carcass": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     21,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "22": {
+  "hosted": true,
+  "rejected": [],
+  "log": [
+   "ai_reanimate"
+  ],
+  "cd_key": [],
+  "unit_changes": {},
+  "priest_after": {
+   "province": 22,
+   "order": [
+    22,
+    0,
+    0,
+    0
+   ]
+  },
+  "messages": [
+   "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+   "An unexpected event has occured in Asphodel.\n\nAn ancient treasure has been unearthed!##EFFGold +74\n"
+  ]
+ },
+ "24": {
+  "hosted": true,
+  "rejected": [],
+  "log": [
+   "ai_reanimate"
+  ],
+  "cd_key": [],
+  "unit_changes": {
+   "22:Carrion Wolf": 1
+  },
+  "priest_after": {
+   "province": 22,
+   "order": [
+    24,
+    0,
+    0,
+    0
+   ]
+  },
+  "messages": [
+   "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+  ]
+ },
+ "25": {
+  "hosted": true,
+  "rejected": [],
+  "log": [
+   "ai_reanimate"
+  ],
+  "cd_key": [],
+  "unit_changes": {
+   "22:Carrion Wolf": 1
+  },
+  "priest_after": {
+   "province": 22,
+   "order": [
+    25,
+    0,
+    0,
+    0
+   ]
+  },
+  "messages": [
+   "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+  ]
+ },
+ "27": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate",
+    "newunits_comlimit: 1 Satyr Manikin to no com (-1)",
+    "newunits_comlimit: 1 Manikin to no com (-1)",
+    "newunits_comlimit: 1 Satyr Manikin to no com (-1)"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Satyr Manikin": 2,
+    "22:Carrion Boar": 1,
+    "22:Carrion Behemoth": 1,
+    "22:Manikin": 1,
+    "22:Carrion Wolf": 1,
+    "22:Harpy Manikin": 1,
+    "22:Sagittarian Carcass": 3
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     27,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  },
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate",
+    "newunits_comlimit: 1 Harpy Manikin to no com (-1)",
+    "newunits_comlimit: 1 Harpy Manikin to no com (-1)"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Boar": 1,
+    "22:Carrion Horse": 3,
+    "22:Carrion Wolf": 1,
+    "22:Harpy Manikin": 2
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     27,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "28": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Commander": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     28,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  },
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Harpy Manikin": 1,
+    "22:Carrion Fury": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     28,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "29": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Wolf": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     29,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  },
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Harpy Manikin": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     29,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones."
+   ],
+   "led_by_priest": {}
+  }
+ ],
+ "30": [
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Mandragora": 1,
+    "22:Manikin": 2
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     30,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+    "Chalkodon tried to pillage Asphodel. 70 people were killed before they managed to put up defences and repel the pillagers."
+   ],
+   "led_by_priest": {}
+  },
+  {
+   "hosted": true,
+   "rejected": [],
+   "log": [
+    "ai_reanimate"
+   ],
+   "cd_key": [],
+   "unit_changes": {
+    "22:Carrion Boar": 1
+   },
+   "priest_after": {
+    "province": 22,
+    "order": [
+     30,
+     0,
+     0,
+     0
+    ]
+   },
+   "messages": [
+    "Probe, Friend of the Dead has sensed the location of 2 previously undiscovered thrones.",
+    "Chalkodon tried to pillage Asphodel. 20 people were killed before they managed to put up defences and repel the pillagers."
+   ],
+   "led_by_priest": {}
+  }
+ ]
+}

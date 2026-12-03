@@ -1,0 +1,413 @@
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: one column of reading text (story), full-width instruments (map, charts), four tabs under a sticky bar. */
+:root{
+  --bg:#e9ecea; --surface:#f7f8f6; --raise:#ffffff; --ink:#1c2226; --ink2:#55606a; --ink3:#85909a; --line:#cfd5d3;
+  --accent:#1f6f78; --accent-ink:#ffffff; --quote:#eef2ef;
+  --mar:#c8372d; --ulm:#257de0; --van:#008a17; --shi:#8a56c2; --xib:#b97c06; --ind:#b9b3a4; --unk:#d9dcd8;
+  --sea:#a9c6da; --deep:#8fb2cc; --rock:#8d8f8c; --cave:#c9c2b4; --land:#e4e0d2;
+  --river:#2f7fc0; --border:#5a6066; --good:#1f8a4c; --bad:#c0392b;
+  --pF:#d9482b; --pA:#6fa8dc; --pW:#2b6cb0; --pE:#8a6a3b; --pS:#8e7cc3; --pD:#555b61; --pN:#3c9a4a; --pG:#d36ba8; --pB:#8b1e2d; --pH:#c9a227;
+  --display:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14171a; --surface:#1b1f23; --raise:#22272c; --ink:#e6e9ea; --ink2:#a9b2b8; --ink3:#7b858c; --line:#343b41;
+  --accent:#58b8c2; --accent-ink:#0d1416; --quote:#20262a;
+  --mar:#e8554a; --ulm:#338ced; --van:#0aac23; --shi:#a584ec; --xib:#d28e05; --ind:#6f6a5e; --unk:#2c3237;
+  --sea:#2c4a60; --deep:#22394c; --rock:#3a3c3b; --cave:#4a463e; --land:#3a3a33;
+  --river:#58a6e0; --border:#9aa3a8; --good:#3fbf74; --bad:#ef6b5c;
+  --pF:#ef6a4c; --pA:#8fc0ee; --pW:#4f93dc; --pE:#b89162; --pS:#a99ae0; --pD:#9aa1a7; --pN:#5cc06a; --pG:#e58cc0; --pB:#c64a5c; --pH:#dfbf4a;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14171a; --surface:#1b1f23; --raise:#22272c; --ink:#e6e9ea; --ink2:#a9b2b8; --ink3:#7b858c; --line:#343b41;
+  --accent:#58b8c2; --accent-ink:#0d1416; --quote:#20262a;
+  --mar:#e8554a; --ulm:#338ced; --van:#0aac23; --shi:#a584ec; --xib:#d28e05; --ind:#6f6a5e; --unk:#2c3237;
+  --sea:#2c4a60; --deep:#22394c; --rock:#3a3c3b; --cave:#4a463e; --land:#3a3a33;
+  --river:#58a6e0; --border:#9aa3a8; --good:#3fbf74; --bad:#ef6b5c;
+  --pF:#ef6a4c; --pA:#8fc0ee; --pW:#4f93dc; --pE:#b89162; --pS:#a99ae0; --pD:#9aa1a7; --pN:#5cc06a; --pG:#e58cc0; --pB:#c64a5c; --pH:#dfbf4a;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body);margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{padding-block:28px 14px}
+header.top h1{font:600 2.4rem/1.1 var(--display);margin:0 0 6px;text-wrap:balance}
+header.top p{margin:0;color:var(--ink2);max-width:70ch}
+.stand{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:16px}
+.stand div{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);padding:8px 10px;border-radius:4px;min-width:0}
+.stand b{display:block;font:600 1.05rem var(--display)}
+.stand span{color:var(--ink2);font-size:.86rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-block:8px}
+nav.tabs a{padding:7px 14px;border-radius:4px;color:var(--ink2);text-decoration:none;font-weight:600}
+nav.tabs a[aria-current="page"]{background:var(--accent);color:var(--accent-ink)}
+nav.tabs a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main section.tab{padding-block:22px 60px}
+h2{font:600 1.7rem/1.2 var(--display);margin:34px 0 8px;text-wrap:balance}
+h3{font:600 1.25rem/1.25 var(--display);margin:26px 0 6px;text-wrap:balance}
+h4{font:600 1rem var(--body);margin:18px 0 4px}
+.prose{max-width:74ch}
+.prose p{margin:0 0 .9em}
+.prose ul{margin:0 0 1em;padding-left:1.2em}
+.prose li{margin-bottom:.35em}
+.eyebrow{font:600 .74rem var(--body);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+.epoch{border-top:2px solid var(--ink);margin-top:44px;padding-top:6px}
+.strip{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.86rem;color:var(--ink2);margin:6px 0 14px;font-variant-numeric:tabular-nums}
+.strip b{color:var(--ink)}
+blockquote{margin:14px 0;padding:10px 14px;background:var(--quote);border-left:3px solid var(--c,var(--ink3));max-width:74ch;border-radius:0 4px 4px 0}
+blockquote p{margin:0 0 4px;font:1rem/1.5 var(--display)}
+blockquote .orig{color:var(--ink2);font-size:.9rem;font-style:italic}
+blockquote cite{font:normal .8rem var(--body);color:var(--ink3)}
+.dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;background:var(--c);margin-right:.3em;vertical-align:baseline}
+.nat{font-weight:600;white-space:nowrap}
+.tl{font:600 .78rem var(--mono);background:var(--raise);border:1px solid var(--line);border-radius:3px;padding:0 5px;cursor:pointer;color:var(--accent);white-space:nowrap}
+.tl:hover{border-color:var(--accent)}
+.spr{display:inline-block;height:1.9em;width:calc(1.9em*var(--a,1));background:center/contain no-repeat;vertical-align:-.55em;image-rendering:pixelated}
+.spr.big{height:3.4em;width:calc(3.4em*var(--a,1))}
+.ic{display:inline-block;width:1.15em;height:1.15em;background:center/contain no-repeat;vertical-align:-.2em}
+.itm{display:inline-block;width:1.7em;height:1.7em;background:center/contain no-repeat;vertical-align:-.5em;image-rendering:pixelated}
+.note{color:var(--ink2);font-size:.88rem;max-width:80ch}
+.fail{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.fail th,.fail td{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+.fail th{font-weight:600;color:var(--ink2);white-space:nowrap}
+.scroll{overflow-x:auto}
+/* map */
+.mapbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 12px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 50px);z-index:5}
+.mapbar input[type=range]{flex:1 1 320px;min-width:180px;accent-color:var(--accent)}
+.mapbar .turn{font:600 1.5rem var(--display);min-width:5.2em}
+.mapbar button,.chips button{font:600 .85rem var(--body);background:var(--raise);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:5px 10px;cursor:pointer}
+.mapbar button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.epochs{display:flex;gap:6px;flex-wrap:wrap}
+.maps{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+.under{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px;margin-top:12px;align-items:start}
+@media (max-width:900px){.under{grid-template-columns:1fr}}
+.mapbox{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px;min-width:0}
+.mapbox h4{margin:2px 6px 4px}
+svg.map{display:block;width:100%;height:auto}
+svg.map .prov{stroke:none;cursor:pointer}
+svg.map .prov:hover{filter:brightness(1.12)}
+svg.map .b-plain{stroke:var(--border);stroke-width:.9;fill:none;opacity:.55}
+svg.map .b-edge{stroke:var(--border);stroke-width:2;fill:none}
+svg.map .b-river{stroke:var(--river);stroke-width:3.2;fill:none;stroke-linecap:round}
+svg.map .b-pass{stroke:var(--border);stroke-width:3;fill:none;stroke-dasharray:1.5 4;stroke-linecap:round}
+svg.map .b-road{stroke:var(--xib);stroke-width:2;fill:none;stroke-dasharray:5 3}
+svg.map .b-imp,svg.map .b-none{stroke:var(--ink);stroke-width:3.4;fill:none;stroke-linecap:round}
+svg.map .b-wall{stroke:var(--ink);stroke-width:1.6;fill:none;opacity:.7}
+svg.map .b-rock{stroke:none;fill:none}
+svg.map text{font:600 10px var(--body);fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--surface);stroke-width:2.2px;stroke-linejoin:round}
+svg.map text.nm{font-weight:400;font-size:7px;fill:var(--ink2);stroke-width:1.6px}
+svg.map .pill text{font-size:10px;font-weight:700;stroke:none;font-variant-numeric:tabular-nums}
+svg.map .pill text.pa{fill:var(--ink)}
+svg.map .pill text.pb{fill:#fff}
+svg.map .mk{pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem;color:var(--ink2);margin-top:10px}
+.legend i.sw{display:inline-block;width:1.1em;height:.8em;border-radius:2px;background:var(--c);margin-right:.35em;vertical-align:-.05em}
+.legend svg{vertical-align:-.25em;margin-right:.3em}
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--raise);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 24px rgba(0,0,0,.25);padding:9px 11px;font-size:.84rem;max-width:340px;line-height:1.4}
+.tip h5{margin:0 0 2px;font:600 1rem var(--display)}
+.tip .row{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.tip .sub{color:var(--ink2)}
+.tip hr{border:0;border-top:1px solid var(--line);margin:5px 0}
+.throne-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
+.throne-strip div{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:4px;padding:6px 9px;font-size:.84rem;min-width:0}
+.throne-strip b{display:block}
+/* charts */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips button .dot{margin-right:.35em}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:0}
+.card h4{margin:0}
+.card .sub{color:var(--ink2);font-size:.84rem;margin:2px 0 6px}
+svg.ch{display:block;width:100%;height:auto;overflow:visible}
+svg.ch text{font:11px var(--body);fill:var(--ink2)}
+svg.ch .grid{stroke:var(--line);stroke-width:1}
+svg.ch .axis{stroke:var(--ink3);stroke-width:1}
+svg.ch .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg.ch .lbl{font-weight:600;fill:var(--ink)}
+svg.ch .mark{stroke:var(--ink3);stroke-dasharray:3 3}
+svg.ch .band{fill:var(--ink);opacity:.035}
+.rank{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;font-size:.88rem;font-variant-numeric:tabular-nums}
+.rank .bar{height:10px;background:var(--c,var(--accent));border-radius:0 3px 3px 0;min-width:2px}
+.rank .nm{min-width:0;overflow-wrap:anywhere}
+.rank .nm small{color:var(--ink2)}
+.heat{border-collapse:collapse;font-size:.82rem;font-variant-numeric:tabular-nums}
+.heat th,.heat td{padding:3px 7px;text-align:center;border:1px solid var(--surface)}
+.heat th{font-weight:600;color:var(--ink2)}
+.heat td.h{color:var(--ink);background:color-mix(in srgb,var(--accent) calc(var(--v)*1%),var(--surface))}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.tiles div{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 10px}
+.tiles b{display:block;font:600 1.5rem var(--display);font-variant-numeric:tabular-nums}
+.tiles span{color:var(--ink2);font-size:.82rem}
+.seq{font-size:.86rem}
+.seq li{margin-bottom:5px}
+.seq b{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+{{CSS_ICONS}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="eyebrow">{{EYEBROW}}</div>
+  <h1>{{H1}}</h1>
+  <p>{{LEDE}}</p>
+  <div class="stand" id="stand"></div>
+</div></header>
+<nav class="tabs"><div class="wrap">
+  <a href="#story" data-tab="story">{{TAB_STORY}}</a>
+  <a href="#map" data-tab="map">{{TAB_MAP}}</a>
+  <a href="#marignon" data-tab="marignon">{{TAB_MAR}}</a>
+  <a href="#ulm" data-tab="ulm">{{TAB_ULM}}</a>
+</div></nav>
+<main><div class="wrap">
+<section class="tab" id="tab-story"><div class="prose">{{STORY}}</div></section>
+<section class="tab" id="tab-map" hidden>
+  <div class="mapbar">
+    <button id="play" type="button" aria-pressed="false">▶</button>
+    <span class="turn" id="turnlbl"></span>
+    <input id="slider" type="range" min="1" max="101" value="1" step="1" aria-label="{{L_TURN}}">
+    <span class="epochs" id="epochbtns"></span>
+    <span class="chips" style="margin:0"><button type="button" id="mode-o" aria-pressed="true">{{L_OWNER}}</button><button type="button" id="mode-d" aria-pressed="false">{{L_DOMINION}}</button></span>
+  </div>
+  <div class="maps">
+    <div class="mapbox"><h4>{{L_SURFACE}}</h4><svg class="map" id="map-surface"></svg></div>
+  </div>
+  <div class="legend" id="maplegend"></div>
+  <div class="under">
+    <div class="mapbox"><h4>{{L_CAVES}}</h4><svg class="map" id="map-caves"></svg><p class="note" style="margin:6px">{{L_CAVES_NOTE}}</p></div>
+    <div class="throne-strip" id="thrones" style="margin-top:0"></div>
+  </div>
+  <p class="note">{{L_MAP_NOTE}}</p>
+  <h2>{{H_GRAPHS}}</h2>
+  <p class="note">{{L_GRAPH_NOTE}}</p>
+  <div class="chips" id="natchips"></div>
+  <div class="grid2" id="charts-all"></div>
+  <h3>{{H_GEMS}}</h3>
+  <p class="note">{{L_GEM_NOTE}}</p>
+  <div class="chips" id="gemchips"></div>
+  <div class="grid2" id="charts-gems"></div>
+</section>
+<section class="tab" id="tab-marignon" hidden><div class="prose">{{SEAT_MAR_INTRO}}</div><div id="seat-mar"></div><div class="prose">{{SEAT_MAR_REPORT}}</div></section>
+<section class="tab" id="tab-ulm" hidden><div class="prose">{{SEAT_ULM_INTRO}}</div><div id="seat-ulm"></div><div class="prose">{{SEAT_ULM_REPORT}}</div></section>
+</div></main>
+<div class="tip" id="tip" hidden></div>
+<script type="application/json" id="data">{{DATA}}</script>
+<script type="application/json" id="ui">{{UI}}</script>
+<script>
+(function(){
+"use strict";
+const D=JSON.parse(document.getElementById('data').textContent), L=JSON.parse(document.getElementById('ui').textContent);
+const $=s=>document.querySelector(s), NS='http://www.w3.org/2000/svg';
+const NAT=D.nations, NN=L.nat, PATHS=['fire','air','water','earth','astral','death','nature','glamour','blood'], PL='FAWESDNGB';
+const css=v=>'var(--'+v+')';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const spr=(id,big)=>D.spr[id]?`<i class="spr u-${id}${big?' big':''}" title="${esc(D.unit_names[id]||'')}"></i>`:'';
+const uname=id=>D.unit_names[id]||('#'+id);
+const pic=p=>`<i class="ic p-${p}" title="${L.path[p]||p}"></i>`, gem=p=>`<i class="ic g-${p}" title="${L.path[p]||p}"></i>`;
+const pathIcons=s=>(s||'').replace(/([FAWESDNGBH])(\d?)/g,(m,p,n)=>pic(p)+(n||''));
+const tip=$('#tip');
+function showTip(html,ev){tip.innerHTML=html;tip.hidden=false;moveTip(ev)}
+function moveTip(ev){const w=tip.offsetWidth,h=tip.offsetHeight;let x=ev.clientX+16,y=ev.clientY+14;if(x+w>innerWidth-8)x=ev.clientX-w-12;if(y+h>innerHeight-8)y=Math.max(8,innerHeight-h-8);tip.style.left=Math.max(8,x)+'px';tip.style.top=y+'px'}
+function hideTip(){tip.hidden=true}
+
+/* ---------- tabs ---------- */
+const TABS=['story','map','marignon','ulm'];
+function showTab(t){if(!TABS.includes(t))t='story';TABS.forEach(x=>{$('#tab-'+x).hidden=x!==t});document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.tab===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(t==='map')initMap();if(t==='marignon')initSeat('mar');if(t==='ulm')initSeat('ulm')}
+addEventListener('hashchange',()=>{showTab(location.hash.slice(1));scrollTo(0,0)});
+document.addEventListener('click',e=>{const t=e.target.closest('.tl');if(t){const n=+t.dataset.t;location.hash='#map';showTab('map');setTurn(n);scrollTo(0,$('nav.tabs').offsetTop)}});
+
+/* ---------- header standings ---------- */
+$('#stand').innerHTML=NAT.slice(1).map(k=>{const s=D.series[k],n=s.provinces.length-1;return `<div style="--c:${css(k)}"><b>${NN[k]}</b><span>${L.stand[k]}</span></div>`}).join('');
+
+/* ---------- map ---------- */
+let mapReady=false,turn=1,mode='o',timer=null;
+const OI=D.order, IDX={};OI.forEach((p,i)=>IDX[p]=i);
+const TER={sea:'sea',deep:'deep',rock:'rock',cave:'cave'};
+function el(n,a,parent){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(parent)parent.appendChild(e);return e}
+function initMap(){if(mapReady)return;mapReady=true;
+  for(const pl of ['surface','caves']){const g=D.geom[pl],svg=$('#map-'+pl);svg.setAttribute('viewBox',`0 0 ${g.w} ${g.h}`);
+    const defs=el('defs',{},svg);
+    defs.innerHTML=`<pattern id="wave-${pl}" width="14" height="7" patternUnits="userSpaceOnUse"><path d="M0 4 q3.5 -4 7 0 t7 0" fill="none" stroke="var(--river)" stroke-width=".7" opacity=".45"/></pattern><pattern id="rock-${pl}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="7" stroke="var(--ink)" stroke-width="1.2" opacity=".28"/></pattern>`;
+    const gf=el('g',{},svg),gw=el('g',{},svg),gb=el('g',{},svg),gm=el('g',{class:'mk'},svg);
+    for(const pid in g.fill){const P=D.provs[pid];if(!P)continue;const p=el('path',{d:g.fill[pid],class:'prov','fill-rule':'evenodd','data-p':pid},gf);
+      if(P.t==='sea'||P.t==='deep')el('path',{d:g.fill[pid],fill:`url(#wave-${pl})`,'fill-rule':'evenodd','pointer-events':'none'},gw);
+      if(P.t==='rock'){el('path',{d:g.fill[pid],fill:`url(#rock-${pl})`,'fill-rule':'evenodd','pointer-events':'none'},gw);p.style.cursor='default'}
+    }
+    for(const k of ['plain','wall','road','pass','river','imp','none','edge'])if(D.borders[pl][k])el('path',{d:D.borders[pl][k],class:'b-'+k},gb);
+    svg._m=gm;
+    svg.addEventListener('pointermove',e=>{const p=e.target.closest('.prov');if(!p||D.provs[p.dataset.p].t==='rock'){hideTip();return}showTip(provTip(+p.dataset.p),e)});
+    svg.addEventListener('pointerleave',hideTip);
+  }
+  const s=$('#slider');s.max=D.turns;s.addEventListener('input',()=>setTurn(+s.value));
+  $('#play').addEventListener('click',()=>{if(timer){stop();return}if(turn>=D.turns)setTurn(1);$('#play').setAttribute('aria-pressed','true');$('#play').textContent='❚❚';timer=setInterval(()=>{if(turn>=D.turns){stop();return}setTurn(turn+1)},450)});
+  function stop(){clearInterval(timer);timer=null;$('#play').setAttribute('aria-pressed','false');$('#play').textContent='▶'}
+  $('#epochbtns').innerHTML=L.epochs.map(e=>`<button type="button" data-t="${e[0]}" title="${esc(e[2])}">${e[1]}</button>`).join('');
+  $('#epochbtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTurn(+b.dataset.t)});
+  for(const m of ['o','d'])$('#mode-'+m).addEventListener('click',()=>{mode=m;$('#mode-o').setAttribute('aria-pressed',m==='o');$('#mode-d').setAttribute('aria-pressed',m==='d');draw()});
+  $('#maplegend').innerHTML=NAT.map(k=>`<span><i class="sw" style="--c:${css(k)}"></i>${NN[k]}</span>`).join('')+L.legend.map(x=>`<span>${x[0]}${x[1]}</span>`).join('');
+  setTurn(turn);initCharts();
+}
+function fillOf(pid,M){const P=D.provs[pid],i=IDX[pid];if(P.t==='rock')return css('rock');
+  const o=+(mode==='o'?M.o[i]:M.d[i]);const base=P.t==='sea'?css('sea'):P.t==='deep'?css('deep'):P.t==='cave'?css('cave'):css('land');
+  if(!o)return mode==='o'&&!(P.t==='sea'||P.t==='deep')?`color-mix(in srgb,${css('ind')} 45%,${base})`:base;
+  const k=NAT[o];let pct=62;if(mode==='d'){const s=parseInt(M.s[i],36);pct=18+Math.min(s,10)*6.5}
+  return `color-mix(in srgb,${css(k)} ${pct}%,${base})`}
+const ICON={fort:(x,y,c,lv)=>`<path d="M${x-5} ${y+4}v-7h2.2v2h1.8v-2h2v2h1.8v-2h2.2v7z" fill="${c}" stroke="var(--surface)" stroke-width=".8"/>`+(lv>1?`<path d="M${x-2} ${y-3}v-3.4h4v3.4" fill="${c}" stroke="var(--surface)" stroke-width=".6"/>`:''),
+  crown:(x,y,c)=>`<path d="M${x-6} ${y+4}l-1-8 3.5 3.5 3.5-5 3.5 5 3.5-3.5-1 8z" fill="${c}" stroke="var(--ink)" stroke-width=".9"/>`,
+  star:(x,y,c)=>`<path d="M${x} ${y-7}l1.9 4.6 4.9.4-3.7 3.2 1.1 4.8-4.2-2.6-4.2 2.6 1.1-4.8-3.7-3.2 4.9-.4z" fill="${c}" stroke="var(--surface)" stroke-width=".9"/>`,
+  swords:(x,y)=>`<g stroke="var(--bad)" stroke-width="2.2" stroke-linecap="round"><line x1="${x-5}" y1="${y-5}" x2="${x+5}" y2="${y+5}"/><line x1="${x+5}" y1="${y-5}" x2="${x-5}" y2="${y+5}"/></g>`,
+  gate:(x,y)=>`<path d="M${x-4} ${y+4}v-5a4 4 0 0 1 8 0v5z" fill="var(--ink)" opacity=".75"/>`};
+function draw(){const M=D.map[turn-1];
+  for(const pl of ['surface','caves']){const svg=$('#map-'+pl);svg.querySelectorAll('.prov').forEach(p=>p.setAttribute('fill',fillOf(+p.dataset.p,M)));
+    let h='';for(const pid of OI){const P=D.provs[pid];if(P.pl!==pl||P.t==='rock')continue;const i=IDX[pid],x=P.x,y=P.y,o=NAT[+M.o[i]],f=+M.f[i],fl=+M.x[i];
+      let ix=x-8;const big=D.geom[pl].w>700;
+      if(P.throne){h+=ICON.crown(x,y-13,(fl&4)?css(o):'var(--surface)');h+=`<text x="${x+9}" y="${y-9}">${P.throne.pts}</text>`}
+      if(P.cap)h+=ICON.star(x-11,y-1,css(P.cap));
+      if(f)h+=ICON.fort(x+(P.cap?2:0),y-1,(fl&1)?'var(--bad)':'var(--ink)',f);
+      if(P.gate)h+=ICON.gate(x+12,y-1);
+      const u=M.u[pid];
+      if(u&&(u[1]||u[3])){const a=String(u[1]),b=String(u[3]),wa=a.length*5.6+7,wb=b.length*5.6+7,x0=x-(wa+wb)/2,y0=y+5;
+        h+=`<g class="pill"><rect x="${x0}" y="${y0}" width="${wa+wb}" height="12" rx="3" fill="var(--raise)" stroke="${css(u[0])}" stroke-width="1.4"/><path d="M${x0+wa} ${y0}h${wb-3}a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h${-(wb-3)}z" fill="${css(u[0])}"/><text class="pa" x="${x0+wa/2}" y="${y0+9.3}" text-anchor="middle">${a}</text><text class="pb" x="${x0+wa+wb/2}" y="${y0+9.3}" text-anchor="middle">${b}</text></g>`;
+        h+=`<text class="nm" x="${x}" y="${y+26}" text-anchor="middle">${pid}</text>`}
+      else h+=`<text class="nm" x="${x}" y="${y+12}" text-anchor="middle">${pid}</text>`;
+      if(M.b[pid])h+=ICON.swords(x-17,y-12);
+    }svg._m.innerHTML=h}
+  $('#turnlbl').textContent=L.turn+' '+(turn>100?'100 +':turn);
+  $('#thrones').innerHTML=Object.keys(D.thrones).map(pid=>{const T=D.thrones[pid];let c=T.claims[0];for(const x of T.claims)if(x[0]<=turn)c=x;const cl=c[1];
+    return `<div style="--c:${cl?css(cl):css('unk')}"><b>${T.name} (${T.pts})</b>${T.prov} · ${L.held}: ${NN[c[2]]}<br>${cl?L.claimed+': '+NN[cl]:L.unclaimed}</div>`}).join('');
+}
+function setTurn(n){turn=Math.max(1,Math.min(D.turns,n));$('#slider').value=turn;if(mapReady)draw()}
+function unitRows(list){return list.map(u=>`<div class="row">${spr(u[0])}<span>${u[1]} × ${esc(uname(u[0]))}</span></div>`).join('')}
+function provTip(pid){const M=D.map[turn-1],P=D.provs[pid],i=IDX[pid],o=NAT[+M.o[i]],f=+M.f[i],fl=+M.x[i];
+  let h=`<h5>${esc(P.n||'?')} <span class="sub">(${pid})</span></h5><div class="sub">${L.terr[P.t]}${P.big?', '+L.large:''}</div>`;
+  h+=`<div><span class="dot" style="--c:${css(o)}"></span><b>${NN[o]}</b>${f?' · '+L.fort[f]:''}${fl&2?' · '+L.temple:''}${fl&1?' · <b style="color:var(--bad)">'+L.siege+'</b>':''}</div>`;
+  const dn=NAT[+M.d[i]],ds=parseInt(M.s[i],36);if(+M.d[i])h+=`<div class="sub">${L.dominion}: ${NN[dn]} ${ds}</div>`;
+  if(P.throne)h+=`<div>♛ ${P.throne.name} (${P.throne.pts})</div>`;
+  if(P.gate)h+=`<div class="sub">${L.gate} ${P.gate.join(', ')}</div>`;
+  const u=M.u[pid];if(u){h+=`<hr><div><b>${NN[u[0]]}</b>: ${u[1]} ${L.troops}, ${u[3]} ${L.cmds}</div>`+unitRows(u[2])+(u[4].length?`<div class="sub" style="margin-top:3px">${L.cmds}:</div>`+unitRows(u[4]):'')}
+  const sc=M.sc[pid];if(sc)h+=`<hr><div class="sub">${L.scout.replace('{by}',NN[sc[4]]).replace('{t}',sc[0])}</div><div>≈ ${sc[1]} ${L.units}${sc[3]?' · '+esc(sc[3]):''}</div>`+unitRows(sc[2]);
+  const b=M.b[pid];if(b)h+=`<hr><div><b style="color:var(--bad)">${L.battle}</b>: ${NN[b[0]]} ${b[1]}→${b[2]} ${L.vs} ${NN[b[3]]} ${b[4]}→${b[5]}</div>`;
+  return h}
+
+/* ---------- charts ---------- */
+const hidden=new Set();
+function lineChart(host,o){const W=560,H=o.h||290,m={l:44,r:o.right||92,t:10,b:26};host.innerHTML='';
+  const svg=el('svg',{class:'ch',viewBox:`0 0 ${W} ${H}`,role:'img'},host);
+  const ser=o.series.filter(s=>!s.hide);const n=o.n||Math.max(...o.series.map(s=>s.v.length)),x0=o.x0||1;
+  let max=o.max||Math.max(1,...ser.flatMap(s=>s.v.map(v=>v||0)));const step=nice(max/4);max=Math.ceil(max/step)*step;
+  const X=i=>m.l+(W-m.l-m.r)*i/(n-1),Y=v=>H-m.b-(H-m.t-m.b)*v/max;let h='';
+  (o.bands||[]).forEach((b,i)=>{if(i%2)h+=`<rect class="band" x="${X(b[0]-x0)}" y="${m.t}" width="${X(b[1]-x0)-X(b[0]-x0)}" height="${H-m.t-m.b}"/>`});
+  for(let v=0;v<=max+1e-9;v+=step)h+=`<line class="grid" x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+  for(let t=Math.ceil(x0/10)*10;t<x0+n;t+=10)h+=`<text x="${X(t-x0)}" y="${H-8}" text-anchor="middle">${t}</text>`;
+  (o.marks||[]).forEach(k=>{h+=`<line class="mark" x1="${X(k[0]-x0)}" x2="${X(k[0]-x0)}" y1="${m.t}" y2="${H-m.b}"/><text x="${X(k[0]-x0)+3}" y="${m.t+9}">${k[1]}</text>`});
+  const ends=[];
+  ser.forEach(s=>{let d='',pen=false,last=null;s.v.forEach((v,i)=>{if(v==null){pen=false;return}d+=(pen?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);pen=true;last=[i,v]});
+    h+=`<path class="ln" d="${d}" stroke="${s.c}" ${s.dash?'stroke-dasharray="5 4"':''}${s.step?' style="stroke-linejoin:miter"':''}/>`;if(last&&(last[1]>0||ser.length<=5))ends.push({y:Y(last[1]),x:X(last[0]),s,v:last[1],i:last[0]})});
+  ends.sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<12)ends[i].y=ends[i-1].y+12;
+  ends.forEach(e=>{h+=`<circle cx="${e.x}" cy="${Y(e.v)}" r="3" fill="${e.s.c}" stroke="var(--surface)" stroke-width="1.5"/><text class="lbl" x="${W-m.r+8}" y="${e.y+4}">${e.s.icon?'':esc(e.s.short||e.s.name)} ${e.s.lab?e.s.lab[e.i]:fmt(e.v)}</text>`});
+  h+=`<line class="axis" x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}"/><line class="mark" id="cx" y1="${m.t}" y2="${H-m.b}" visibility="hidden"/><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/>`;
+  svg.innerHTML=h;const cx=svg.querySelector('#cx');
+  svg.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*W;let i=Math.round((px-m.l)/(W-m.l-m.r)*(n-1));i=Math.max(0,Math.min(n-1,i));cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
+    const rows=ser.map(s=>({s,v:s.v[i]})).filter(r=>r.v!=null).sort((a,b)=>b.v-a.v);
+    showTip(`<h5>${L.turn} ${i+x0}</h5>`+rows.map(r=>`<div class="row"><span class="dot" style="--c:${r.s.c}"></span>${r.s.icon||''}<span>${esc(r.s.name)}</span><b style="margin-left:auto;padding-left:14px">${r.s.lab?r.s.lab[i]:fmt(r.v)}</b></div>`).join(''),e)});
+  svg.addEventListener('pointerleave',()=>{hideTip();cx.setAttribute('visibility','hidden')});
+}
+function barChart(host,o){const W=560,H=o.h||220,m={l:40,r:14,t:10,b:26};host.innerHTML='';const svg=el('svg',{class:'ch',viewBox:`0 0 ${W} ${H}`,role:'img'},host);
+  const n=o.n,x0=o.x0||1;const tot=Array.from({length:n},(_,i)=>o.series.reduce((a,s)=>a+(s.v[i]||0),0));let max=Math.max(1,...tot);const step=nice(max/4);max=Math.ceil(max/step)*step;
+  const bw=(W-m.l-m.r)/n,Y=v=>H-m.b-(H-m.t-m.b)*v/max;let h='';
+  for(let v=0;v<=max+1e-9;v+=step)h+=`<line class="grid" x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`;
+  for(let t=Math.ceil(x0/10)*10;t<x0+n;t+=10)h+=`<text x="${m.l+bw*(t-x0+.5)}" y="${H-8}" text-anchor="middle">${t}</text>`;
+  (o.marks||[]).forEach(k=>{const x=m.l+bw*(k[0]-x0);h+=`<line class="mark" x1="${x}" x2="${x}" y1="${m.t}" y2="${H-m.b}"/><text x="${x+3}" y="${m.t+9}">${k[1]}</text>`});
+  for(let i=0;i<n;i++){let acc=0;o.series.forEach(s=>{const v=s.v[i]||0;if(!v)return;const y1=Y(acc+v),y0=Y(acc);h+=`<rect x="${(m.l+bw*i+.6).toFixed(1)}" y="${y1.toFixed(1)}" width="${Math.max(1,bw-1.2).toFixed(1)}" height="${Math.max(0,y0-y1-.6).toFixed(1)}" fill="${s.c}"/>`;acc+=v})}
+  h+=`<line class="axis" x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}"/><rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/>`;svg.innerHTML=h;
+  svg.addEventListener('pointermove',e=>{const r=svg.getBoundingClientRect(),px=(e.clientX-r.left)/r.width*W;let i=Math.floor((px-m.l)/bw);i=Math.max(0,Math.min(n-1,i));
+    showTip(`<h5>${L.turn} ${i+x0}</h5>`+o.series.filter(s=>s.v[i]).map(s=>`<div class="row"><span class="dot" style="--c:${s.c}"></span><span>${esc(s.name)}</span><b style="margin-left:auto;padding-left:14px">${fmt(s.v[i])}</b></div>`).join('')+(o.detail?o.detail(i+x0):''),e)});
+  svg.addEventListener('pointerleave',hideTip);
+  if(o.series.length>1){const lg=document.createElement('div');lg.className='legend';lg.innerHTML=o.series.map(s=>`<span><i class="sw" style="--c:${s.c}"></i>${esc(s.name)}</span>`).join('');host.appendChild(lg)}
+}
+function nice(x){const p=Math.pow(10,Math.floor(Math.log10(x||1))),f=x/p;return (f<=1?1:f<=2?2:f<=5?5:10)*p}
+function fmt(v){return v>=10000?(v/1000).toFixed(v>=100000?0:1)+'k':Math.round(v*10)/10+''}
+function card(host,title,sub){const c=document.createElement('div');c.className='card';c.innerHTML=`<h4>${title}</h4><div class="sub">${sub||''}</div><div class="plot"></div>`;host.appendChild(c);return c.querySelector('.plot')}
+const BANDS=L.epochs.map((e,i)=>[e[0],i+1<L.epochs.length?L.epochs[i+1][0]:101]);
+let chartsReady=false;const gemSel=new Set(PATHS);
+function initCharts(){if(chartsReady)return;chartsReady=true;
+  $('#natchips').innerHTML=NAT.slice(1).map(k=>`<button type="button" data-k="${k}" aria-pressed="true"><span class="dot" style="--c:${css(k)}"></span>${NN[k]}</button>`).join('');
+  $('#natchips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;hidden.has(k)?hidden.delete(k):hidden.add(k);b.setAttribute('aria-pressed',!hidden.has(k));drawAll()});
+  $('#gemchips').innerHTML=PATHS.map((p,i)=>`<button type="button" data-p="${p}" aria-pressed="true">${gem(PL[i])} ${L.path[PL[i]]}</button>`).join('');
+  $('#gemchips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=b.dataset.p;gemSel.has(p)?gemSel.delete(p):gemSel.add(p);b.setAttribute('aria-pressed',gemSel.has(p));drawGems()});
+  drawAll();drawGems()}
+function drawAll(){const host=$('#charts-all');host.innerHTML='';
+  for(const mt of L.metrics){const p=card(host,mt[1],mt[2]);lineChart(p,{bands:BANDS,marks:mt[0]==='vp'?[]:[[39,L.mk_ai]],series:NAT.slice(1).map(k=>({name:NN[k],c:css(k),v:D.series[k][mt[0]].map((v,i)=>(D.controllers[k][i]===-1&&!v)?null:v),hide:hidden.has(k),step:mt[0]==='vp'||mt[0]==='forts'}))})}
+  const p=card(host,L.battles_t,L.battles_s);const n=100;barChart(p,{n,series:['mar','ulm'].map(k=>({name:NN[k],c:css(k),v:cnt(D.seats[k].battles.map(b=>b[0]),n)}))});
+}
+function cnt(ts,n){const a=Array(n).fill(0);ts.forEach(t=>{if(t>=1&&t<=n)a[t-1]++});return a}
+function drawGems(){const host=$('#charts-gems');host.innerHTML='';for(const k of ['mar','ulm']){const p=card(host,NN[k]+': '+L.gem_income,L.gem_income_s);
+  lineChart(p,{bands:BANDS,right:64,marks:k==='ulm'?[[83,'Opus']]:[],series:PATHS.map((pa,i)=>({name:L.path[PL[i]],short:PL[i],c:css('p'+PL[i]),icon:gem(PL[i]),v:D.seats[k].series['gi_'+pa],hide:!gemSel.has(pa)||!D.seats[k].series['gi_'+pa].some(v=>v)}))})}}
+
+/* ---------- seat tabs ---------- */
+const seatDone={};
+function rank(rows,max){return `<div class="rank">`+rows.map(r=>`<span>${r.icon||''}</span><span class="nm">${r.name} ${r.small?`<small>${r.small}</small>`:''}<div class="bar" style="width:${Math.max(1,r.v/max*100)}%;--c:${r.c||'var(--accent)'}"></div></span><b>${r.v}</b>`).join('')+`</div>`}
+function initSeat(k){if(seatDone[k])return;seatDone[k]=true;const S=D.seats[k],host=$('#seat-'+k),col=css(k),R=S.series,n=101,marks=k==='ulm'?[[83,'Opus']]:[];
+  const add=(html)=>{const d=document.createElement('div');d.innerHTML=html;host.appendChild(d);return d};
+  const last=a=>a[a.length-1];
+  const won=S.battles.filter(b=>b[8]).length;
+  const tiles=[[L.t_prov,last(D.series[k].provinces)],[L.t_forts,last(D.series[k].forts)],[L.t_troops,last(R.troops)],[L.t_cmds,last(R.commanders)],[L.t_rit,S.rituals.length],[L.t_forge,S.forges.length],[L.t_scripts,S.script_turn.reduce((a,b)=>a+b,0)],[L.t_bat,won+' / '+S.battles.length],[L.t_spent,S.gems_spent.reduce((a,b)=>a+b,0)],[L.t_orders,Object.values(S.order_totals).reduce((a,b)=>a+b,0)]];
+  add(`<div class="tiles">`+tiles.map(t=>`<div><b>${t[1]}</b><span>${t[0]}</span></div>`).join('')+`</div>`);
+  /* army */
+  add(`<h2>${L.h_army}</h2><p class="note">${L.n_army}</p>`);let g=add('<div class="grid2"></div>').firstChild;
+  const pal=[col,'var(--pS)','var(--pE)','var(--pN)','var(--pG)','var(--pD)','var(--pA)','var(--pH)','var(--pB)'];
+  lineChart(card(g,L.c_troops,L.c_troops_s),{bands:BANDS,marks,right:150,series:S.comp.troops.slice(0,7).map((u,i)=>({name:u.name,c:pal[i],v:u.v,dash:i>3}))});
+  lineChart(card(g,L.c_cmds,L.c_cmds_s),{bands:BANDS,marks,right:150,series:S.comp.cmds.slice(0,7).map((u,i)=>({name:u.name,c:pal[i],v:u.v,dash:i>3}))});
+  lineChart(card(g,L.c_tot,L.c_tot_s),{bands:BANDS,marks,right:130,series:[{name:L.s_troops,c:col,v:R.troops},{name:L.s_summ,c:'var(--pS)',v:R.troops_summoned},{name:L.s_other,c:'var(--pD)',v:R.troops_other,dash:1}]});
+  lineChart(card(g,L.c_roles,L.c_roles_s),{bands:BANDS,marks,right:130,series:[{name:L.s_cmd,c:col,v:R.commanders},{name:L.s_mages,c:'var(--pS)',v:R.mages},{name:L.s_priests,c:'var(--pH)',v:R.priests},{name:L.s_research,c:'var(--pN)',v:R.researching,dash:1},{name:L.s_csumm,c:'var(--pG)',v:R.cmd_summoned}]});
+  add(`<h3>${L.h_recruit}</h3>`);g=add('<div class="grid2"></div>').firstChild;
+  const recT=S.recruits.filter(r=>!r[3]),recC=S.recruits.filter(r=>r[3]);const tot=a=>a.reduce((x,r)=>x+r[2],0);let mx=Math.max(...recT.map(r=>r[2]));card(g,L.c_rec+' ('+tot(recT)+')',L.c_rec_s).innerHTML=rank(recT.slice(0,14).map(r=>({icon:spr(r[0]),name:esc(r[1]),v:r[2],c:col})),mx);mx=Math.max(...recC.map(r=>r[2]));card(g,L.c_recc+' ('+tot(recC)+')',L.c_recc_s).innerHTML=rank(recC.slice(0,14).map(r=>({icon:spr(r[0]),name:esc(r[1]),v:r[2],c:'var(--pS)'})),mx);
+  barChart(card(g,L.c_rect,L.c_rect_s),{n:100,marks,series:[{name:L.s_troops,c:col,v:S.recruit_turn.troop||[]},{name:L.s_cmd,c:'var(--pS)',v:S.recruit_turn.cmd||[]}]});
+  /* magic */
+  add(`<h2>${L.h_magic}</h2><p class="note">${L.n_magic}</p>`);g=add('<div class="grid2"></div>').firstChild;
+  const SCH=['conjuration','alteration','evocation','construction','enchantment','thaumaturgy'];
+  lineChart(card(g,L.c_res,L.c_res_s),{bands:BANDS,marks,right:130,series:SCH.map((s,i)=>({name:L.school[s],c:pal[i+1]||col,v:R['r_'+s],step:1,lab:R['r_'+s].map((v,j)=>R['rl_'+s][j]?(v-R['rl_'+s][j])+'+'+R['rl_'+s][j]:String(v))}))});
+  lineChart(card(g,L.c_gems,L.c_gems_s),{bands:BANDS,marks,right:64,series:PATHS.map((pa,i)=>({name:L.path[PL[i]],short:PL[i],c:css('p'+PL[i]),icon:gem(PL[i]),v:R['gs_'+pa],hide:!R['gs_'+pa].some(v=>v>3)}))});
+  barChart(card(g,L.c_spent,L.c_spent_s),{n:100,marks,series:[{name:L.s_spent,c:col,v:S.gems_spent}]});
+  /* mage paths */
+  const mg=card(g,L.c_paths,L.c_paths_s);mg.innerHTML=`<div class="scroll"><table class="heat"><tr><th></th>`+S.magic.map(m=>`<th colspan="4">${L.turn} ${m.turn}</th>`).join('')+`</tr><tr><th></th>`+S.magic.map(()=>`<th>1</th><th>2</th><th>3</th><th>4+</th>`).join('')+`</tr>`+
+    'FAWESDNGBH'.split('').map((P,i)=>{const pa=[...PATHS,'holy'][i];if(!S.magic.some(m=>m.levels[pa].slice(1).some(v=>v)))return '';return `<tr><th>${pic(P)}</th>`+S.magic.map(m=>{const l=m.levels[pa],v=[l[1],l[2],l[3],l[4]+l[5]];return v.map(x=>`<td class="h" style="--v:${Math.min(70,x?12+Math.sqrt(x)*5:0)}">${x||''}</td>`).join('')}).join('')+`</tr>`}).join('')+`</table></div>`;
+  /* rituals */
+  add(`<h3>${L.h_rit}</h3><p class="note">${L.n_rit}</p>`);g=add('<div class="grid2"></div>').firstChild;
+  const KC={summon:'var(--pS)',scry:'var(--pA)',search:'var(--pN)',siege:'var(--pE)',fort:'var(--pD)',strike:'var(--pF)',other:'var(--pG)'};
+  const kinds=Object.keys(KC).filter(kd=>S.rituals.some(r=>r[7]===kd));
+  barChart(card(g,L.c_ritt,L.c_ritt_s),{n:100,marks,series:kinds.map(kd=>({name:L.rk[kd],c:KC[kd],v:cnt(S.rituals.filter(r=>r[7]===kd).map(r=>r[0]),100)})),detail:t=>S.rituals.filter(r=>r[0]===t).map(r=>`<div class="sub">${esc(r[2])}</div>`).join('')});
+  const rc={};S.rituals.forEach(r=>{(rc[r[1]]=rc[r[1]]||{r,n:0,first:r[0]}).n++});const rl=Object.values(rc).sort((a,b)=>b.n-a.n);mx=rl[0].n;
+  card(g,L.c_ritl,L.c_ritl_s).innerHTML=rank(rl.map(x=>({icon:pathIcons(x.r[5]),name:esc(x.r[2]),small:`${L.school[x.r[3]]||x.r[3]} ${x.r[4]} · ${x.r[6]} ${L.gems} · ${L.first} T${x.first}`,v:x.n,c:KC[x.r[7]]})),mx);
+  /* forging */
+  add(`<h3>${L.h_forge}</h3>`);g=add('<div class="grid2"></div>').firstChild;
+  const fc={};S.forges.forEach(f=>{(fc[f[1]]=fc[f[1]]||{f,n:0,first:f[0]}).n++});const fl=Object.values(fc).sort((a,b)=>b.n-a.n);mx=fl[0].n;
+  card(g,L.c_forl,L.c_forl_s).innerHTML=rank(fl.map(x=>({icon:`<i class="itm i-${x.f[1]}"></i>`,name:esc(x.f[2]),small:`${pathIcons(x.f[4])} · ${L.constr} ${x.f[3]} · ${L.first} T${x.first}`,v:x.n,c:col})),mx);
+  barChart(card(g,L.c_fort,L.c_fort_s),{n:100,marks,series:[{name:L.s_forged,c:col,v:cnt(S.forges.map(f=>f[0]),100)}]});
+  /* scripts */
+  add(`<h3>${L.h_script}</h3><p class="note">${L.n_script}</p>`);g=add('<div class="grid2"></div>').firstChild;
+  mx=S.script_spell[0][1];card(g,L.c_sspell,L.c_sspell_s).innerHTML=rank(S.script_spell.slice(0,12).map(x=>({name:esc(x[0]),v:x[1],c:col})),mx);
+  card(g,L.c_sseq,L.c_sseq_s).innerHTML=`<ol class="seq">`+S.script_seq.slice(0,8).map(x=>`<li><b>${x[1]}×</b> ${esc(x[0]).replace(/ &gt; /g,' → ')}</li>`).join('')+`</ol>`+`<h4>${L.c_stype}</h4><ul class="seq" style="list-style:none;padding:0">`+S.script_by_type.map(x=>`<li>${spr(x[0])} <b>${esc(x[1])}</b> (${x[2]})<br><span class="sub">${esc(x[3][0][0]).replace(/ &gt; /g,' → ')}</span></li>`).join('')+`</ul>`;
+  barChart(card(g,L.c_stt,L.c_stt_s),{n:100,marks,series:[{name:L.s_scripts,c:col,v:S.script_turn}]});
+  lineChart(card(g,L.c_ssh,L.c_ssh_s),{bands:BANDS,marks,right:130,series:[{name:L.s_mages,c:'var(--pS)',v:R.mages},{name:L.s_scripted,c:col,v:R.mages_scripted}]});
+  /* sites */
+  add(`<h2>${L.h_sites}</h2><p class="note">${L.n_sites}</p>`);
+  let h=`<div class="card scroll"><table class="heat"><tr><th>${L.turn}</th><th>${L.own_prov}</th><th>${L.never}</th><th>${L.sites}</th>`+'FAWESDNGBH'.split('').map(P=>`<th colspan="2">${pic(P)}</th>`).join('')+`</tr><tr><th></th><th></th><th></th><th></th>`+'FAWESDNGBH'.split('').map(()=>`<th>${L.any}</th><th>${L.deep}</th>`).join('')+`</tr>`;
+  S.cover.forEach(c=>{h+=`<tr><th>${c.turn}</th><td>${c.provinces}</td><td>${c.never}</td><td>${c.sites}</td>`+[...PATHS,'holy'].map(pa=>{const d=c.dist[pa],any=c.provinces-d[0],deep=d[3]+d[4];const pct=x=>Math.round(x/c.provinces*100);return `<td class="h" style="--v:${pct(any)*.7}">${pct(any)}%</td><td class="h" style="--v:${pct(deep)*.7}">${pct(deep)}%</td>`}).join('')+`</tr>`});
+  add(h+`</table></div>`);g=add('<div class="grid2" style="margin-top:14px"></div>').firstChild;
+  lineChart(card(g,L.c_sitec,L.c_sitec_s),{bands:BANDS,marks,right:110,series:[{name:L.sites,c:col,v:R.sites},{name:L.own_prov,c:'var(--pD)',v:D.series[k].provinces.map((v,i)=>v),dash:1}]});
+  barChart(card(g,L.c_search,L.c_search_s),{n:100,marks,series:[{name:L.s_manual,c:col,v:cnt(S.searches.filter(s=>s[1]==='search_sites').map(s=>s[0]),100)},{name:L.s_auto,c:'var(--pD)',v:cnt(S.searches.filter(s=>s[1]==='auto_search').map(s=>s[0]),100)},{name:L.s_ritual,c:'var(--pN)',v:cnt(S.rituals.filter(r=>r[7]==='search').map(r=>r[0]),100)}]});
+  /* war and economy */
+  add(`<h2>${L.h_war}</h2>`);g=add('<div class="grid2"></div>').firstChild;
+  barChart(card(g,L.c_bat,L.c_bat_s),{n:100,marks,series:[{name:L.s_won,c:'var(--good)',v:cnt(S.battles.filter(b=>b[8]).map(b=>b[0]),100)},{name:L.s_lost,c:'var(--bad)',v:cnt(S.battles.filter(b=>!b[8]).map(b=>b[0]),100)}]});
+  lineChart(card(g,L.c_gold,L.c_gold_s),{bands:BANDS,marks,right:110,series:[{name:L.s_income,c:col,v:D.series[k].income.slice(1)},{name:L.s_treasury,c:'var(--pH)',v:R.gold}]});
+  barChart(card(g,L.c_forts,L.c_forts_s),{n:100,marks,series:[{name:L.s_fortb,c:col,v:cnt(S.fort_builds.map(f=>f[0]),100)}]});
+  lineChart(card(g,L.c_infra,L.c_infra_s),{bands:BANDS,marks,right:110,series:[{name:L.s_forts,c:col,v:D.series[k].forts.slice(1),step:1},{name:L.s_temples,c:'var(--pH)',v:R.temples,step:1},{name:L.s_labs,c:'var(--pS)',v:R.labs,step:1}]});
+  barChart(card(g,L.c_orders,L.c_orders_s),{n:100,marks,series:[['move',L.o_move,col],['recruit',L.o_rec,'var(--pH)'],['script',L.o_script,'var(--pS)'],['transfer',L.o_tr,'var(--pD)'],['storm_castle',L.o_storm,'var(--pF)']].map(x=>({name:x[1],c:x[2],v:S.orders_per_turn[x[0]]||[]}))});
+  barChart(card(g,L.c_dip,L.c_dip_s),{n:100,marks,series:[['message',L.d_msg,col],['gift_gems',L.d_gems,'var(--pN)'],['gift_gold',L.d_gold,'var(--pH)']].map(x=>({name:x[1],c:x[2],v:cnt(S.diplomacy.filter(d=>d[1]===x[0]).map(d=>d[0]),100)}))});
+}
+showTab(location.hash.slice(1));
+})();
+</script>

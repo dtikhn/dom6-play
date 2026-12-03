@@ -1,0 +1,33 @@
+# Middle Age, one LLM seat against three built-in AI nations (normal), to turn 40.
+# Ulm (60, the user's pretender newlords/mid_ulm_0.2h) is played by Claude Code (Opus 5.5, high effort) as an
+# experimentator; Man (57), C'tis (75) and R'lyeh (89) are AI nations played by the host (they have no turn files,
+# so they need no seats here).
+# Created with:
+#   dom game new ai40 --save-dir C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames
+#     --pretender C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames/newlords/mid_ulm_0.2h --era 2 --randmap 15
+#     --ai 57=normal --ai 75=normal --ai 89=normal --flag=--cavepart --flag=30 --flag=--seapart --flag=60
+# Map: random, 15 provinces per player, independents at the default strength, random water pattern. --seapart 60
+# (default 45) and rerolls until the largest connected sea had 11-15 provinces, so R'lyeh has room: one sea of 12
+# (1 2 7 8 23 25 45 47 52 53 54 55) plus lakes 5 and 31. Surface 1-58; The Realm Beneath 59-95 is random caves
+# (--cavepart 30: a small cave layer, since no nation starts underground): 6 caves, 31 cave walls, entrances
+# 3<->65 and 40<->87. Ulm starts on the surface in 49 (plains), on the coast of that sea (52, 54).
+# Sessions are episodic: a conversation lasts at most 8 turns (session_max_turns) or 500k tokens, then the seat writes
+# a handoff into its notes and the next turn starts a new conversation. The study phase runs once, before turn 1.
+# `metrics.csv` has `rival_provinces`: the AI nations' province counts, for the provinces the seat has seen.
+# Run: domplay run --game ai40 --host headless --until-turn 41 --wait-on-limit
+[game]
+name = "ai40"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "mid_ulm"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 300
+turn_timeout = 7200

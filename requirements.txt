@@ -1,0 +1,7 @@
+# One venv for the whole repo, from the repo root:
+#   python -m venv .venv
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+-e ./dom_adapter[dev]
+-e ./dom_agent[dev]
+pypdf     # domplay manual build: turns the game manual PDF into a tool for the seats (optional)
+numpy     # dom_agent/tools/aar: after-action report builder (optional)

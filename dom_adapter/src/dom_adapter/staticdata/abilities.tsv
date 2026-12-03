@@ -1,0 +1,409 @@
+key	label	fmt	inline	note
+aboleth	Aboleth	flag	0	
+aciddigest	Acid Digest	v	0	acid damage a round to swallowed victims
+acidres	Acid Res	v	0	acid damage reduced by the value, then by a percentage of the rest
+acidshield	Acid Splash	v	0	attackers with short weapons take acid damage
+addrandomage	Add Random Age	hide	0	
+adeptsacr	Adept Blood Sacrificer	v	0	blood sacrifices spread more dominion
+adventurers	Adventurer	v	0	
+airattuned	Bonus Air Magic	pct	0	chance of an extra level in the path
+airempower	Air Elemental Size	signed	0	air elementals it summons are this much larger
+aisinglerec	Ai Single Recruit	hide	0	
+alchemy	Alchemy	pct	0	this percent more gold when turning gems into gold
+allret	Returning	flag	0	
+almostundead	Part Undead/Demon	flag	1	needs undead leadership but cannot be banished
+ambidextrous	Ambidextrous	v	0	reduces the attack penalty for wielding two weapons
+amphibian	Amphibious	flag	0	enters sea and land, no underwater penalty
+animal	Animal	flag	0	hit by animal-only spells; eats half supplies; morale bonus under a beastmaster
+animalawe	Animal Awe	v	0	awe that works on animals only
+animatemnr	Animated Shape	unit	0	
+appetite	Supply Size	signed	0	eats like a unit this many size points larger (negative: smaller)
+aquatic	Aquatic	flag	2	lives under water and cannot leave the sea
+assassin	Assassin	flag	0	can try to assassinate an enemy commander in its province
+astralattuned	Bonus Astral Magic	pct	0	chance of an extra level in the path
+astralfetters	Astral Fetters	flag	0	blocks teleporting and blinking near it
+astralrange	Astral Ritual Range	signed	0	astral rituals reach this many provinces farther
+autoblessed	Always Blessed	flag	0	
+autocompete	Must Fight In Arena	flag	0	
+autodishealer	Disease Healer	v	0	cures up to this many diseased units a month in its province
+autohealer	Healer	v	0	heals up to this many afflictions a month on other units in its province (not undead or inanimate)
+awe	Awe	v	0	attackers must pass a morale check (10 + value) or fail to strike
+banefireshield	Banefire Shield	v	0	melee attackers are struck by banefire
+batstartsum1	Battle Summon x1	unit	0	these units appear beside it at the start of every battle
+batstartsum1d3	Battle Summon x1d3	unit	0	these units appear beside it at the start of every battle
+batstartsum1d6	Battle Summon x1d6	unit	0	these units appear beside it at the start of every battle
+batstartsum2	Battle Summon x2	unit	0	these units appear beside it at the start of every battle
+batstartsum2d6	Battle Summon x2d6	unit	0	these units appear beside it at the start of every battle
+batstartsum3	Battle Summon x3	unit	0	these units appear beside it at the start of every battle
+batstartsum3d6	Battle Summon x3d6	unit	0	these units appear beside it at the start of every battle
+batstartsum4	Battle Summon x4	unit	0	these units appear beside it at the start of every battle
+batstartsum4d6	Battle Summon x4d6	unit	0	these units appear beside it at the start of every battle
+batstartsum5d6	Battle Summon x5d6	unit	0	these units appear beside it at the start of every battle
+batstartsum6d6	Battle Summon x6d6	unit	0	these units appear beside it at the start of every battle
+battlesum5	Battle Summon x5 A Round	unit	0	summons these units during battle
+beartattoo	Bear Tattoo	flag	0	when awakened by magic: limited invulnerability and strength
+beastmaster	Beast Master	v	0	raises the morale of animals it leads
+beckon	Lure Into Sea	v	0	lures an enemy commander into the sea
+berserk	Berserker	signed	1	goes berserk when wounded: never routs, attack/strength/protection up by the value, defence down, tires faster
+bird	Bird	flag	0	
+blessbers	Berserk When Blessed	flag	0	goes berserk as soon as it is blessed
+blessfly	Flies When Blessed	flag	0	
+blind	Blind Fighter	flag	0	does not rely on eyes: immune to blindness, eye loss and darkness
+bloodvengeance	Blood Vengeance	signed	0	damage dealt to it also strikes the attacker (magic resistance negates)
+bluntres	Blunt Resistant	flag	0	half damage from blunt weapons
+boartattoo	Boar Tattoo	flag	0	when awakened by magic: limited invulnerability
+bodyguard	Bodyguard	v	0	extra morale when guarding a commander; more likely to be present at an assassination
+bonusspells	Innate Spellcaster	v	0	casts this many spells a round on top of moving or attacking
+bringeroffortune	Bringer Of Fortune	signed	0	changes the chance of good events in its province (negative: bad events)
+bug	Bug	hide	0	
+bugreform	Swarm Body	flag	0	dissolves into bugs when slain and may reform
+capitalhome	Home Is Capital	flag	0	
+carcasscollector	Carcass Collector	v	0	turns nature gems into death gems
+castledef	Castle Defence	signed	0	worth this many defenders in a siege
+chaospower	Chaos Power	v	0	stronger per step of Turmoil (and unrest) in the province, weaker in Order
+chaosrec	Cheaper In Turmoil	v	0	gold cheaper per step of Turmoil in the province
+chorusmaster	Chorus Master	flag	0	
+chorusslave	Chorus Slave	flag	0	
+cleanshape	Heals When Shapechanging	flag	0	changing shape heals its afflictions
+clockworklord	Clockwork Lord	v	0	more clockwork creatures with each construction ritual
+clumsy	Clumsy	flag	2	only half the attack and defence bonuses from weapons and shields
+cold	Cold Aura	v	2	chills nearby units, friend and foe: fatigue and cold damage unless cold resistant; stronger in cold provinces
+coldblood	Cold Blooded	flag	2	tires fast in cold provinces: +2 encumbrance per step of Cold (cold resistance reduces it)
+coldpower	Cold Power	v	0	stronger per step of Cold in the province, weaker in Heat
+coldrec	Cold Recruit	flag	0	
+coldres	Cold Res	v	0	cold damage reduced by the value, then by a percentage of the rest; 5+ ignores cold-aura fatigue
+combatcaster	Combat Caster	flag	0	casts in melee: half the chance to be interrupted
+comslave	Communion Slave	flag	0	always a communion slave: boosts masters and takes their fatigue
+coridermnr	Co-Rider	unit	0	a second fighter on the same mount
+corpseeater	Eats Corpses	v	0	eats this many corpses a month and gains HP from them
+corpsestitcher	Corpse Stitcher	v	0	bonus when making corpse constructs
+corrupt	Corruption	v	0	lures an enemy commander away (morale against the value)
+crossbreeder	Crossbreeder	v	0	better results from crossbreeding rituals
+cubmother	Cub-Mother	flag	0	cub warriors it leads may use formations and take battle orders
+curseattacker	Curse Attacker	v	0	melee attackers risk a permanent curse
+curseluckshield	Fateweaving	v	0	anyone striking it suffers misfortune for a few rounds
+damagerev	Damage Reversal	v	0	damage dealt to it may strike the attacker instead (magic resistance negates)
+darkpower	Dark Power	v	0	stronger in darkness
+darkvision	Darkvision	pct	0	darkness penalties reduced by this percent
+deadhp	HP Per Corpse	v	0	
+deathattuned	Bonus Death Magic	pct	0	chance of an extra level in the path
+deathcurse	Death Curse	flag	0	whoever kills it is cursed for life
+deathdiseaseexpl	Disease Explosion On Death	v	0	
+deathfire	Explodes On Death	v	0	fiery blast of this damage when it dies
+deathparalyze	Paralyze On Death	v	0	paralyzing scream when it dies
+deathpoisonexpl	Poison Explosion On Death	v	0	
+deathshockexpl	Shock Explosion On Death	v	0	
+deathslimeexpl	Slime Explosion On Death	v	0	
+decayres	Decay Resistant	flag	0	
+defector	May Turn Independent	pct	2	chance each month to desert and become independent
+defiler	Defiler	v	0	
+demon	Demon	flag	1	needs undead leadership; priests can banish it; perfect darkvision
+digest	Digest	v	0	damage a round to swallowed victims
+disbelieve	Disbelieves Illusions	v	0	enemy illusions near it take damage
+diseasecloud	Spreads Plague	v	2	diseases nearby units, friend and foe
+diseaseres	Disease Res	pct	0	chance to shrug off the effects of disease
+divinebeing	Divine Being	flag	0	gets the pretender's dominion bonuses; cannot be charmed
+divineins	Divinely Inspired	flag	0	researcher limited by the dominion strength of its province
+domimmortal	Dominion Immortality	flag	1	rises again only if killed inside its own dominion
+domsummon	Dominion Attracts	unit	0	in friendly dominion these units join it each month, more with stronger dominion
+domsummon2	Dominion Attracts (Half)	unit	0	
+domsummon20	Dominion Attracts (Rare)	unit	0	
+douse	Blood Searcher	signed	0	added to blood level when blood hunting
+dragonlord	Dragonlord	v	0	summons this many extra drakes with conjuration spells
+drainimmune	Ignores Drain	flag	0	its research is not reduced by Drain
+drake	Drake	flag	0	
+dreanimator	Death Reanimation	v	0	bonus when reanimating with death magic
+dungeon	Dungeon Monster	hide	0	
+earthattuned	Bonus Earth Magic	pct	0	chance of an extra level in the path
+earthempower	Earth Elemental Size	signed	0	earth elementals it summons are this much larger
+elegist	Elegist	v	0	added to priest level for Call God
+elementrange	Elemental Ritual Range	signed	0	elemental rituals reach this many provinces farther
+enchrebate10	10 Gold Cheaper When Active	hide	0	
+enchrebate50	50 Gold Cheaper When Active	hide	0	
+entangle	Entangles Attackers	v	0	melee attackers get entangled
+erastartageincrease	Start Age Increase	hide	0	
+ethereal	Ethereal	flag	1	non-magical weapons miss it 75% of the time; magic weapons and spells hit normally
+ethtrue	True Ethereal	pct	1	hard to hit even with magic weapons and most damage spells; astral spells hit normally
+exhaustion	Exhaustion	{v} (max 150)	2	gains this much fatigue every combat round up to 150; unconscious at 100, so it fights about 100/value rounds: only for short battles
+eyeloss	Blinds Attackers	v	0	anyone striking it risks going blind
+eyes	Eyes	v	0	number of eyes (more than two: harder to blind)
+fallpower	Fall Power	v	0	more hit points in autumn, fewer in spring
+falsearmy	False Army Size	pct	0	scouts misjudge the size of its army by this percent
+falsedamagerecovery	False Damage Recovery	v	0	heals this much false (illusion) damage a round
+farthronekill	Destroys Thrones Through Forts	pct	0	
+fear	Fear	v	0	nearby enemies lose morale and may rout; good at pillaging
+fearoftheflood	Fear Of The Flood	flag	2	severely reduced morale in rain and under water
+female	Female	flag	0	
+fireattuned	Bonus Fire Magic	pct	0	chance of an extra level in the path
+fireempower	Fire Elemental Size	signed	0	fire elementals it summons are this much larger
+firepower	Fire Power	v	0	stronger per step of Heat in the province, weaker in Cold
+firerange	Fire Ritual Range	signed	0	fire rituals reach this many provinces farther
+fireres	Fire Res	v	0	fire and heat damage reduced by the value, then by a percentage of the rest; 5+ ignores heat-aura fatigue
+fireshield	Fire Shield	v	0	melee attackers take this much fire damage (less with long weapons)
+firstshape	Natural Shape	unit	0	the stronger form it returns to
+fixedname	fixedname	hide	0	
+fixedresearch	Fixed Research	v	0	always produces this many research points
+fixforgebonus	Forge Bonus	v	0	items cost this many gems less to forge; adds to the Forge Bonus of carried items (Dwarven Hammer 2); spread over the paths of a two-path item
+float	Floating	flag	0	crosses rivers, ignores snow; counts as forest and swamp survival
+flying	Flying	flag	0	crosses several provinces and enemy lands in one move; cannot fly in a storm
+foreignmagicboost	Foreign Magic Boost	v	0	
+forestshape	Forest Shape	unit	0	
+forestsurvival	Forest Survival	flag	0	no movement penalty in forests
+forgebonus	Forge Bonus	pct	0	items cost this percent fewer gems to forge
+formationfighter	Formation Fighter	signed	0	positive: packs more fighters per square; negative: fewer
+fortkill	Destroys Forts	pct	0	
+gemprod	Generates Gems	v	0	gems made every month (number and path letter)
+glamour	Glamour	flag	1	mirror images in battle; hidden from scouts inside its own lands; enemy true sight or spirit sight ends it
+glamourman	Glamour Manipulator	flag	0	counts as a glamour mage for upholding illusions
+growhp	Grows Above HP	v	0	changes to its larger shape above this many hit points
+guardianspiritmodifier	Guardian Spirit	signed	0	
+haltheretic	Halt Heretic	v	0	awe against sacred units of other faiths
+heal	Recuperation	flag	0	heals its afflictions over time (until it grows old)
+heat	Heat Aura	v	2	heats nearby units, friend and foe: fatigue unless fire resistant; stronger in hot provinces
+heathensummon	Lord Over Heathens	v	0	can muster cannibal warriors; more in turmoil
+heatrec	Heat Recruit	flag	0	
+heretic	Heretic	v	2	lowers the dominion in the province it stands in, also your own: keep it in enemy dominion
+holycost	Holy Cost	hide	0	
+homesick	Homesick	pct	2	loses this percent of max HP each month away from its home province
+horror	Horror	v	0	
+horrordeserter	Horror Deserter	pct	2	chance each month that the horror leaves your service
+horrormark	Horror Marks Attackers	v	0	melee attackers get horror marked
+horrormarked	Horror Marked	flag	2	horrors are drawn to it and attack it first
+horsetattoo	Horse Tattoo	flag	0	when awakened by magic: limited invulnerability and skilled rider
+hpoverflow	HP Overflow	flag	0	
+iceforging	Ice Forging	v	0	adds resources to its fort in cold provinces
+iceprot	Ice Protection	v	1	protection rises with each step of Cold in the province and falls with Heat
+illusion	Illusion	flag	0	an illusion; immune to transformation spells
+immobile	Immobile	flag	2	cannot move on the map (only by magic)
+immortal	Immortal	flag	1	if killed in friendly dominion it reforms at home after some months; dies for good outside your dominion
+inanimate	Inanimate	flag	1	lifeless construct: immune to disease, sleep, drain life, polymorph; not healed by regeneration or healers
+incorporate	Incorporate	v	0	heals by absorbing swallowed victims
+incprovdef	Defence Organizer	v	0	raises province defence each month
+incunrest	Unrest Per Turn	signed	1	raises unrest in its province by this much each month (negative: lowers it)
+indepmove	Independent Move	hide	0	
+indepspells	Research Level If Independent	hide	0	
+indepstay	Stops Upon Reaching Throne	hide	0	
+infernoret	Inferno Returning	pct	0	chance each month to vanish back to its home plane
+inquisitor	Inquisitor	flag	0	priest level doubled when preaching against enemy dominion
+insane	Insane	pct	2	chance each month that the commander ignores its orders and does something else
+insanify	Insanifies Province	v	1	
+inspirational	Inspirational	signed	0	adds this much morale to all troops the commander leads (negative: uninspiring)
+invisible	Invisible	flag	1	only spirit sight sees it; melee attackers without it get a large attack penalty
+invulnerable	Invulnerability	v	1	this much natural protection against non-magical weapons only; magic weapons and spells ignore it
+ironvul	Iron Vulnerability	v	2	takes extra damage from ordinary iron weapons (not arrows)
+isadaeva	isadaeva	hide	0	
+isashah	isashah	hide	0	
+isayazad	isayazad	hide	0	
+ivylord	Ivy Lord	v	0	more vine men arrive with each summoning
+kokytosret	Kokytos Returning	pct	0	chance each month to vanish back to its home plane
+lamialord	Lamia Bonus	v	0	
+lanceok	Lance OK	flag	0	
+landdamage	Damage On Land	pct	2	loses this percent of max HP each month it spends on dry land
+landenc	Land Encumbrance	v	2	gains this much extra fatigue when fighting on dry land
+landshape	Land Shape	unit	0	its form on land
+latehero	Minimum Hero Arrival Turn	hide	0	
+leper	Reaper	pct	2	spreads disease and unrest in its province
+lich	Lich Shape	unit	0	
+localsun	Counts As Sun	flag	0	
+magicbeing	Magic Being	flag	1	only mages and commanders with magic leadership can lead it
+magicboostA	Air Magic Boost	signed	0	
+magicboostALL	All Magic Paths	signed	1	added to every magic path it has (negative: weaker in this shape)
+magicboostD	Death Magic Boost	signed	0	
+magicboostE	Earth Magic Boost	signed	0	
+magicboostF	Fire Magic Boost	signed	0	
+magicboostN	Nature Magic Boost	signed	0	
+magicboostS	Astral Magic Boost	signed	0	
+magicboostW	Water Magic Boost	signed	0	
+magicpower	Magic Power	v	0	stronger per step of Magic in the province, weaker in Drain
+magicstudy	Magically Attuned Researcher	flag	0	double effect of the Magic scale on its research (Drain hurts double)
+makepearls	Pearl Cultivator	v	0	can turn this many water gems a month into astral pearls
+mason	Mason	flag	0	can build a fort one step better than the nation normally can
+mastersmith	Master Smith	signed	0	added to all its magic paths when forging items (negative: inept smith)
+maxdeadhp	Max Corpse HP	v	0	
+mindcollar	Damage On Rout	v	2	takes damage if it routs
+mindless	Mindless	flag	1	morale 50: never routs; immune to mind spells such as charm and mind burn
+mindslime	Mind Slimer	v	0	slows everyone near it; beings with void sanity are immune
+mindvessel	Mind Vessel	v	0	a mindless body run by its master; dies soon after the master
+minprison	Minimum Imprison	hide	0	
+minsizeleader	Min Commander Size	v	2	can only be led by a commander of at least this size
+mobilearcher	Mobile Archer	flag	0	mounted unit that can fire while moving
+moralebonus	Morale Bonus	signed	0	
+moregrowth	Province Growth	signed	0	shifts its province's Growth scale (negative: toward Death)
+moreheat	Province Heat	signed	0	shifts its province's temperature (negative: toward Cold)
+moreluck	Province Luck	signed	0	shifts its province's Luck scale (negative: toward Misfortune)
+moremagic	Province Magic	signed	0	shifts its province's Magic scale (negative: toward Drain)
+moreorder	Province Order	signed	0	shifts its province's Order scale (negative: toward Turmoil)
+moreprod	Province Productivity	signed	0	shifts its province's Productivity scale (negative: toward Sloth)
+mountainrec	Cheaper In Mountains	v	0	gold cheaper in highland and mountain provinces
+mountainsurvival	Mountain Survival	flag	0	reduced penalty in highlands; can use closed mountain passes
+mounted	Mounted	flag	0	
+mountedbeserk	Mounted Berserk	flag	0	can go berserk while mounted
+mountiscom	Mount Is Commander	flag	0	
+mountmnr	Mount	unit	0	the animal it rides; fights on if the rider dies (see the mount's own unit entry)
+mummification	Mummify Partner	unit	0	
+mummify	Mummifies Into	unit	0	returns as this mummy when it dies
+n_summon	n_summon	hide	0	
+natureattuned	Bonus Nature Magic	pct	0	chance of an extra level in the path
+naturerange	Nature Ritual Range	signed	0	nature rituals reach this many provinces farther
+neednoteat	Need Not Eat	flag	0	uses no supplies and cannot starve
+nobadevents	Fortune Teller	pct	0	chance to avert a bad event in its province
+nobarding	No Barding	flag	0	
+nofalldmg	No Fall Damage	flag	0	
+nofmounts	nofmounts	hide	0	
+nofriders	nofriders	hide	0	
+noheal	No Natural Healing	flag	2	does not regain lost hit points on its own; magic beings of this kind heal only in a province with a lab
+nohof	No-Hall-Of-Fame	hide	0	
+nomovepen	No Armor Move Penalty	flag	0	armor does not reduce its map move
+norange	Fires Without Stopping	flag	0	
+noriverpass	Cannot Cross Rivers	flag	2	cannot cross a river even when it is frozen
+nothrowoff	No Throw Off	flag	0	
+nowish	No Wish	flag	0	cannot be wished for
+offscriptresearch	Off Script Research Level	hide	0	
+older	Start Age Modifier	hide	0	
+onebattlespell	Casts Each Battle	spell	0	casts this spell for free at the start of every battle
+onisummon	Oni Summoner	pct	0	chance each month to attract ko-oni where there is unrest or turmoil
+overcharged	Overcharged	v	0	
+ownblood	Uses Own Blood	flag	0	
+patience	Patience	v	0	assassin: higher chance to catch the target without bodyguards
+patrolbonus	Patrol Bonus	signed	0	counts as this many extra (or fewer) patrollers
+petrificationimmune	Petrification Immunity	pct	0	
+petrify	Petrifies Attackers	flag	0	melee attackers may turn to stone
+pierceres	Pierce Resistant	flag	0	half damage from piercing weapons (arrows, spears)
+pillagebonus	Pillage Bonus	signed	0	pillages as if this many more units
+plaguedoctor	Plague Doctor	v	0	removes disease from units in its province and turns it into death gems
+plainshape	Normal Shape	unit	0	
+plant	Plant	flag	0	a plant being
+poisonarmor	Poison Barbs	v	0	anyone striking it with a short weapon (length 0-1) is poisoned
+poisoncloud	Poison Cloud	v	2	surrounded by poison fumes that hurt nearby units, friend and foe: keep it away from your own troops
+poisonres	Poison Res	v	0	poison damage reduced by the value, then by a percentage of the rest
+poisonskin	Poison Skin	v	0	touching it paralyzes; large beings resist better
+polyimmune	Polymorph Immunity	flag	0	
+pooramphibian	Poor Amphibian	flag	0	enters sea and land, but fights worse under water (half speed, att -1, def -2, enc +1)
+popkill	Kills Population	v	2	this many people die in its province every month
+popspy	Population Spy	flag	0	while hidden reports population, income and province defence
+powerofdeath	Power Of Death	v	0	stronger per step of Death in the province, weaker in Growth
+preanimator	Priest Reanimation	v	0	bonus when reanimating with priest powers
+pretenderstartsite	Pretender Start Site	v	0	
+prophetshape	Prophet Shape	unit	0	
+raiseonkill	Raises Victims As Soulless	pct	0	units it kills may rise as soulless under your control
+raiseshape	Raises Victims As	unit	0	units it kills rise as this unit
+reanimator	Passive Corpse Reanimation	v	0	
+reanimpriest	Reanimator Priest	flag	0	can reanimate the dead with its priest level
+reconstruction	Reconstruction	pct	0	regeneration for an inanimate being
+reformingflesh	Reforming Flesh	pct	0	regeneration for an undead being
+reformtime	Reform Time Modifier	signed	0	months added to (or taken from) the time an immortal needs to reform
+regainmount	Regains Mount	flag	0	gets a new mount after losing one
+regeneration	Regeneration	pct	0	heals this percent of max HP every combat round; fewer afflictions
+reincarnation	Reincarnation	flag	0	may be reborn as another being after death
+reinvigoration	Reinvigoration	v	0	recovers this much fatigue every combat round
+reqlab	Requires Lab	flag	0	can be recruited only where there is a lab
+reqtemple	Requires Temple	flag	0	can be recruited only where there is a temple
+researchbonus	Research Bonus	signed	0	added to (or taken from) its research points each month
+researchwithoutmagic	Researches Without Magic	flag	0	can research although it has no magic paths
+resources	Provides Resources	v	0	adds resources to the fort it stands in
+sailingmaxunitsize	Sailing Max Unit Size	v	0	
+sailingshipsize	Sailing	v	0	commander can carry troops of this total size across the sea
+saltvul	Salt Vulnerability	v	0	harmed and stunned by salt attacks
+scalewalls	Scales Walls	flag	0	enters and leaves besieged forts unseen
+scarsouls	Scar Souls	pct	0	
+secondshape	Wounded Shape	unit	1	turns into this unit when its hit points run out instead of dying (see that unit)
+seduce	Seduction	v	0	lures an enemy commander of the other sex to your side (target rolls morale against the value)
+sendlesserhorrormult	Send Lesser Horror Multiplier	hide	0	
+shapechange	Shape Changer	unit	0	can change into this shape at will (stats differ: see that unit)
+shatteredsoul	Shattered Soul	pct	2	chance that this dead god ignores its orders
+shockres	Shock Res	v	0	shock damage reduced by the value, then by a percentage of the rest
+shrinkhp	Shrinks Below HP	v	0	changes to its smaller shape below this many hit points
+siegebonus	Siege Bonus	signed	0	adds this much siege strength when breaking walls
+singlebattle	Levy	flag	2	leaves after one battle
+skilledrider	Skilled Rider	v	0	raises its mount's morale and defence
+skirmisher	Skirmisher	flag	0	no morale penalty in skirmish or sparse formations
+slashres	Slash Resistant	flag	0	half damage from slashing weapons
+slave	Slave	flag	2	very low morale unless led by a taskmaster; half upkeep
+slaver	Captures Slaves	unit	0	
+slaverbonus	Slaver Bonus	v	0	
+sleepaura	Sleep Aura	v	0	nearby enemies fall asleep unless they resist; mindless, inanimate and undead are immune
+slimer	Slimer	v	0	melee attackers get slimed (slowed)
+slothresearch	Sloth Research	v	0	researches better in Sloth, worse in Productivity
+smartmount	Smart Mount	pct	0	chance a riderless mount walks home, to be recruited again at half price
+snaketattoo	Snake Tattoo	flag	0	when awakened by magic: limited invulnerability and magic resistance
+snowmove	Snow Move	flag	0	moves unhindered in snow
+sorceryrange	Sorcery Ritual Range	signed	0	sorcery rituals reach this many provinces farther
+speciallook	Speciallook	hide	0	
+spellsinger	Spell Singer	flag	0	casts slower but with far less fatigue (not divine spells)
+spikebarbs	Spike Barbs	v	0	anyone striking it with a short weapon takes 1 damage
+spiritform	Spiritform	flag	0	immune to transformation spells, petrification, disease and bleeding; healers cannot treat it
+spiritsight	Spirit Sight	flag	0	no darkness penalty; sees invisible units
+spreadchaos	Spreads Turmoil	v	0	
+spreaddeath	Spreads Death	v	0	
+spreaddom	Spreads Dominion	v	0	one extra dominion spread chance per point each month
+spreadgrowth	Spreads Growth	v	0	
+spreadorder	Spreads Order	v	0	
+springpower	Spring Power	v	0	more hit points in spring, fewer in autumn
+spy	Spy	flag	0	while hidden reports income, unrest, defence and can stir unrest
+standard	Standard	signed	0	adds this much morale to its whole squad
+startaff	Starting Affliction Chance	pct	0	chance to arrive with an affliction
+startheroab	Heroic Ability Chance	pct	0	
+startingaff	Starts With Affliction	v	0	
+startitem	Starts With Item	item	0	
+stealthy	Stealthy	v	0	can sneak through enemy land; the value is roughly the patrollers needed for a 50% chance to catch it
+stonebeing	Stone Being	flag	0	made of stone: immune to petrification
+stormimmune	Flies In Storms	flag	0	can fly during storms
+stormpower	Storm Power	v	0	stronger during storms
+stunimmunity	Stun Immunity	flag	0	
+stupid	Stupid	flag	2	sometimes stands idle or attacks an ally in battle
+stygianguide	Stygian Guide	pct	0	chance to save army members from dying on the Stygian Paths
+succubus	Dream Seduction	v	0	seduces an enemy commander through dreams from a neighbouring province
+summerpower	Summer Power	v	0	more hit points in summer, fewer in winter
+summon	Summon Allies	unit	0	a commander of this kind can summon these units as a monthly order
+summon1	Summons Each Turn	unit	0	
+summon5	Summon Allies x5	unit	0	
+sunawe	Sun Awe	v	0	awe while the sun shines on it
+supplybonus	Supply Bonus	signed	0	produces this many supplies in its province
+swampsurvival	Swamp Survival	flag	0	no movement or combat penalty in swamps
+swimming	Swimming	flag	0	crosses rivers on the map; small penalty under water
+taskmaster	Taskmaster	v	0	raises the morale of slaves it leads
+teleport	Teleporter	flag	0	moves to any province in range regardless of terrain or enemies
+templetrainer	Trains In Temple	unit	0	one such priest per temple produces this sacred unit
+theftofthesunawe	Theft Of The Sun Awe	v	0	awe that needs darkness
+thronekill	Destroys Thrones	pct	0	
+tightrein	Tight Rein	flag	0	undisciplined units it leads may use formations and take battle orders
+tmpastralgems	Temp Astral Gems	v	0	free gems of this path in every battle
+tmpfiregems	Temp Fire Gems	v	0	free gems of this path in every battle
+trample	Trample	flag	1	charges through smaller units instead of using weapons; cannot trample units of its own size or larger
+trampswallow	Swallow	flag	0	swallows victims it tramples
+triple3mon	triple3mon	hide	0	
+triplegod	Triple God	flag	1	three pretenders that are one being: much weaker in magic when apart
+triplegodmag	triplegodmag	hide	0	
+truesight	True Sight	flag	0	sees through illusions and glamour; no penalty against invisible or blurred units
+turmoilsummon	Summons In Turmoil	unit	0	
+twiceborn	Twiceborn Shape	unit	0	returns as this unit after death if the Twiceborn ritual was cast on it
+uncurableaffliction	Uncurable Affliction	v	0	
+undead	Undead	flag	1	needs undead leadership (undead commanders, death or blood mages); eats nothing, no disease or old age; priests can banish it
+undisciplined	Undisciplined	flag	2	only skirmish formation and no specific battle orders; weaker at siege defence and patrol
+undying	Undying	v	0	keeps fighting on negative hit points, then dies after the battle
+unify	unify	hide	0	
+unique	Unique	flag	0	only one can exist
+unseen	Unseen	flag	0	invisible until wounded
+unsurr	Unsurroundable	v	0	can be attacked this many extra times in a round before its defence drops
+unteleportable	Not Teleportable	flag	1	no ritual or item can move it across the map
+uwbug	Underwater Bug	hide	0	
+uwdamage	Damage Under Water	pct	2	loses this percent of max HP each month it spends under water
+uwfireshield	Underwater Fire Shield	v	0	a fire shield that works under water
+uwheat	Heat Aura (Underwater Too)	v	2	a heat aura that also works under water
+uwpathboost	Underwater Path Boost	v	0	
+uwregen	Underwater Regeneration	pct	0	regenerates this percent of max HP a round, only under water
+verystupid	Very Stupid	flag	2	attacks anyone near it, friend or foe
+voidsanity	Void Sanity	v	0	resists insanity from the void and sleep effects
+voidsum	Void Summoning	signed	0	bonus skill when summoning from the Void Gate
+wastesurvival	Wasteland Survival	flag	0	survives better without supplies in wastes
+waterattuned	Bonus Water Magic	pct	0	chance of an extra level in the path
+waterbreathing	Water Breathing	v	0	commander can take an army of limited size under water
+waterempower	Water Elemental Size	signed	0	water elementals it summons are this much larger
+watershape	Sea Shape	unit	0	its form under water
+winterpower	Winter Power	v	0	more hit points in winter, fewer in summer
+wintersummon1d3	Summons Every Winter	unit	0	
+wolf	Wolf	flag	0	
+wolftattoo	Wolf Tattoo	flag	0	when awakened by magic: limited invulnerability and attack
+woundfend	Affliction Resistance	v	0	reduced chance of battle afflictions
+xpshape	Experienced Shape	v	0	is promoted to its next unit number after this much experience
+yearturn	Power Of The Turning Year	v	0	stronger at the height of each season

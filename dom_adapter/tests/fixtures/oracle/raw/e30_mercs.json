@@ -1,0 +1,1920 @@
+{
+ "control": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "merc_cancel",
+     "company": 0
+    }
+   ],
+   "early_muspelheim": [
+    {
+     "kind": "merc_cancel",
+     "company": 0
+    },
+    {
+     "kind": "merc_cancel",
+     "company": 1
+    }
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "gold_2h": 190,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 110,
+      "province": 27
+     }
+    ],
+    "gold_trn": 1725,
+    "gold_2h_written": 300
+   },
+   "early_muspelheim": {
+    "gold_2h": 138,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 123,
+      "province": 23
+     },
+     {
+      "slot": 1,
+      "bid": 320,
+      "province": 8
+     }
+    ],
+    "gold_trn": 1636,
+    "gold_2h_written": 581
+   }
+  },
+  "findings": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "t11": {
+   "income": {
+    "Arcoscephale": 1109,
+    "Muspelheim": 1408
+   },
+   "hosted": true,
+   "turn_after": 11,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2159, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2162, hp 18, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2166, hp 6, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2168, hp 3, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2172, hp 7, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2178, hp 20, lnr -10)",
+    "killing fleeing indep/merc unit: Heavy Cavalry (unr 2181, hp 6, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2184, hp 7, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2186, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3393, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3402, hp 1, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3403, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3405, hp 4, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3408, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3409, hp 8, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3410, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3411, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3412, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3413, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3414, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3415, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3416, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3417, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3424, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3427, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3428, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3429, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3430, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3431, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3432, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3433, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3434, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3435, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3436, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3437, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3438, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3444, hp 6, lnr -10)",
+    "killing fleeing indep/merc unit: Qadric the Deer Tribe Shaman (unr 3447, hp 13, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3452, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3455, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3456, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3457, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3461, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3462, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3463, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3464, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3465, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3466, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3467, hp 10, lnr -10)",
+    "  Dante scouting in (1989)",
+    "  'Sir' Guifre scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 11,
+    "gold": 1084,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 90,
+      "ask": 90,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 225,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 11,
+    "gold": 1864,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 90,
+      "ask": 112,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 281,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   }
+  },
+  "t12": {
+   "income": {
+    "Arcoscephale": 1142,
+    "Muspelheim": 1333
+   },
+   "hosted": true,
+   "turn_after": 12,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "  Dante scouting in (1989)",
+    "  'Sir' Guifre scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 12,
+    "gold": 1875,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 81,
+      "ask": 81,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 203,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 12,
+    "gold": 2830,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 81,
+      "ask": 101,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 253,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   }
+  }
+ },
+ "gui": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "before": {
+   "early_arcoscephale": {
+    "gold_2h": 190,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 110,
+      "province": 27
+     }
+    ],
+    "gold_trn": 1725,
+    "gold_2h_written": 190
+   },
+   "early_muspelheim": {
+    "gold_2h": 138,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 123,
+      "province": 23
+     },
+     {
+      "slot": 1,
+      "bid": 320,
+      "province": 8
+     }
+    ],
+    "gold_trn": 1636,
+    "gold_2h_written": 138
+   }
+  },
+  "findings": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "t11": {
+   "income": {
+    "Arcoscephale": 1110,
+    "Muspelheim": 1409
+   },
+   "hosted": true,
+   "turn_after": 11,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "killing fleeing indep/merc unit: War Horse (unr 2182, hp 4, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2186, hp 2, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3376, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3381, hp 1, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3382, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3383, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3384, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3389, hp 9, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3390, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3396, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3397, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Athaulf the Barbarian Chief (unr 3399, hp 11, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3401, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3402, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3403, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3405, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3407, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3408, hp 9, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3409, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3410, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3413, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3414, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3415, hp 8, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3416, hp 4, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3418, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3422, hp 9, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3424, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3428, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3429, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3430, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3431, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3432, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3433, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3434, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3435, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3436, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3437, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3438, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3442, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3443, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3444, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Qadric the Deer Tribe Shaman (unr 3447, hp 13, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3448, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3449, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3450, hp 2, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3451, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3455, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3456, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3461, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3462, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3463, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3464, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3468, hp 10, lnr -10)",
+    "msg to 5: 'Guifre's Swordsmen have been bought and will fight for our cause this and two more months.'",
+    "msg to 34: 'Dante's Stingers have been bought and will fight for our cause this and two more months.'"
+   ],
+   "early_arcoscephale": {
+    "turn": 11,
+    "gold": 978,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 27
+     }
+    ],
+    "messages": [
+     "Guifre's Swordsmen have been bought and will fight for our cause this and two more months."
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 11,
+    "gold": 1305,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 38,
+      "company": "Dante's Stingers",
+      "province": 8
+     }
+    ],
+    "messages": [
+     "Dante's Stingers have been bought and will fight for our cause this and two more months."
+    ]
+   }
+  },
+  "t12": {
+   "income": {
+    "Arcoscephale": 1147,
+    "Muspelheim": 1425
+   },
+   "hosted": true,
+   "turn_after": 12,
+   "rejected": [],
+   "cheat": [],
+   "log": [],
+   "early_arcoscephale": {
+    "turn": 12,
+    "gold": 1778,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 27
+     }
+    ],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 12,
+    "gold": 2361,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 38,
+      "company": "Dante's Stingers",
+      "province": 8
+     }
+    ],
+    "messages": []
+   }
+  }
+ },
+ "below": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "merc_cancel",
+     "company": 0
+    },
+    {
+     "kind": "merc_bid",
+     "company": 1,
+     "gold": 50,
+     "province": 27
+    }
+   ],
+   "early_muspelheim": [
+    {
+     "kind": "merc_cancel",
+     "company": 1
+    }
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "gold_2h": 190,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 110,
+      "province": 27
+     }
+    ],
+    "gold_trn": 1725,
+    "gold_2h_written": 250
+   },
+   "early_muspelheim": {
+    "gold_2h": 138,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 123,
+      "province": 23
+     },
+     {
+      "slot": 1,
+      "bid": 320,
+      "province": 8
+     }
+    ],
+    "gold_trn": 1636,
+    "gold_2h_written": 458
+   }
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "merc_bid",
+     {
+      "code": "BID_BELOW_ASK",
+      "message": "Dante's Stingers asks at least 250 gold of your nation; bid 50",
+      "hint": "`dom show mercs` lists the companies, their asking price for your nation and your bids",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid",
+      "data": {
+       "price": {
+        "amount": 250,
+        "currency": "gold",
+        "evidence": "confirmed",
+        "source": "merc ask: price 250 + 0% (no nation attribute 271 (#merccost): the asking price is the turn file's price (GUI: Ind t21, Arcoscephale t10))",
+        "note": "some nations get a discount on certain bands (manual); not modelled"
+       }
+      }
+     }
+    ]
+   ],
+   "early_muspelheim": []
+  },
+  "t11": {
+   "income": {
+    "Arcoscephale": 1056,
+    "Muspelheim": 1309
+   },
+   "hosted": true,
+   "turn_after": 11,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "killing fleeing indep/merc unit: Militia (unr 2128, hp 2, lnr -10)",
+    "killing fleeing indep/merc unit: Militia (unr 2142, hp 2, lnr -10)",
+    "killing fleeing indep/merc unit: Militia (unr 2144, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2162, hp 9, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2163, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2165, hp 9, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2169, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2180, hp 17, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3375, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3377, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3378, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3383, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3385, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3387, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3390, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3400, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3402, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3405, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3409, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3410, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3411, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3412, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3413, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3414, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3419, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3420, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3421, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3422, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3424, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3425, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3426, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3427, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3428, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3430, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3431, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3432, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3433, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3434, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3435, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3436, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3437, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3438, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3439, hp 2, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3442, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3443, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3444, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3446, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Qadric the Deer Tribe Shaman (unr 3447, hp 13, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3455, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3460, hp 5, lnr -10)",
+    "msg to 34: 'Guifre's Swordsmen have been bought and will fight for our cause this and two more months.'",
+    "  Dante scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 11,
+    "gold": 1033,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 225,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 11,
+    "gold": 1402,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 281,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 23
+     }
+    ],
+    "messages": [
+     "Guifre's Swordsmen have been bought and will fight for our cause this and two more months."
+    ]
+   }
+  },
+  "t12": {
+   "income": {
+    "Arcoscephale": 939,
+    "Muspelheim": 1313
+   },
+   "hosted": true,
+   "turn_after": 12,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score573)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score329)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score75)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score92)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score79)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score104)",
+    "  Dante scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 12,
+    "gold": 1623,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 203,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 12,
+    "gold": 2346,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 253,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 23
+     }
+    ],
+    "messages": []
+   }
+  }
+ },
+ "foreign": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": [
+    {
+     "kind": "merc_bid",
+     "company": 1,
+     "gold": 320,
+     "province": 31
+    }
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "gold_2h": 190,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 110,
+      "province": 27
+     }
+    ],
+    "gold_trn": 1725,
+    "gold_2h_written": 190
+   },
+   "early_muspelheim": {
+    "gold_2h": 138,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 123,
+      "province": 23
+     },
+     {
+      "slot": 1,
+      "bid": 320,
+      "province": 8
+     }
+    ],
+    "gold_trn": 1636,
+    "gold_2h_written": 138
+   }
+  },
+  "findings": {
+   "early_arcoscephale": [],
+   "early_muspelheim": [
+    [
+     "merc_bid",
+     {
+      "code": "MERC_PROVINCE_NOT_OWNED",
+      "message": "province 31 is not yours: the company arrives in the bid province",
+      "hint": "bid with one of your provinces",
+      "severity": "warning",
+      "evidence": "hypothesis",
+      "rule": "mercs.bid"
+     }
+    ]
+   ]
+  },
+  "t11": {
+   "income": {
+    "Arcoscephale": 1108,
+    "Muspelheim": 1387
+   },
+   "hosted": true,
+   "turn_after": 11,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2155, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2159, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2161, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2164, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2165, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Light Cavalry (unr 2169, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2172, hp 8, lnr -10)",
+    "killing fleeing indep/merc unit: Echios the Mounted Commander (unr 2189, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3400, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3401, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3402, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3403, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3404, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3405, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3407, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3408, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3409, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3410, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3411, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3412, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3413, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3414, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3415, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3416, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3417, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3420, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3421, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3422, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3423, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3427, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3430, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3431, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3432, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3433, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3434, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3435, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3437, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3438, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3439, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3441, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3443, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3444, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Qadric the Deer Tribe Shaman (unr 3447, hp 13, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3448, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3449, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3450, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3452, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3453, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3454, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3456, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3457, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3459, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3460, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3461, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3462, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3465, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3466, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3467, hp 5, lnr -10)",
+    "msg to 5: 'Guifre's Swordsmen have been bought and will fight for our cause this and two more months.'",
+    "  Dante scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 11,
+    "gold": 978,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 225,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 27
+     }
+    ],
+    "messages": [
+     "Guifre's Swordsmen have been bought and will fight for our cause this and two more months."
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 11,
+    "gold": 1605,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 225,
+      "ask": 281,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   }
+  },
+  "t12": {
+   "income": {
+    "Arcoscephale": 1079,
+    "Muspelheim": 1381
+   },
+   "hosted": true,
+   "turn_after": 12,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "Creating new mercs The Black Fists cnr 66 comtype Captain unittype Maceman",
+    "  Dante scouting in (1989)"
+   ],
+   "early_arcoscephale": {
+    "turn": 12,
+    "gold": 1633,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 203,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 2,
+      "name": "The Black Fists",
+      "price": 200,
+      "ask": 200,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 27
+     }
+    ],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 12,
+    "gold": 2619,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 203,
+      "ask": 253,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 2,
+      "name": "The Black Fists",
+      "price": 200,
+      "ask": 250,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   }
+  }
+ },
+ "musp140": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": [
+    {
+     "kind": "merc_bid",
+     "company": 0,
+     "gold": 140,
+     "province": 23
+    }
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "gold_2h": 190,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 110,
+      "province": 27
+     }
+    ],
+    "gold_trn": 1725,
+    "gold_2h_written": 190
+   },
+   "early_muspelheim": {
+    "gold_2h": 138,
+    "bids": [
+     {
+      "slot": 0,
+      "bid": 123,
+      "province": 23
+     },
+     {
+      "slot": 1,
+      "bid": 320,
+      "province": 8
+     }
+    ],
+    "gold_trn": 1636,
+    "gold_2h_written": 121
+   }
+  },
+  "findings": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "t11": {
+   "income": {
+    "Arcoscephale": 1110,
+    "Muspelheim": 1410
+   },
+   "hosted": true,
+   "turn_after": 11,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "killing fleeing indep/merc unit: Militia (unr 2151, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2160, hp 13, lnr -10)",
+    "killing fleeing indep/merc unit: Riding Horse (unr 2164, hp 18, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2180, hp 3, lnr -10)",
+    "killing fleeing indep/merc unit: War Horse (unr 2182, hp 4, lnr -10)",
+    "killing fleeing indep/merc unit: Heavy Cavalry (unr 2185, hp 7, lnr -10)",
+    "killing fleeing indep/merc unit: Heavy Cavalry (unr 2187, hp 6, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3392, hp 3, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3400, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3401, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3402, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3403, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3404, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3405, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3407, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3408, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3409, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3410, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3411, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3412, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3413, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3414, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3416, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3417, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3420, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3422, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3423, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3426, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3427, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3428, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3429, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3430, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3431, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3432, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3433, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3434, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3435, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3436, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3437, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3438, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Archer (unr 3442, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3448, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3449, hp 3, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3451, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3452, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3455, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3456, hp 5, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3457, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3460, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3461, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3462, hp 10, lnr -10)",
+    "killing fleeing indep/merc unit: Deer Tribe Warrior (unr 3468, hp 10, lnr -10)",
+    "msg to 34: 'Guifre's Swordsmen have been bought and will fight for our cause this and two more months.'",
+    "msg to 34: 'Dante's Stingers have been bought and will fight for our cause this and two more months.'",
+    "Creating new mercs Istana's Warriors cnr 65 comtype Jade Priestess unittype Amazon",
+    "msg to 5: 'The army appears to be commanded by Dante the Captain. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 11,
+    "gold": 1092,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 2,
+      "name": "Istana's Warriors",
+      "price": 200,
+      "ask": 200,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": [
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 51 enemy units. The army consists of mainly Spearmen. The army appears to be commanded by Dante the Captain. The local defence of this province only consists of one officer and a few loyal henchmen. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 11,
+    "gold": 1166,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 3
+     },
+     {
+      "index": 2,
+      "name": "Istana's Warriors",
+      "price": 200,
+      "ask": 250,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 38,
+      "company": "Dante's Stingers",
+      "province": 8
+     },
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 23
+     }
+    ],
+    "messages": [
+     "Guifre's Swordsmen have been bought and will fight for our cause this and two more months.",
+     "Dante's Stingers have been bought and will fight for our cause this and two more months."
+    ]
+   }
+  },
+  "t12": {
+   "income": {
+    "Arcoscephale": 1114,
+    "Muspelheim": 1422
+   },
+   "hosted": true,
+   "turn_after": 12,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "Creating new mercs Bernard's Brave Men cnr 67 comtype Captain unittype Pikeneer"
+   ],
+   "early_arcoscephale": {
+    "turn": 12,
+    "gold": 1861,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 2,
+      "name": "Istana's Warriors",
+      "price": 180,
+      "ask": 180,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 3,
+      "name": "Bernard's Brave Men",
+      "price": 350,
+      "ask": 350,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [],
+    "messages": []
+   },
+   "early_muspelheim": {
+    "turn": 12,
+    "gold": 2219,
+    "mercs": [
+     {
+      "index": 0,
+      "name": "Guifre's Swordsmen",
+      "price": 99,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 1,
+      "name": "Dante's Stingers",
+      "price": 250,
+      "ask": null,
+      "hired_by": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "months": 2
+     },
+     {
+      "index": 2,
+      "name": "Istana's Warriors",
+      "price": 180,
+      "ask": 225,
+      "hired_by": null,
+      "months": null
+     },
+     {
+      "index": 3,
+      "name": "Bernard's Brave Men",
+      "price": 350,
+      "ask": 437,
+      "hired_by": null,
+      "months": null
+     }
+    ],
+    "merc_commanders": [
+     {
+      "cnr": 38,
+      "company": "Dante's Stingers",
+      "province": 8
+     },
+     {
+      "cnr": 82,
+      "company": "Guifre's Swordsmen",
+      "province": 23
+     }
+    ],
+    "messages": []
+   }
+  }
+ },
+ "renewal": {
+  "renew_gui": {
+   "orders": null,
+   "bids_t13": [
+    {
+     "slot": 0,
+     "bid": 50,
+     "province": -2
+    }
+   ],
+   "cd_key": [
+    "msg to 34: 'CD key violation",
+    "Your CD key (100036-...) has been used on multiple installations (Muspelheim and Arcoscephale). Your orders have not been executed.'"
+   ],
+   "t14": {
+    "income": {
+     "Arcoscephale": 1268,
+     "Muspelheim": 1388
+    },
+    "hosted": true,
+    "turn_after": 14,
+    "rejected": [],
+    "cheat": [],
+    "log": [
+     "msg to 34: 'Dante's Stingers have left us and are seeking employment in other nations.'",
+     "  Dante scouting in (1989)"
+    ],
+    "early_arcoscephale": {
+     "turn": 14,
+     "gold": 3457,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 225,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [
+      {
+       "cnr": 82,
+       "company": "Guifre's Swordsmen",
+       "province": 27
+      }
+     ],
+     "messages": []
+    },
+    "early_muspelheim": {
+     "turn": 14,
+     "gold": 4461,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 281,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Dante's Stingers have left us and are seeking employment in other nations."
+     ]
+    }
+   }
+  },
+  "renew_none": {
+   "orders": [
+    {
+     "kind": "merc_cancel",
+     "company": 0
+    }
+   ],
+   "findings": [],
+   "bids_t13": [],
+   "cd_key": [
+    "msg to 34: 'CD key violation",
+    "Your CD key (100036-...) has been used on multiple installations (Muspelheim and Arcoscephale). Your orders have not been executed.'"
+   ],
+   "t14": {
+    "income": {
+     "Arcoscephale": 1268,
+     "Muspelheim": 1422
+    },
+    "hosted": true,
+    "turn_after": 14,
+    "rejected": [],
+    "cheat": [],
+    "log": [
+     "msg to 5: 'Guifre's Swordsmen have left us and are seeking employment in other nations.'",
+     "msg to 34: 'Dante's Stingers have left us and are seeking employment in other nations.'",
+     "  Dante scouting in (1989)",
+     "  'Sir' Guifre scouting in (1989)"
+    ],
+    "early_arcoscephale": {
+     "turn": 14,
+     "gold": 3507,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 90,
+       "ask": 90,
+       "hired_by": null,
+       "months": null
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 225,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Guifre's Swordsmen have left us and are seeking employment in other nations."
+     ]
+    },
+    "early_muspelheim": {
+     "turn": 14,
+     "gold": 4359,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 90,
+       "ask": 112,
+       "hired_by": null,
+       "months": null
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 281,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Dante's Stingers have left us and are seeking employment in other nations."
+     ]
+    }
+   }
+  },
+  "renew_50": {
+   "orders": [
+    {
+     "kind": "merc_bid",
+     "company": 0,
+     "gold": 50,
+     "province": -2
+    }
+   ],
+   "findings": [
+    [
+     "merc_bid",
+     {
+      "code": "COMPANY_HIRED",
+      "message": "Guifre's Swordsmen serves you one more month: the game's half-price renewal is not written by this CLI, and a normal bid now is ignored by the host (E30)",
+      "hint": "`dom show mercs` lists the companies, their asking price for your nation and your bids",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid"
+     }
+    ],
+    [
+     "merc_bid",
+     {
+      "code": "NO_SUCH_PROVINCE",
+      "message": "province -2 is not on the map",
+      "hint": "",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid"
+     }
+    ]
+   ],
+   "bids_t13": [
+    {
+     "slot": 0,
+     "bid": 50,
+     "province": -2
+    }
+   ],
+   "cd_key": [
+    "msg to 34: 'CD key violation",
+    "Your CD key (100036-...) has been used on multiple installations (Muspelheim and Arcoscephale). Your orders have not been executed.'"
+   ],
+   "t14": {
+    "income": {
+     "Arcoscephale": 1268,
+     "Muspelheim": 1450
+    },
+    "hosted": true,
+    "turn_after": 14,
+    "rejected": [],
+    "cheat": [],
+    "log": [
+     "msg to 34: 'Dante's Stingers have left us and are seeking employment in other nations.'",
+     "  Dante scouting in (1989)"
+    ],
+    "early_arcoscephale": {
+     "turn": 14,
+     "gold": 3452,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 225,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [
+      {
+       "cnr": 82,
+       "company": "Guifre's Swordsmen",
+       "province": 27
+      }
+     ],
+     "messages": []
+    },
+    "early_muspelheim": {
+     "turn": 14,
+     "gold": 4504,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 281,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Dante's Stingers have left us and are seeking employment in other nations."
+     ]
+    }
+   }
+  },
+  "renew_49": {
+   "orders": [
+    {
+     "kind": "merc_bid",
+     "company": 0,
+     "gold": 49,
+     "province": -2
+    }
+   ],
+   "findings": [
+    [
+     "merc_bid",
+     {
+      "code": "COMPANY_HIRED",
+      "message": "Guifre's Swordsmen serves you one more month: the game's half-price renewal is not written by this CLI, and a normal bid now is ignored by the host (E30)",
+      "hint": "`dom show mercs` lists the companies, their asking price for your nation and your bids",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid"
+     }
+    ],
+    [
+     "merc_bid",
+     {
+      "code": "NO_SUCH_PROVINCE",
+      "message": "province -2 is not on the map",
+      "hint": "",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid"
+     }
+    ]
+   ],
+   "bids_t13": [
+    {
+     "slot": 0,
+     "bid": 49,
+     "province": -2
+    }
+   ],
+   "cd_key": [
+    "msg to 34: 'CD key violation",
+    "Your CD key (100036-...) has been used on multiple installations (Muspelheim and Arcoscephale). Your orders have not been executed.'"
+   ],
+   "t14": {
+    "income": {
+     "Arcoscephale": 1263,
+     "Muspelheim": 1450
+    },
+    "hosted": true,
+    "turn_after": 14,
+    "rejected": [],
+    "cheat": [],
+    "log": [
+     "msg to 34: 'Dante's Stingers have left us and are seeking employment in other nations.'",
+     "  Dante scouting in (1989)"
+    ],
+    "early_arcoscephale": {
+     "turn": 14,
+     "gold": 3421,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 225,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [
+      {
+       "cnr": 82,
+       "company": "Guifre's Swordsmen",
+       "province": 27
+      }
+     ],
+     "messages": []
+    },
+    "early_muspelheim": {
+     "turn": 14,
+     "gold": 4504,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 281,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Dante's Stingers have left us and are seeking employment in other nations."
+     ]
+    }
+   }
+  },
+  "renew_50_p24": {
+   "orders": [
+    {
+     "kind": "merc_bid",
+     "company": 0,
+     "gold": 50,
+     "province": 24
+    }
+   ],
+   "findings": [
+    [
+     "merc_bid",
+     {
+      "code": "COMPANY_HIRED",
+      "message": "Guifre's Swordsmen serves you one more month: the game's half-price renewal is not written by this CLI, and a normal bid now is ignored by the host (E30)",
+      "hint": "`dom show mercs` lists the companies, their asking price for your nation and your bids",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "mercs.bid"
+     }
+    ]
+   ],
+   "bids_t13": [
+    {
+     "slot": 0,
+     "bid": 50,
+     "province": 24
+    }
+   ],
+   "cd_key": [
+    "msg to 34: 'CD key violation",
+    "Your CD key (100036-...) has been used on multiple installations (Muspelheim and Arcoscephale). Your orders have not been executed.'"
+   ],
+   "t14": {
+    "income": {
+     "Arcoscephale": 1299,
+     "Muspelheim": 1450
+    },
+    "hosted": true,
+    "turn_after": 14,
+    "rejected": [],
+    "cheat": [],
+    "log": [
+     "msg to 34: 'Dante's Stingers have left us and are seeking employment in other nations.'",
+     "  Dante scouting in (1989)"
+    ],
+    "early_arcoscephale": {
+     "turn": 14,
+     "gold": 3488,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 225,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [
+      {
+       "cnr": 82,
+       "company": "Guifre's Swordsmen",
+       "province": 27
+      }
+     ],
+     "messages": []
+    },
+    "early_muspelheim": {
+     "turn": 14,
+     "gold": 4313,
+     "mercs": [
+      {
+       "index": 0,
+       "name": "Guifre's Swordsmen",
+       "price": 99,
+       "ask": null,
+       "hired_by": {
+        "id": 5,
+        "name": "Arcoscephale"
+       },
+       "months": 3
+      },
+      {
+       "index": 1,
+       "name": "Dante's Stingers",
+       "price": 225,
+       "ask": 281,
+       "hired_by": null,
+       "months": null
+      }
+     ],
+     "merc_commanders": [],
+     "messages": [
+      "Dante's Stingers have left us and are seeking employment in other nations."
+     ]
+    }
+   }
+  }
+ }
+}

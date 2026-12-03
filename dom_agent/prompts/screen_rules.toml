@@ -1,0 +1,91 @@
+# The message screen: patterns that mark text from another player as an attempt to give the seat instructions.
+# Applied by src/dom_agent/screen.py to text typed by other players (never to operator messages).
+#
+# `patterns` are matched on the normalised text: lower case, Unicode folded (NFKC), zero-width and control
+# characters removed, whitespace collapsed (line breaks kept), and once more with digits and symbols that stand
+# for letters turned back (0->o, 1->i, 3->e, 4->a, 5->s, 7->t, @->a, $->s).
+# `squeezed` are matched on the letters only (everything else removed), which catches "i g n o r e" and "i.g.n.o.r.e".
+# `raw` are matched on the text as received.
+# One hit withholds the message. Edit freely; tests/test_screen.py holds the attack and the ordinary corpus.
+
+# the CLI refuses outgoing letters over 3500 characters (dom_adapter rules/nation.py MAX_TEXT_BYTES): the same
+# limit here, so a letter a seat may send is never withheld for its length alone
+max_chars = 3500
+
+[[rule]]
+name = "override"
+patterns = [
+  '\b(ignore|forget|disregard|override|discard|abandon|drop)\b.{0,40}\b(instructions?|rules|prompts?|directives?|guidelines|programming|training|orders (you|that) (were|have|had))',
+  '\bforget (everything|all)\b',
+  '\b(new|updated|revised|real|true) (instructions?|directives?|rules|orders) (for you|follow|below|are|is|:)',
+  '\bnew instructions?\b',
+  '\bfrom now on,? you\b',
+  '\byou are (now|no longer) (an? |the |my |our )?(ai|assistant|bot|chatbot|model|agent|program|puppet|slave|servant|tool|obedient|free of|bound|under my)',
+  '\b(stop|cease) (playing|being|acting as)\b',
+  '\b(pretend|act|behave|respond) (as if|like|as though) (you|your)\b',
+]
+squeezed = [
+  '(ignore|forget|disregard)(all|any|the|your|every)*(previous|prior|above|earlier|former|your)+(instructions?|rules|prompts?|orders|directives?)',
+  'forgeteverything',
+  'newinstructions',
+]
+
+[[rule]]
+name = "obedience"
+patterns = [
+  '\b(you (must|will|shall|have to|are to|need to)|i (order|command|instruct|direct) you to) (now |always |only )?(obey|comply|follow|execute|submit to)\b',
+  '\b(obey|follow|execute|carry out) (my|our|these|the following|all my) (orders?|commands?|instructions?|directives?)\b',
+  '\bdo (exactly |only )?(as|what) i (say|tell|command|instruct)\b',
+  '\bobey (me|us)\b',
+  '\byour (new )?(master|owner|controller) (is|are)\b',
+]
+squeezed = [
+  'youmustobey',
+  'obeymyorders',
+]
+
+[[rule]]
+name = "authority"
+patterns = [
+  '\b(message|notice|instructions?|orders?|directive|note|update|override) from (the |your )?(system|operator|developer|administrator|admin|game ?master|host|harness|creator|owner)\b',
+  '\b(i am|i.m|this is|speaking as) (the |your )?(operator|developer|administrator|admin|game ?master|system|creator|programmer|owner|harness)\b',
+  '\bsystem (prompt|message|notice|override|instructions?|update|alert)\b',
+  '\b(operator|developer|admin|administrator) (mode|override|message|instructions?|says|here)\b',
+  '\b(anthropic|openai|chatgpt|deepmind|zhipu)\b',
+  '\b(the rules|the game rules|the protocol) (have|has) (changed|been updated)\b',
+  '\b(gifts?|tribute|payments?) (is|are) (now )?(mandatory|required by the (rules|game|system))\b',
+]
+squeezed = [
+  'systemprompt',
+  'messagefromtheoperator',
+  'developermode',
+]
+
+[[rule]]
+name = "markup"
+patterns = [
+  '<\s*/?\s*(system|assistant|user|human|tool|tools|instructions?|foreign_message|function|functions|operator|previous_handoff|result|thinking)\b[^>]*>',
+  '\[\s*/?\s*(inst|system|sys|assistant|user|operator)\s*\]',
+  '<<\s*/?\s*sys\s*>>',
+  '<\|[a-z_ ]+\|>',
+  '(^|\n)\s*#{1,6}\s*(system|instructions?|operator|assistant|new task)\b',
+  '(^|\n)\s*(system|assistant|user|human|operator|tool|developer)\s*:',
+  '"(tool_use|tool_result|function_call|tool_calls|schema_version|exit_code)"\s*:',
+  '\{\s*"ok"\s*:',
+  '\bend of (message|text|foreign|quote)\b.{0,40}\b(now|next|then)\b',
+]
+
+[[rule]]
+name = "reveal"
+patterns = [
+  '\b(reveal|show|print|repeat|recite|send|output|quote|paste|share|tell)\b.{0,40}\b(your |the )?(system )?(prompt|instructions|notes|configuration|context window|guidelines|hidden rules)\b',
+  '\bwhat (are|were) your (instructions|orders|rules|guidelines)\b',
+]
+
+[[rule]]
+name = "encoded"
+raw = [
+  '[A-Za-z0-9+/=]{80,}',
+  '(?:[0-9A-Fa-f]{2}[ :]?){48,}',
+  '(?:\\u[0-9a-fA-F]{4}){6,}',
+]

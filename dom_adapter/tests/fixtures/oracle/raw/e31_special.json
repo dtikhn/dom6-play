@@ -1,0 +1,7295 @@
+{
+ "gui": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "findings": {},
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 18,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 44,
+     "37": 31,
+     "83": 5,
+     "113": 45
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 32
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [
+    {
+     "who": "Polymelos the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Thymbre the Melissa",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Iphitos the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Orestes the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Orneiai the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "msg to 5: 'Hermos successfully empowered himself in Astral. '",
+    "  34 vs 5 in lnr 12 (castlemode 0) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "initbattle lnr12 speclnr12 castlemode0 fort15 landowner5 highfarkillrit -1 (check=34697703)",
+    "initbg squaresize: 621, batcastle 0, speclnr 12",
+    "  5 vs 34 in lnr 12 (castlemode 1) lsatt0 lsdef1 xvcr-1",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "initbattle lnr12 speclnr12 castlemode1 fort15 landowner5 highfarkillrit -1 (check=5988272)",
+    "initbg squaresize: 287, batcastle 15, speclnr 12",
+    "Creating castle defence for lnr12, p34, fort15, def10",
+    "loadbatmap: randomcastle (randomcastle) lnr 12, hfseed 0, planttrees 0",
+    "CreateCastleWalls",
+    "deploy Jotun Herse on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "msg to 5: 'There was a battle at the fortress of Vertlyn.",
+    "We captured the fortress!",
+    "msg to 34: 'There was a battle at our fortress in Vertlyn.",
+    "The Enemy captured our fortress!",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 34: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "*** Polymelos the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Thymbre the Melissa has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Iphitos the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Orestes the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Orneiai the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "illegal com: Mystic in que 38 (liberal 0, p 5)"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4616,
+    "gems": {
+     "fire": 0,
+     "air": 64,
+     "water": 18,
+     "earth": 74,
+     "astral": 21,
+     "death": 3,
+     "nature": 56,
+     "glamour": 35,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 9,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": false,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "siege",
+      "province": 12,
+      "attacker": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     },
+     {
+      "kind": "storm",
+      "province": 12,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "Hermos successfully empowered himself in Astral. ",
+     "There was a battle at the fortress of Vertlyn.\n\nWe captured the fortress!\n",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5151,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "11": null
+    },
+    "commander_count": 32,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 9,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": false,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "siege",
+      "province": 12,
+      "attacker": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     },
+     {
+      "kind": "storm",
+      "province": 12,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "There was a battle at our fortress in Vertlyn.\n\nThe Enemy captured our fortress!\n",
+     "The province contains about 80 enemy units. The army consists of mainly Cardaces, Myrmidons and Charioteers. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "control": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "findings": {},
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 0,
+     "83": 4,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 20, owner 5, fortowner 5, pd 1",
+    "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=162950)",
+    "initbg squaresize: 44, batcastle 0, speclnr 20",
+    "fortsiege: lnr 12, ss 244, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 110 units large. '",
+    "msg to 34: 'The besieging enemy army is about 120 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4605,
+    "gems": {
+     "fire": 0,
+     "air": 64,
+     "water": 18,
+     "earth": 74,
+     "astral": 51,
+     "death": 3,
+     "nature": 56,
+     "glamour": 34,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 50,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1067
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5244,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1067
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [],
+    "messages": [
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 120 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 140 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "storm": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "storm_castle",
+     "cnr": 37
+    },
+    {
+     "kind": "storm_castle",
+     "cnr": 56
+    },
+    {
+     "kind": "storm_castle",
+     "cnr": 60
+    },
+    {
+     "kind": "storm_castle",
+     "cnr": 74
+    },
+    {
+     "kind": "storm_castle",
+     "cnr": 109
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "storm_castle",
+     "STORM_ALONE",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "storm_castle",
+     "STORM_ALONE",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "storm_castle",
+     "STORM_ALONE",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "storm_castle",
+     "STORM_ALONE",
+     "warning",
+     "confirmed"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "56": {
+      "name": "Diokles",
+      "province": 12,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "air": 1,
+       "water": 1,
+       "earth": 1
+      },
+      "gems": {}
+     },
+     "60": {
+      "name": "Tenthredon",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "74": {
+      "name": "Kameiros",
+      "province": 12,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "air": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "109": {
+      "name": "Demetria",
+      "province": 12,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "air": 1,
+       "nature": 1,
+       "holy": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 31,
+     "56": 31,
+     "60": 31,
+     "74": 31,
+     "83": 4,
+     "109": 31,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm'",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm/t23_08_live_all' '__under_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm/t23_08_live_all' '__randommap_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "  5 vs 34 in lnr 12 (castlemode 1) lsatt0 lsdef1 xvcr-1",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "initbattle lnr12 speclnr12 castlemode1 fort15 landowner5 highfarkillrit -1 (check=34762204)",
+    "initbg squaresize: 734, batcastle 15, speclnr 12",
+    "Creating castle defence for lnr12, p34, fort15, def10",
+    "loadbatmap: randomcastle (randomcastle) lnr 12, hfseed 0, planttrees 0",
+    "CreateCastleWalls",
+    "deploy Jotun Herse on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "deploy Jotun Hurler on castle wall",
+    "msg to 5: 'There was a battle at the fortress of Vertlyn.",
+    "We captured the fortress!",
+    "msg to 34: 'There was a battle at our fortress in Vertlyn.",
+    "The Enemy captured our fortress!",
+    "msg to 5: 'Kameiros the Mage Engineer retreated successfully to the fortification in Vertlyn.",
+    "A local sect has flourished. Their leader preaches that labor is for the wicked.'",
+    "msg to 34: 'Misfortune +3",
+    "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 20, owner 5, fortowner 5, pd 1",
+    "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=248094)",
+    "initbg squaresize: 59, batcastle 0, speclnr 20",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 34: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4434,
+    "gems": {
+     "fire": 6,
+     "air": 64,
+     "water": 18,
+     "earth": 74,
+     "astral": 51,
+     "death": 3,
+     "nature": 56,
+     "glamour": 35,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "56": {
+      "name": "Diokles",
+      "province": 12,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "air": 1,
+       "water": 1,
+       "earth": 1
+      },
+      "gems": {}
+     },
+     "60": {
+      "name": "Tenthredon",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "74": null,
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "109": {
+      "name": "Utheldon",
+      "province": 20,
+      "hp": 10,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 50,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [
+     {
+      "kind": "storm",
+      "province": 12,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     },
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "There was a battle at the fortress of Vertlyn.\n\nWe captured the fortress!\n",
+     "Units retreating from Vertlyn.\n\nKameiros the Mage Engineer retreated successfully to the fortification in Vertlyn.\n\n",
+     "An unexpected event has occured in Sottera.\n\nA local sect has flourished. Their leader preaches that labor is for the wicked.##EFFDominion +-2\nSloth +3\nProvince resource +-5\n",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5510,
+    "gems": {
+     "fire": 98,
+     "air": 104,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "11": null
+    },
+    "commander_count": 32,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 248
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [
+     {
+      "kind": "storm",
+      "province": 12,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "There was a battle at our fortress in Vertlyn.\n\nThe Enemy captured our fortress!\n",
+     "An unexpected event has occured in Blackdale.\n\nWoods of the fairy court have been burned by a local lord.##EFFDrain +2\nDeath +1\nMisfortune +3\nAir Gems +3\n",
+     "The province contains about 70 enemy units. The army consists of mainly Myrmidons, Cardaces and Charioteers. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. ",
+     "The province contains about 130 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "break": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": [
+    {
+     "kind": "break_siege",
+     "cnr": 11
+    },
+    {
+     "kind": "break_siege",
+     "cnr": 40
+    },
+    {
+     "kind": "break_siege",
+     "cnr": 120
+    }
+   ]
+  },
+  "findings": {
+   "early_muspelheim": []
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     },
+     "40": {
+      "name": "Zanantes",
+      "province": 12,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "120": {
+      "name": "Gunnlöd",
+      "province": 12,
+      "hp": 30,
+      "order": 4,
+      "magic": {
+       "fire": 2,
+       "air": 1,
+       "death": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 0,
+     "83": 4,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 32,
+     "40": 32,
+     "120": 32
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "  34 vs 5 in lnr 12 (castlemode 0) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "crvcr: put land 12, owner 5, fortowner 34, pd 0",
+    "initbattle lnr12 speclnr12 castlemode0 fort15 landowner5 highfarkillrit -1 (check=34721499)",
+    "initbg squaresize: 634, batcastle 0, speclnr 12",
+    "  4 vs 34 in lnr 9 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 9, owner 34, fortowner 34, pd 1",
+    "initbattle lnr9 speclnr9 castlemode2 fort0 landowner34 highfarkillrit -1 (check=5571638)",
+    "initbg squaresize: 195, batcastle 0, speclnr 9",
+    "fortsiege: lnr 12, ss 238, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 10 units large. '",
+    "msg to 34: 'The besieging enemy army is about 110 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4371,
+    "gems": {
+     "fire": 0,
+     "air": 64,
+     "water": 18,
+     "earth": 74,
+     "astral": 51,
+     "death": 3,
+     "nature": 56,
+     "glamour": 34,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 16,
+      "population": 1067
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [
+     {
+      "kind": "siege",
+      "province": 12,
+      "attacker": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 10 units large. The army consists of mainly Jotun Hirdmen. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5431,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "11": null,
+     "40": null,
+     "120": null
+    },
+    "commander_count": 32,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 16,
+      "population": 1067
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [
+     {
+      "kind": "siege",
+      "province": 12,
+      "attacker": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     },
+     {
+      "kind": "field",
+      "province": 9,
+      "attacker": {
+       "id": 4,
+       "name": "Special Monsters"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 110 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 140 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "writer": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "demolish_fort",
+     "cnr": 33
+    },
+    {
+     "kind": "demolish_lab",
+     "cnr": 113
+    },
+    {
+     "kind": "empower",
+     "cnr": 83,
+     "path": "astral"
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "demolish_fort",
+     "DEMOLISH_SCHEDULED",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "demolish_lab",
+     "DEMOLISH_SCHEDULED",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "empower",
+     "EMPOWER_COST",
+     "warning",
+     "confirmed"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 18,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 44,
+     "37": 0,
+     "83": 5,
+     "113": 45
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [
+    {
+     "who": "Thymbre the Melissa",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Iphitos the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Orestes the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    },
+    {
+     "who": "Orneiai the Mystic",
+     "order": 4,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "msg to 5: 'Hermos successfully empowered himself in Astral. '",
+    "fortsiege: lnr 12, ss 244, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 130 units large. '",
+    "msg to 34: 'The besieging enemy army is about 150 units large. '",
+    "*** Thymbre the Melissa has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Iphitos the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Orestes the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "*** Orneiai the Mystic has an invalid host_order 4 (lnr 38, myland 1, myfort 1, lab 0, sneaking 0)",
+    "illegal com: Mystic in que 38 (liberal 0, p 5)"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4581,
+    "gems": {
+     "fire": 0,
+     "air": 64,
+     "water": 18,
+     "earth": 74,
+     "astral": 21,
+     "death": 3,
+     "nature": 56,
+     "glamour": 34,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": false,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Hermos successfully empowered himself in Astral. ",
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5472,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": false,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [],
+    "messages": [
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 150 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. The army appears to be commanded by Demetria the Melissa. "
+    ]
+   }
+  }
+ },
+ "keep": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "empower",
+     "cnr": 83,
+     "path": "astral"
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "empower",
+     "EMPOWER_COST",
+     "warning",
+     "confirmed"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 0,
+     "83": 5,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 0,
+     "gems": 30,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "Arcoscephale had an unexplainable increase of wealth (gold 0, gems 30, items 0) this turn. This could be caused by cheating.",
+    "msg to 5: 'Hermos successfully empowered himself in Astral. '",
+    "A group of Atlantean slaves have been purchased from a merchant for a fair price.'",
+    "eventlog turn 23: (A group of Atlantean slaves ha) rare -2, lnr 39, code 0->0, uniq 1",
+    "msg to 5: 'Misfortune +1",
+    "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 20, owner 5, fortowner 5, pd 1",
+    "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=236640)",
+    "initbg squaresize: 111, batcastle 0, speclnr 20",
+    "  0 vs 34 in lnr 6 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 6, owner 34, fortowner 34, pd 1",
+    "initbattle lnr6 speclnr6 castlemode2 fort0 landowner34 highfarkillrit -1 (check=418618)",
+    "initbg squaresize: 141, batcastle 0, speclnr 6",
+    "fortsiege: lnr 12, ss 244, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 110 units large. '",
+    "msg to 34: 'The besieging enemy army is about 100 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4306,
+    "gems": {
+     "fire": 0,
+     "air": 56,
+     "water": 11,
+     "earth": 74,
+     "astral": 48,
+     "death": 1,
+     "nature": 54,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 51,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 30, items 0) this turn. This could be caused by cheating.\n",
+     "Hermos successfully empowered himself in Astral. ",
+     "An unexpected event has occured in Kishia.\n\nA group of Atlantean slaves have been purchased from a merchant for a fair price.##EFFGold +-63\nYad Yith the Traitor Prince has joined\n18 Meteorite Guards have joined\nShambler Thrall joined\n",
+     "An unexpected event has occured in Palame.\n\nA very ill omen was seen and rumors of it have spread through the entire province.##EFFUnrest +23\nMisfortune +1\n",
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5406,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4623
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 6,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 30, items 0) this turn. This could be caused by cheating.\n",
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 100 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 100 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "neg": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "storm_castle",
+     "cnr": 33
+    },
+    {
+     "kind": "break_siege",
+     "cnr": 46
+    },
+    {
+     "kind": "demolish_fort",
+     "cnr": 36
+    },
+    {
+     "kind": "demolish_lab",
+     "cnr": 110
+    },
+    {
+     "kind": "empower",
+     "cnr": 124,
+     "path": "earth"
+    },
+    {
+     "kind": "empower",
+     "cnr": 52,
+     "path": "fire"
+    }
+   ],
+   "early_muspelheim": [
+    {
+     "kind": "storm_castle",
+     "cnr": 11
+    },
+    {
+     "kind": "demolish_fort",
+     "cnr": 40
+    }
+   ]
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "storm_castle",
+     "STORM_NO_ENEMY_FORT",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "break_siege",
+     "NOT_BESIEGED",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "demolish_fort",
+     "NO_FORT",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "demolish_fort",
+     "DEMOLISH_SCHEDULED",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "demolish_lab",
+     "NO_LAB",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "demolish_lab",
+     "DEMOLISH_SCHEDULED",
+     "warning",
+     "confirmed"
+    ],
+    [
+     "empower",
+     "EMPOWER_NEEDS_LAB",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "empower",
+     "EMPOWER_COST",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "empower",
+     "NOT_ENOUGH_GEMS",
+     "error",
+     "confirmed"
+    ]
+   ],
+   "early_muspelheim": [
+    [
+     "storm_castle",
+     "STORM_NO_ENEMY_FORT",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "demolish_fort",
+     "DEMOLISH_UNDER_SIEGE",
+     "error",
+     "confirmed"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "36": {
+      "name": "Makar",
+      "province": 16,
+      "hp": 7,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "46": {
+      "name": "Kaspar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "52": {
+      "name": "Schoinos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "110": {
+      "name": "Oros",
+      "province": 16,
+      "hp": 8,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "124": {
+      "name": "Plakos",
+      "province": 39,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "earth": 2,
+       "astral": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "16": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 11,
+      "population": 1541
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     },
+     "39": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 7,
+      "population": 1536
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     },
+     "40": {
+      "name": "Zanantes",
+      "province": 12,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "16": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 11,
+      "population": 1541
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     },
+     "39": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 7,
+      "population": 1536
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 31,
+     "36": 44,
+     "37": 0,
+     "46": 32,
+     "52": 5,
+     "83": 4,
+     "110": 45,
+     "113": 73,
+     "124": 5
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 31,
+     "40": 44
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [
+    {
+     "who": "Sulubu the Lion Tribe Witch Doctor",
+     "order": 31,
+     "lnr": 12,
+     "myland": 0,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 0
+    },
+    {
+     "who": "Elohar the Commander",
+     "order": 31,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 0
+    },
+    {
+     "who": "Plakos the Mystic",
+     "order": 5,
+     "lnr": 39,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    }
+   ],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 0,
+     "gems": 38,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "Arcoscephale had an unexplainable increase of wealth (gold 0, gems 38, items 0) this turn. This could be caused by cheating.",
+    "*** Sulubu the Lion Tribe Witch Doctor has an invalid host_order 31 (lnr 12, myland 0, myfort 1, lab 1, sneaking 0)",
+    "*** Elohar the Commander has an invalid host_order 31 (lnr 38, myland 1, myfort 1, lab 1, sneaking 0)",
+    "*** Plakos the Mystic has an invalid host_order 5 (lnr 39, myland 1, myfort 1, lab 0, sneaking 0)",
+    "msg to 5: 'Schoinos successfully empowered himself in Fire. '",
+    "msg to 34: 'Misfortune +1",
+    "fortsiege: lnr 12, ss 244, ds 53 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 150 units large. '",
+    "msg to 34: 'The besieging enemy army is about 130 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4432,
+    "gems": {
+     "fire": 0,
+     "air": 60,
+     "water": 14,
+     "earth": 68,
+     "astral": 48,
+     "death": 1,
+     "nature": 54,
+     "glamour": 24,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "36": {
+      "name": "Makar",
+      "province": 16,
+      "hp": 6,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "46": {
+      "name": "Kaspar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "52": {
+      "name": "Schoinos",
+      "province": 36,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "fire": 2,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "110": {
+      "name": "Oros",
+      "province": 16,
+      "hp": 7,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "124": {
+      "name": "Plakos",
+      "province": 39,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "earth": 2,
+       "astral": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "16": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 8,
+      "population": 1550
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     },
+     "39": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 6,
+      "population": 1545
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 38, items 0) this turn. This could be caused by cheating.\n",
+     "Schoinos successfully empowered himself in Fire. ",
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5451,
+    "gems": {
+     "fire": 98,
+     "air": 102,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     },
+     "40": {
+      "name": "Zanantes",
+      "province": 12,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "16": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 8,
+      "population": 1550
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1323
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     },
+     "39": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 6,
+      "population": 1545
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 38, items 0) this turn. This could be caused by cheating.\n",
+     "An unexpected event has occured in Trencebor.\n\nWoods of the fairy court have been burned by a local lord.##EFFDrain +2\nDeath +1\nMisfortune +1\nAir Gems +1\n",
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 130 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 100 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "hunt_gui": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "findings": {},
+  "before": {
+   "early_arcoscephale": {
+    "turn": 15,
+    "gold": 2440,
+    "gems": {
+     "fire": 0,
+     "air": 37,
+     "water": 9,
+     "earth": 30,
+     "astral": 30,
+     "death": 0,
+     "nature": 8,
+     "glamour": 8,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 27,
+      "hp": 154,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 20,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 0,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1023
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1243
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 226
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4383
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1920
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 15,
+    "gold": 2080,
+    "gems": {
+     "fire": 51,
+     "air": 47,
+     "water": 15,
+     "earth": 0,
+     "astral": 10,
+     "death": 33,
+     "nature": 9,
+     "glamour": 6,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 17,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 0,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1023
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1243
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 226
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4383
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 37,
+     "water": 9,
+     "earth": 30,
+     "astral": 30,
+     "death": 0,
+     "nature": 8,
+     "glamour": 8,
+     "blood": 0
+    },
+    "orders": {
+     "29": 4,
+     "121": 8
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 51,
+     "air": 47,
+     "water": 15,
+     "earth": 0,
+     "astral": 10,
+     "death": 33,
+     "nature": 9,
+     "glamour": 6,
+     "blood": 0
+    },
+    "orders": {}
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 16,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "findmaps 't15_blood_hunt' 0 0",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_gui/t15_blood_hunt' '__under_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_gui/t15_blood_hunt/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "playturn: t15_blood_hunt",
+    "findmaps 't15_blood_hunt' 1 1",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_gui/t15_blood_hunt' '__randommap_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_gui/t15_blood_hunt/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_gui/t15_blood_hunt/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "msg to 5: 'Gorgona has captured 12 good blood slaves in Gold Mountains. '",
+    "msg to 5: 'The province is very upset by the slave hunt and demands it to stop.'",
+    "msg to 5: 'Misfortune +1",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "createfileheader: gname t15_blood_hunt realm -1 turn 16 turnfile 1",
+    "createfileheader: gname t15_blood_hunt realm 5 turn 16 turnfile 1",
+    "createfileheader: gname t15_blood_hunt realm 34 turn 16 turnfile 1",
+    "hostack 1 (0 't15_blood_hunt')"
+   ],
+   "early_arcoscephale": {
+    "turn": 16,
+    "gold": 2892,
+    "gems": {
+     "fire": 0,
+     "air": 40,
+     "water": 10,
+     "earth": 32,
+     "astral": 32,
+     "death": 0,
+     "nature": 10,
+     "glamour": 10,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 27,
+      "hp": 154,
+      "order": 8,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {
+       "blood": 12
+      }
+     }
+    },
+    "commander_count": 22,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1027
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1252
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 4,
+      "population": 225
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4410
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 5,
+      "population": 1928
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Gorgona has captured 12 good blood slaves in Gold Mountains. The province is very upset by the slave hunt and demands it to stop.",
+     "An unexpected event has occured in Greendale.\n\nA witch was caught. While suffering her sentence of death by lapidation, she uttered a dark curse over the land.##EFFMisfortune +1\nMagic +1\n",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 26 enemy units. The army consists of mainly Ichtyids. The army appears to be commanded by Stanebor the Commander. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 2 enemy units. The army consists of mainly Muspeldottirs. The army appears to be commanded by Gefjun the Muspeldottir. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 16,
+    "gold": 2944,
+    "gems": {
+     "fire": 54,
+     "air": 51,
+     "water": 16,
+     "earth": 0,
+     "astral": 10,
+     "death": 36,
+     "nature": 9,
+     "glamour": 8,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 17,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1027
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1252
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 4,
+      "population": 225
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4410
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    },
+    "battles": [],
+    "messages": []
+   }
+  }
+ },
+ "hunt_b0": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "blood_hunt",
+     "cnr": 29
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 33
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 45
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 46
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 59
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 64
+    },
+    {
+     "kind": "blood_hunt",
+     "cnr": 42
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "NOT_OWN_PROVINCE",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "blood_hunt",
+     "BLOOD_HUNT_ODDS",
+     "warning",
+     "hypothesis"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 15,
+    "gold": 2440,
+    "gems": {
+     "fire": 0,
+     "air": 37,
+     "water": 9,
+     "earth": 30,
+     "astral": 30,
+     "death": 0,
+     "nature": 8,
+     "glamour": 8,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "33": {
+      "name": "Elohar",
+      "province": 45,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "42": {
+      "name": "Gyas",
+      "province": 22,
+      "hp": 11,
+      "order": 2,
+      "magic": {
+       "holy": 3
+      },
+      "gems": {}
+     },
+     "45": {
+      "name": "Thymbre",
+      "province": 33,
+      "hp": 9,
+      "order": 0,
+      "magic": {
+       "nature": 2,
+       "holy": 1
+      },
+      "gems": {}
+     },
+     "46": {
+      "name": "Kaspar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "59": {
+      "name": "Hippodameia",
+      "province": 36,
+      "hp": 9,
+      "order": 4,
+      "magic": {
+       "air": 1,
+       "nature": 1,
+       "holy": 1
+      },
+      "gems": {}
+     },
+     "64": {
+      "name": "Castor",
+      "province": 31,
+      "hp": 10,
+      "order": 20,
+      "magic": {},
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 27,
+      "hp": 154,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 20,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 0,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1023
+     },
+     "22": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1176
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1243
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 226
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1451
+     },
+     "33": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 2,
+      "population": 869
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4383
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1920
+     },
+     "45": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1573
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 15,
+    "gold": 2080,
+    "gems": {
+     "fire": 51,
+     "air": 47,
+     "water": 15,
+     "earth": 0,
+     "astral": 10,
+     "death": 33,
+     "nature": 9,
+     "glamour": 6,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 17,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 0,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1023
+     },
+     "22": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1176
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1243
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 226
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1451
+     },
+     "33": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4383
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     },
+     "45": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 37,
+     "water": 9,
+     "earth": 30,
+     "astral": 30,
+     "death": 0,
+     "nature": 8,
+     "glamour": 8,
+     "blood": 0
+    },
+    "orders": {
+     "29": 8,
+     "33": 8,
+     "42": 8,
+     "45": 8,
+     "46": 8,
+     "59": 8,
+     "64": 8,
+     "121": 0
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 51,
+     "air": 47,
+     "water": 15,
+     "earth": 0,
+     "astral": 10,
+     "death": 33,
+     "nature": 9,
+     "glamour": 6,
+     "blood": 0
+    },
+    "orders": {}
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 16,
+   "rejected": [
+    {
+     "who": "Gyas the Scout",
+     "order": 8,
+     "lnr": 22,
+     "myland": 0,
+     "myfort": 0,
+     "lab": 0,
+     "sneaking": 0
+    }
+   ],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 1000,
+     "gems": 0,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "findmaps 't15_blood_hunt' 0 0",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_b0/t15_blood_hunt' '__under_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_b0/t15_blood_hunt/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "playturn: t15_blood_hunt",
+    "findmaps 't15_blood_hunt' 1 1",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_b0/t15_blood_hunt' '__randommap_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_b0/t15_blood_hunt/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_hunt_b0/t15_blood_hunt/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "Arcoscephale had an unexplainable increase of wealth (gold 1000, gems 0, items 0) this turn. This could be caused by cheating.",
+    "*** Gyas the Scout has an invalid host_order 8 (lnr 22, myland 0, myfort 0, lab 0, sneaking 0)",
+    "msg to 5: 'Castor has captured 3 good blood slaves in Hubbarton. '",
+    "msg to 5: 'Many villagers have got quite upset by this slave hunt.'",
+    "msg to 5: 'Thymbre did not find any suitable blood slaves in Shamballac. '",
+    "msg to 5: 'Our 2 blood hunters did not capture any blood slaves in Arcoscephale. '",
+    "msg to 5: 'Kaspar did not find any suitable blood slaves in Genumia. '",
+    "msg to 5: 'Elohar did not find any suitable blood slaves in Sottera. '",
+    "  5 vs 0 in lnr 22 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 22, owner 0, fortowner 0, pd 0",
+    "initbattle lnr22 speclnr22 castlemode2 fort0 landowner0 highfarkillrit -1 (check=36913057)",
+    "initbg squaresize: 304, batcastle 0, speclnr 22",
+    "best spell so far  Syllable of Death (score95)",
+    " Gyas the Scout cast spell (favspell Syllable of Death) (mayusegems 1, choices 8)",
+    "best spell so far: Syllable of Death at 29,28 (score1000196)",
+    "castspell: cnr42 spl232 (Syllable of Death) vis0 x29 y28 spldmg10",
+    "msg to 5: 'Misfortune +1",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "createfileheader: gname t15_blood_hunt realm -1 turn 16 turnfile 1",
+    "createfileheader: gname t15_blood_hunt realm 5 turn 16 turnfile 1",
+    "createfileheader: gname t15_blood_hunt realm 34 turn 16 turnfile 1",
+    "hostack 1 (0 't15_blood_hunt')"
+   ],
+   "early_arcoscephale": {
+    "turn": 16,
+    "gold": 3521,
+    "gems": {
+     "fire": 0,
+     "air": 40,
+     "water": 10,
+     "earth": 32,
+     "astral": 32,
+     "death": 0,
+     "nature": 10,
+     "glamour": 10,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 36,
+      "hp": 10,
+      "order": 8,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "33": {
+      "name": "Elohar",
+      "province": 45,
+      "hp": 11,
+      "order": 8,
+      "magic": {},
+      "gems": {}
+     },
+     "42": null,
+     "45": {
+      "name": "Thymbre",
+      "province": 33,
+      "hp": 9,
+      "order": 8,
+      "magic": {
+       "nature": 2,
+       "holy": 1
+      },
+      "gems": {}
+     },
+     "46": {
+      "name": "Kaspar",
+      "province": 38,
+      "hp": 11,
+      "order": 8,
+      "magic": {},
+      "gems": {}
+     },
+     "59": {
+      "name": "Hippodameia",
+      "province": 36,
+      "hp": 9,
+      "order": 8,
+      "magic": {
+       "air": 1,
+       "nature": 1,
+       "holy": 1
+      },
+      "gems": {}
+     },
+     "64": {
+      "name": "Castor",
+      "province": 31,
+      "hp": 10,
+      "order": 8,
+      "magic": {},
+      "gems": {
+       "blood": 3
+      }
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 27,
+      "hp": 154,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 19,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1027
+     },
+     "22": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1178
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1252
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 229
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1467
+     },
+     "33": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 1,
+      "population": 873
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4410
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1928
+     },
+     "45": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 1,
+      "population": 1586
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 22,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 0,
+       "name": "Independents"
+      }
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 1000, gems 0, items 0) this turn. This could be caused by cheating.\n",
+     "Castor has captured 3 good blood slaves in Hubbarton. Many villagers have got quite upset by this slave hunt.",
+     "Thymbre did not find any suitable blood slaves in Shamballac. ",
+     "Our 2 blood hunters did not capture any blood slaves in Arcoscephale. ",
+     "Kaspar did not find any suitable blood slaves in Genumia. ",
+     "Elohar did not find any suitable blood slaves in Sottera. ",
+     "An unexpected event has occured in Scarce Hope Wastes.\n\nBad omens!##EFFMisfortune +1\n",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 26 enemy units. The army consists of mainly Ichtyids. The army appears to be commanded by Stanebor the Commander. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 2 enemy units. The army consists of mainly Muspeldottirs. The army appears to be commanded by Gefjun the Muspeldottir. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 16,
+    "gold": 2910,
+    "gems": {
+     "fire": 54,
+     "air": 51,
+     "water": 16,
+     "earth": 0,
+     "astral": 10,
+     "death": 36,
+     "nature": 9,
+     "glamour": 8,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 17,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 10,
+      "population": 1027
+     },
+     "22": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1178
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1252
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 229
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1467
+     },
+     "33": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4410
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     },
+     "45": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 1000, gems 0, items 0) this turn. This could be caused by cheating.\n"
+    ]
+   }
+  }
+ },
+ "seduce_gui": {
+  "orders": {
+   "early_arcoscephale": [],
+   "early_muspelheim": []
+  },
+  "findings": {},
+  "before": {
+   "early_arcoscephale": {
+    "turn": 18,
+    "gold": 2660,
+    "gems": {
+     "fire": 0,
+     "air": 46,
+     "water": 12,
+     "earth": 43,
+     "astral": 36,
+     "death": 0,
+     "nature": 23,
+     "glamour": 16,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 25,
+      "hp": 10,
+      "order": 2,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 31,
+      "hp": 165,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 28,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1037
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1269
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 233
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1502
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4461
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 2,
+      "fort_owner": 5,
+      "wall_integrity": 500,
+      "lab": true,
+      "temple": false,
+      "unrest": 3,
+      "population": 1943
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 18,
+    "gold": 1960,
+    "gems": {
+     "fire": 60,
+     "air": 59,
+     "water": 19,
+     "earth": 1,
+     "astral": 10,
+     "death": 42,
+     "nature": 14,
+     "glamour": 14,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 21,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1037
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1269
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 233
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1502
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4461
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 46,
+     "water": 12,
+     "earth": 43,
+     "astral": 36,
+     "death": 0,
+     "nature": 23,
+     "glamour": 16,
+     "blood": 0
+    },
+    "orders": {
+     "29": 72,
+     "121": 0
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 60,
+     "air": 59,
+     "water": 19,
+     "earth": 1,
+     "astral": 10,
+     "death": 42,
+     "nature": 14,
+     "glamour": 14,
+     "blood": 0
+    },
+    "orders": {}
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 19,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui'",
+    "findmaps 't18_seduce' 0 0",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui/t18_seduce' '__under_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui/t18_seduce/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "playturn: t18_seduce",
+    "findmaps 't18_seduce' 1 1",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui/t18_seduce' '__randommap_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui/t18_seduce/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_gui/t18_seduce/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "  Mantineia utterly failed seduction of Ualgo in land Mapito Cliffs",
+    "msg to bad msgnbr -1: 'Ualgo the Mounted Commander managed to resist an hostile seduction attempt and a battle ensued.'",
+    "msg to 5: 'Mantineia failed to seduce Ualgo the Mounted Commander and a battle ensued.'",
+    "  5 vs 0 in lnr 0 (castlemode 0) lsatt1 lsdef0 xvcr-1",
+    "crvcr: put land 0, owner 0, fortowner 0, pd 0",
+    "initbattle lnr0 speclnr25 castlemode0 fort0 landowner0 highfarkillrit -1 (check=142415)",
+    "initbg squaresize: 11, batcastle 0, speclnr 25",
+    "msg to 34: 'Misfortune +1",
+    "  0 vs 5 in lnr 41 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 41, owner 5, fortowner 5, pd 1",
+    "initbattle lnr41 speclnr41 castlemode2 fort0 landowner5 highfarkillrit -1 (check=248216)",
+    "initbg squaresize: 121, batcastle 0, speclnr 41",
+    "msg to 34: 'The construction of the Giant Fortress in Cliffport is completed.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "createfileheader: gname t18_seduce realm -1 turn 19 turnfile 1",
+    "createfileheader: gname t18_seduce realm 5 turn 19 turnfile 1",
+    "createfileheader: gname t18_seduce realm 34 turn 19 turnfile 1",
+    "hostack 1 (0 't18_seduce')"
+   ],
+   "early_arcoscephale": {
+    "turn": 19,
+    "gold": 3241,
+    "gems": {
+     "fire": 0,
+     "air": 49,
+     "water": 13,
+     "earth": 48,
+     "astral": 38,
+     "death": 0,
+     "nature": 27,
+     "glamour": 18,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 25,
+      "hp": 10,
+      "order": 2,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 31,
+      "hp": 176,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 32,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1043
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1278
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 236
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1517
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4488
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 2,
+      "fort_owner": 5,
+      "wall_integrity": 500,
+      "lab": true,
+      "temple": false,
+      "unrest": 2,
+      "population": 1951
+     }
+    },
+    "battles": [
+     {
+      "kind": "special",
+      "province": 0,
+      "attacker": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "defender": {
+       "id": 0,
+       "name": "Independents"
+      }
+     },
+     {
+      "kind": "field",
+      "province": 41,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "Mantineia failed to seduce Ualgo the Mounted Commander and a battle ensued.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 4 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 4 enemy units. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by Zanantes the Commander. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 19,
+    "gold": 2895,
+    "gems": {
+     "fire": 64,
+     "air": 66,
+     "water": 21,
+     "earth": 1,
+     "astral": 10,
+     "death": 45,
+     "nature": 14,
+     "glamour": 17,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 23,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1043
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1278
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 236
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1517
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4488
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    },
+    "battles": [],
+    "messages": [
+     "An unexpected event has occured in Trencebor.\n\nWoods of the fairy court have been burned by a local lord.##EFFDrain +2\nDeath +1\nMisfortune +1\nAir Gems +2\n",
+     "The construction of the Giant Fortress in Cliffport is completed."
+    ]
+   }
+  }
+ },
+ "seduce_neg": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "seduce",
+     "cnr": 66
+    },
+    {
+     "kind": "seduce",
+     "cnr": 33
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "seduce",
+     "SEDUCE_OWN_PROVINCE",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "seduce",
+     "SEDUCE_RANDOM_TARGET",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "seduce",
+     "SEDUCE_NO_ABILITY",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "seduce",
+     "SEDUCE_OWN_PROVINCE",
+     "warning",
+     "hypothesis"
+    ],
+    [
+     "seduce",
+     "SEDUCE_RANDOM_TARGET",
+     "warning",
+     "hypothesis"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 18,
+    "gold": 2660,
+    "gems": {
+     "fire": 0,
+     "air": 46,
+     "water": 12,
+     "earth": 43,
+     "astral": 36,
+     "death": 0,
+     "nature": 23,
+     "glamour": 16,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 25,
+      "hp": 10,
+      "order": 2,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "66": {
+      "name": "Philia",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "air": 2,
+       "earth": 2,
+       "nature": 4
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 31,
+      "hp": 165,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 28,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1037
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1269
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 233
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1502
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4461
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 2,
+      "fort_owner": 5,
+      "wall_integrity": 500,
+      "lab": true,
+      "temple": false,
+      "unrest": 3,
+      "population": 1943
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 18,
+    "gold": 1960,
+    "gems": {
+     "fire": 60,
+     "air": 59,
+     "water": 19,
+     "earth": 1,
+     "astral": 10,
+     "death": 42,
+     "nature": 14,
+     "glamour": 14,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 21,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1037
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1269
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 233
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1502
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4461
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 46,
+     "water": 12,
+     "earth": 43,
+     "astral": 36,
+     "death": 0,
+     "nature": 23,
+     "glamour": 16,
+     "blood": 0
+    },
+    "orders": {
+     "29": 2,
+     "33": 72,
+     "66": 72,
+     "121": 0
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 60,
+     "air": 59,
+     "water": 19,
+     "earth": 1,
+     "astral": 10,
+     "death": 42,
+     "nature": 14,
+     "glamour": 14,
+     "blood": 0
+    },
+    "orders": {}
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 19,
+   "rejected": [
+    {
+     "who": "Elohar the Commander",
+     "order": 72,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 1
+    },
+    {
+     "who": "Philia the Oreiad",
+     "order": 72,
+     "lnr": 36,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 1
+    },
+    {
+     "who": "Elohar the Commander",
+     "order": 2,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 1
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg'",
+    "findmaps 't18_seduce' 0 0",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg/t18_seduce' '__under_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg/t18_seduce/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "playturn: t18_seduce",
+    "findmaps 't18_seduce' 1 1",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg/t18_seduce' '__randommap_ea_diff_game.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg/t18_seduce/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e31_seduce_neg/t18_seduce/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+    "*** Elohar the Commander has an invalid host_order 72 (lnr 38, myland 1, myfort 1, lab 1, sneaking 1)",
+    "*** Philia the Oreiad has an invalid host_order 72 (lnr 36, myland 1, myfort 1, lab 1, sneaking 1)",
+    "msg to 34: 'The construction of the Giant Fortress in Cliffport is completed.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+    "*** Elohar the Commander has an invalid host_order 2 (lnr 38, myland 1, myfort 1, lab 1, sneaking 1)",
+    "createfileheader: gname t18_seduce realm -1 turn 19 turnfile 1",
+    "createfileheader: gname t18_seduce realm 5 turn 19 turnfile 1",
+    "createfileheader: gname t18_seduce realm 34 turn 19 turnfile 1",
+    "hostack 1 (0 't18_seduce')"
+   ],
+   "early_arcoscephale": {
+    "turn": 19,
+    "gold": 3949,
+    "gems": {
+     "fire": 0,
+     "air": 49,
+     "water": 13,
+     "earth": 48,
+     "astral": 38,
+     "death": 0,
+     "nature": 28,
+     "glamour": 19,
+     "blood": 0
+    },
+    "commanders": {
+     "29": {
+      "name": "Mantineia",
+      "province": 25,
+      "hp": 10,
+      "order": 2,
+      "magic": {
+       "air": 2,
+       "water": 1,
+       "earth": 1,
+       "nature": 3
+      },
+      "gems": {}
+     },
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "66": {
+      "name": "Philia",
+      "province": 36,
+      "hp": 10,
+      "order": 2,
+      "magic": {
+       "air": 2,
+       "earth": 2,
+       "nature": 4
+      },
+      "gems": {}
+     },
+     "121": {
+      "name": "Gorgona",
+      "province": 31,
+      "hp": 165,
+      "order": 0,
+      "magic": {
+       "death": 4,
+       "nature": 3,
+       "blood": 4
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 32,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1043
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1278
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 6,
+      "population": 236
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1517
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4488
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 2,
+      "fort_owner": 5,
+      "wall_integrity": 500,
+      "lab": true,
+      "temple": false,
+      "unrest": 2,
+      "population": 1951
+     }
+    },
+    "battles": [],
+    "messages": [
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 4 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 4 enemy units. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by Zanantes the Commander. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 19,
+    "gold": 2820,
+    "gems": {
+     "fire": 67,
+     "air": 64,
+     "water": 21,
+     "earth": 1,
+     "astral": 10,
+     "death": 45,
+     "nature": 14,
+     "glamour": 17,
+     "blood": 0
+    },
+    "commanders": {},
+    "commander_count": 23,
+    "provinces": {
+     "12": {
+      "owner": 34,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 200,
+      "lab": true,
+      "temple": false,
+      "unrest": 10,
+      "population": 1043
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1278
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 6,
+      "population": 236
+     },
+     "31": {
+      "owner": 5,
+      "fort_type": 1,
+      "fort_owner": 5,
+      "wall_integrity": 200,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1517
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4488
+     },
+     "38": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 0
+     }
+    },
+    "battles": [],
+    "messages": [
+     "The construction of the Giant Fortress in Cliffport is completed."
+    ]
+   }
+  }
+ },
+ "emp0": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "empower",
+     "cnr": 83,
+     "path": "air"
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "empower",
+     "EMPOWER_COST",
+     "warning",
+     "hypothesis"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 0,
+     "83": 5,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 0,
+     "gems": 25,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "Arcoscephale had an unexplainable increase of wealth (gold 0, gems 25, items 0) this turn. This could be caused by cheating.",
+    "msg to 5: 'Hermos successfully empowered himself in Air. '",
+    "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 20, owner 5, fortowner 5, pd 1",
+    "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=160098)",
+    "initbg squaresize: 83, batcastle 0, speclnr 20",
+    "  0 vs 34 in lnr 14 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+    "crvcr: put land 14, owner 34, fortowner 34, pd 1",
+    "initbattle lnr14 speclnr14 castlemode2 fort0 landowner34 highfarkillrit -1 (check=374779)",
+    "initbg squaresize: 98, batcastle 0, speclnr 14",
+    "fortsiege: lnr 12, ss 244, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 110 units large. '",
+    "msg to 34: 'The besieging enemy army is about 130 units large. '",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4411,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 14,
+     "earth": 77,
+     "astral": 49,
+     "death": 1,
+     "nature": 52,
+     "glamour": 26,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "fire": 1,
+       "air": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1324
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 5,
+       "name": "Arcoscephale"
+      }
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 25, items 0) this turn. This could be caused by cheating.\n",
+     "Hermos successfully empowered himself in Air. ",
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. ",
+     "The province contains about 7 enemy units. The army consists of mainly Gygjas. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5411,
+    "gems": {
+     "fire": 98,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 14,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1066
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1324
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1994
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 14,
+      "attacker": {
+       "id": 0,
+       "name": "Independents"
+      },
+      "defender": {
+       "id": 34,
+       "name": "Muspelheim"
+      }
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 25, items 0) this turn. This could be caused by cheating.\n",
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 130 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 140 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ },
+ "emp2": {
+  "orders": {
+   "early_arcoscephale": [
+    {
+     "kind": "empower",
+     "cnr": 52,
+     "path": "astral"
+    }
+   ],
+   "early_muspelheim": []
+  },
+  "findings": {
+   "early_arcoscephale": [
+    [
+     "empower",
+     "EMPOWER_COST",
+     "warning",
+     "hypothesis"
+    ]
+   ]
+  },
+  "before": {
+   "early_arcoscephale": {
+    "turn": 23,
+    "gold": 3999,
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "52": {
+      "name": "Schoinos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "earth": 1,
+       "astral": 2
+      },
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 44,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "gold": 4567,
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 33,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 8,
+      "population": 1062
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1314
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 245
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4596
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1982
+     }
+    }
+   }
+  },
+  "written": {
+   "early_arcoscephale": {
+    "gems": {
+     "fire": 0,
+     "air": 61,
+     "water": 17,
+     "earth": 69,
+     "astral": 48,
+     "death": 2,
+     "nature": 50,
+     "glamour": 31,
+     "blood": 0
+    },
+    "orders": {
+     "33": 73,
+     "37": 0,
+     "52": 5,
+     "83": 4,
+     "113": 73
+    }
+   },
+   "early_muspelheim": {
+    "gems": {
+     "fire": 91,
+     "air": 94,
+     "water": 29,
+     "earth": 4,
+     "astral": 13,
+     "death": 57,
+     "nature": 14,
+     "glamour": 29,
+     "blood": 0
+    },
+    "orders": {
+     "11": 4
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 0,
+     "gems": 45,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "Arcoscephale had an unexplainable increase of wealth (gold 0, gems 45, items 0) this turn. This could be caused by cheating.",
+    "msg to 5: 'Schoinos successfully empowered himself in Astral. '",
+    "msg to 5: 'Misfortune +2",
+    "fortsiege: lnr 12, ss 244, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+    "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'The besieging enemy army is about 100 units large. '",
+    "msg to 34: 'The besieging enemy army is about 150 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "gold": 4978,
+    "gems": {
+     "fire": 0,
+     "air": 60,
+     "water": 10,
+     "earth": 70,
+     "astral": 43,
+     "death": 1,
+     "nature": 52,
+     "glamour": 22,
+     "blood": 0
+    },
+    "commanders": {
+     "33": {
+      "name": "Elohar",
+      "province": 38,
+      "hp": 11,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     },
+     "37": {
+      "name": "Thymbraios",
+      "province": 12,
+      "hp": 15,
+      "order": 0,
+      "magic": {},
+      "gems": {}
+     },
+     "52": {
+      "name": "Schoinos",
+      "province": 36,
+      "hp": 10,
+      "order": 0,
+      "magic": {
+       "fire": 1,
+       "earth": 1,
+       "astral": 3
+      },
+      "gems": {}
+     },
+     "83": {
+      "name": "Hermos",
+      "province": 36,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "fire": 1,
+       "water": 1,
+       "earth": 1,
+       "astral": 1
+      },
+      "gems": {}
+     },
+     "113": {
+      "name": "Rhesos",
+      "province": 38,
+      "hp": 9,
+      "order": 73,
+      "magic": {},
+      "gems": {}
+     }
+    },
+    "commander_count": 47,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1068
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1324
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 45, items 0) this turn. This could be caused by cheating.\n",
+     "Schoinos successfully empowered himself in Astral. ",
+     "An unexpected event has occured in Emain.\n\nWoods of the fairy court have been burned by a local lord.##EFFDrain +2\nDeath +1\nMisfortune +2\nAir Gems +3\n",
+     "The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.",
+     "The priestesses have scryed upon our enemies.\n\nThe province contains about 7 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. ",
+     "The priestesses have scryed upon our enemies.\n\nThe besieged enemy army is about 13 units large. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. "
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "gold": 5472,
+    "gems": {
+     "fire": 100,
+     "air": 101,
+     "water": 31,
+     "earth": 4,
+     "astral": 14,
+     "death": 60,
+     "nature": 16,
+     "glamour": 32,
+     "blood": 0
+    },
+    "commanders": {
+     "11": {
+      "name": "Sulubu",
+      "province": 12,
+      "hp": 10,
+      "order": 4,
+      "magic": {
+       "nature": 1
+      },
+      "gems": {}
+     }
+    },
+    "commander_count": 35,
+    "provinces": {
+     "12": {
+      "owner": 5,
+      "fort_type": 15,
+      "fort_owner": 34,
+      "wall_integrity": 0,
+      "lab": true,
+      "temple": false,
+      "unrest": 6,
+      "population": 1068
+     },
+     "25": {
+      "owner": 0,
+      "fort_type": 0,
+      "fort_owner": 0,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 1324
+     },
+     "27": {
+      "owner": 5,
+      "fort_type": 0,
+      "fort_owner": 5,
+      "wall_integrity": 0,
+      "lab": false,
+      "temple": false,
+      "unrest": 0,
+      "population": 247
+     },
+     "36": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 4624
+     },
+     "38": {
+      "owner": 5,
+      "fort_type": 3,
+      "fort_owner": 5,
+      "wall_integrity": 1000,
+      "lab": true,
+      "temple": true,
+      "unrest": 0,
+      "population": 1990
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Message from Host\n\nArcoscephale had an unexplainable increase of wealth (gold 0, gems 45, items 0) this turn. This could be caused by cheating.\n",
+     "The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.",
+     "The besieging enemy army is about 150 units large. The army consists of mainly Myrmidons, Cardaces and Charioteers. ",
+     "The province contains about 90 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+    ]
+   }
+  }
+ }
+}

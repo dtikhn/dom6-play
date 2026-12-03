@@ -1,0 +1,59 @@
+# foxgame_test: the trial run of foxgame on Illwinter's lobby. Same setup as the real game; you play one nation
+# yourself from the game client on this machine for 5 to 10 turns, to see that everything works and the map is good.
+#
+# MA, five nations: Marignon (Fable) and Ulm (GLM) are the agent seats, Vanarus is the human, Shinuyama and Xibalba
+# are the game's Normal AI. About 15 provinces per player, mostly land with some caves. Thrones: three of level 1,
+# two of level 2, one of level 3; all must be claimed to win.
+#
+# Run:  .venv\Scripts\domplay remote --game foxgame_test
+# The GLM seat needs ZAI_API_KEY in the shell that starts the service.
+#
+# Each turn: END YOUR OWN TURN FIRST in the game client, and do not open it again once the seats have started
+# (a restarted client takes a new computer number). The seats wait for your ended turn, download your order file
+# and write theirs with its computer number: without that the host sees one CD key on two installations and
+# throws away the orders of whoever uploaded later (dom_adapter RE_LOG E68).
+[game]
+name = "foxgame_test"
+# the agents' own folder, not the game client's savedgames: two writers in one folder overwrite each other
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/agent_saves"
+
+[remote]
+transport = "tcp"
+lobby_game = "foxgame_test"
+lobby_password = "foxter14"
+follow_nation = "mid_rus"     # Vanarus, the nation you play here (its file name is mid_rus). Change it if you take another
+follow_password = ""          # that nation's password, if you gave your pretender one
+poll_seconds = 180
+submit_margin_minutes = 60    # only matters on a timed game
+
+[[seats]]
+nation_file = "mid_marignon"
+backend = "claude-code"
+model = "claude-fable-5-2"
+effort = "high"
+persona = "prompts/persona/against_human.md"
+national = "default"
+design = "designs/marignon_d1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+session_max_turns = 8
+
+[[seats]]
+nation_file = "mid_ulm"
+backend = "claude-code"
+provider = "zai"
+model = "glm-5.3[1m]"         # [1m]: the CLI assumes a 1M window and does not auto-compact early
+effort = "high"
+persona = "prompts/persona/against_human.md"
+national = "default"
+design = "designs/ulm_d2"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+session_max_turns = 8
+session_max_context_tokens = 500000

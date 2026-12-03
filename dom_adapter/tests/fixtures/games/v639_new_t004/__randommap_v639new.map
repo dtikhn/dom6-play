@@ -1,0 +1,140 @@
+--
+-- Random map file for Dominions 6
+--
+-- Illwinter Game Design
+-- www.illwinter.com
+--
+
+#dom2title __randommap_v639new
+#imagefile __randommap_v639new.d6m
+#mapsize 3584 2784
+#domversion 575
+#hwraparound
+-- defaultmapzoom is not used in Dominions 6, 5 or 4, but it is here if you want the map for Dominions 3
+#defaultmapzoom 0.213555
+
+#description "This is a randomly created map. It has 28 provinces and is 3584 x 2784 pixels large."
+
+#neighbour 1 4
+#neighbourspec 1 4 2
+#neighbour 1 6
+#neighbour 1 9
+#neighbour 1 10
+#neighbour 2 4
+#neighbourspec 2 4 2
+#neighbour 2 5
+#neighbour 2 7
+#neighbour 2 12
+#neighbourspec 2 12 2
+#neighbour 3 5
+#neighbourspec 3 5 2
+#neighbour 3 6
+#neighbourspec 3 6 16
+#neighbour 3 8
+#neighbour 3 11
+#neighbour 3 13
+#neighbourspec 3 13 2
+#neighbour 3 15
+#neighbour 4 7
+#neighbour 4 9
+#neighbourspec 4 9 16
+#neighbour 5 8
+#neighbour 5 12
+#neighbour 5 14
+#neighbour 6 10
+#neighbour 6 13
+#neighbour 7 9
+#neighbour 7 12
+#neighbour 8 11
+#neighbour 8 14
+#neighbour 9 10
+#neighbour 9 12
+#neighbour 9 16
+#neighbour 10 13
+#neighbourspec 10 13 16
+#neighbour 10 16
+#neighbour 11 14
+#neighbourspec 11 14 2
+#neighbour 11 15
+#neighbour 11 17
+#neighbourspec 11 17 2
+#neighbour 12 14
+#neighbour 12 16
+#neighbour 12 18
+#neighbour 13 15
+#neighbourspec 13 15 16
+#neighbour 13 16
+#neighbour 13 21
+#neighbour 14 17
+#neighbour 14 18
+#neighbour 14 19
+#neighbour 14 20
+#neighbour 15 17
+#neighbourspec 15 17 2
+#neighbour 15 21
+#neighbour 15 22
+#neighbourspec 15 22 2
+#neighbour 16 18
+#neighbour 16 21
+#neighbour 16 24
+#neighbour 17 19
+#neighbour 17 22
+#neighbour 17 23
+#neighbour 18 20
+#neighbour 18 24
+#neighbour 19 20
+#neighbour 19 23
+#neighbour 19 25
+#neighbour 20 24
+#neighbour 20 25
+#neighbour 21 22
+#neighbour 21 24
+#neighbour 21 26
+#neighbour 22 23
+#neighbourspec 22 23 2
+#neighbour 22 26
+#neighbourspec 22 26 2
+#neighbour 22 28
+#neighbourspec 22 28 2
+#neighbour 23 25
+#neighbour 23 27
+#neighbourspec 23 27 36
+#neighbour 23 28
+#neighbour 24 25
+#neighbour 25 27
+#neighbourspec 25 27 33
+#neighbour 26 28
+#neighbourspec 26 28 16
+#neighbour 27 28
+#neighbourspec 27 28 33
+
+#terrain 1 8
+#terrain 2 8
+#terrain 3 8
+#terrain 4 9
+#terrain 5 10
+#terrain 6 8
+#terrain 7 5
+#terrain 8 5
+#terrain 9 10
+#terrain 10 8
+#terrain 11 8
+#terrain 12 10
+#terrain 13 8
+#terrain 14 8
+#terrain 15 8
+#terrain 16 4
+#terrain 17 8
+#terrain 18 0
+#terrain 19 0
+#terrain 20 0
+#terrain 21 6
+#terrain 22 8
+#terrain 23 8388616
+#terrain 24 2054
+#terrain 25 8388610
+#terrain 26 8
+#terrain 27 8389121
+#terrain 28 8388617
+
+

@@ -1,0 +1,41 @@
+# Local server test (dom_adapter plan 18, step 4): a human in the game client and one LLM seat, both on a
+# `--tcpserver` on this machine. Asphodel (53) is the agent, with the pretender of designs/asphodel_d1, no password.
+#
+# Setup:
+#   1. server:  cd "C:\Program Files (x86)\Steam\steamapps\common\Dominions6"
+#               .\Dominions6.exe --nosteam -S -T --port 6001 --era 2 --randmap 15 --statusdump srvtest
+#   2. agent's pretender:
+#               cd c:\Dima\Pets\dom_adapter
+#               .venv\Scripts\dom net pretender --server 127.0.0.1:6001 --file ..\dom_agent\designs\asphodel_d1\mid_asphodel.2h
+#   3. the human: game client, Network, connect to 127.0.0.1 port 6001, upload a pretender, start the game
+#   4. maps, once, after the start: copy *.map from %APPDATA%\Dominions6\savedgames\srvtest
+#               to C:\Users\dt-hu\AppData\Roaming\Dominions6\agent_saves\srvtest
+#   5. service: cd c:\Dima\Pets\dom_agent
+#               .venv\Scripts\domplay remote --game srvtest
+#
+# The agent has its own save folder: the game client reads and writes %APPDATA%\Dominions6\savedgames\srvtest
+# itself, and two writers in one folder overwrite each other. In its own folder the agent's order files carry a
+# per-nation serial, so they do not clash with the client's (dom_adapter RE_LOG E58, E59).
+[game]
+name = "srvtest"
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/agent_saves"
+
+[remote]
+transport = "tcp"
+server = "127.0.0.1:6001"
+poll_seconds = 30             # a local test; 300 is plenty for a real game
+submit_margin_minutes = 60    # only matters on a timed game
+
+[[seats]]
+nation_file = "mid_asphodel"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "default"
+design = "designs/asphodel_d1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200

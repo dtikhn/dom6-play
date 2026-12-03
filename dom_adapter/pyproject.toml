@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dom_adapter"
+version = "0.0.1"
+description = "Dominions 6 turn-file reader/writer and CLI for LLM agents"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+dom = "dom_adapter.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"dom_adapter.constraints" = ["data/*.json", "data/measured/*.json"]
+"dom_adapter.staticdata" = ["vanilla/*.csv", "vanilla/*.md", "vanilla/*.tsv", "*.tsv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["game: needs the Dominions6 executable (slow)"]

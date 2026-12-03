@@ -1,0 +1,35 @@
+# ulm60 with GLM in the seat: Middle Age, one LLM seat against three built-in AI nations (normal).
+# Ulm (60, the user's pretender newlords/mid_ulm_0.2h) is played by GLM-5.3 through z.ai's Anthropic-compatible
+# endpoint, by the same Claude Code CLI harness as ulm60 (provider = "zai"); Man (57), C'tis (75) and R'lyeh (89)
+# are AI nations played by the host.
+# Created 2026-11-13 exactly as ulm60 was, from ai40's turn 1:
+#   domplay export --game ai40 --turn 1 --name ulm60glm
+#   then mid_ulm.2h <- mid_ulm.2h.orig (the fresh, order-less file) and mid_ulm.orders.json, REVIEW.txt removed.
+# So map, start, independents, AI nations and settings are ai40's (see games/ai40.toml and games/ulm60.toml).
+# The only difference from ulm60 is provider/model in the seat below (Lite plan: 2,000 credits / 5 h, 10,000 / week).
+# The key is read from the user environment variable ZAI_API_KEY (setx ZAI_API_KEY <key>), never from this file.
+# Run: domplay run --game ulm60glm --host headless --until-turn 61 --wait-on-limit
+[game]
+name = "ulm60glm"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "mid_ulm"
+backend = "claude-code"
+provider = "zai"
+model = "glm-5.3[1m]"                  # [1m]: the CLI assumes a 1M window and does not auto-compact early
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "default"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 300
+turn_timeout = 7200
+# rollover as in ulm60 (8 turns or 500k tokens; in ulm60 the 8 turns always came first, at 270-330k). The study turn
+# alone ends near 150k and new conversations start at 80-105k, so a low limit would roll over every turn or two.
+# Credits grow with context: if a turn costs too much of the Lite window, lower session_max_turns (e.g. 5), not the
+# token limit.
+session_max_turns = 8
+session_max_context_tokens = 500000

@@ -1,0 +1,319 @@
+{
+ "e48_linnormr_plain:control": {
+  "base": "C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e48\\e48_linnormr_plain",
+  "cnr": 90,
+  "other_shape": {
+   "id": 2802,
+   "name": "Svartalf Mastersmith"
+  },
+  "before": {
+   "turn": 1,
+   "unit": 2591,
+   "type": {
+    "id": 2803,
+    "name": "Linnormr"
+   },
+   "hp": 181,
+   "location": 23,
+   "afflictions": [
+    "cursed item"
+   ],
+   "magic": {
+    "earth": 1,
+    "glamour": 1
+   },
+   "order": {
+    "code": 0,
+    "name": "defend",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "00007c02000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "after": {
+   "turn": 2,
+   "unit": 2591,
+   "type": {
+    "id": 2803,
+    "name": "Linnormr"
+   },
+   "hp": 181,
+   "location": 23,
+   "afflictions": [
+    "cursed item"
+   ],
+   "magic": {
+    "earth": 1,
+    "glamour": 1
+   },
+   "order": {
+    "code": 0,
+    "name": "defend",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "01007c02000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "hosted": true,
+  "rejected": [],
+  "cheat": [],
+  "log": [],
+  "messages": [
+   "Probe, Councilor of Gods has sensed the location of 6 previously undiscovered thrones."
+  ]
+ },
+ "e48_linnormr_plain:swap": {
+  "base": "C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e48\\e48_linnormr_plain",
+  "cnr": 90,
+  "other_shape": {
+   "id": 2802,
+   "name": "Svartalf Mastersmith"
+  },
+  "before": {
+   "turn": 1,
+   "unit": 2591,
+   "type": {
+    "id": 2803,
+    "name": "Linnormr"
+   },
+   "hp": 181,
+   "location": 23,
+   "afflictions": [
+    "cursed item"
+   ],
+   "magic": {
+    "earth": 1,
+    "glamour": 1
+   },
+   "order": {
+    "code": 0,
+    "name": "defend",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "00007c02000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "after": {
+   "turn": 2,
+   "unit": 2591,
+   "type": {
+    "id": 2802,
+    "name": "Svartalf Mastersmith"
+   },
+   "hp": 12,
+   "location": 23,
+   "afflictions": [
+    "cursed item"
+   ],
+   "magic": {
+    "earth": 1,
+    "glamour": 1
+   },
+   "order": {
+    "code": 0,
+    "name": "defend",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "01007c02000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "hosted": true,
+  "rejected": [],
+  "cheat": [],
+  "log": [],
+  "messages": [
+   "Probe, Councilor of Gods has sensed the location of 6 previously undiscovered thrones.",
+   "An unexpected event has occured in Ulm.\n\nChildren are disappearing at night. Strange creatures skulk the wilderness.##EFFUnrest +19\nMagic +1\n"
+  ]
+ },
+ "test_la_pyrene:control": {
+  "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\test_la_pyrene",
+  "cnr": 166,
+  "other_shape": {
+   "id": 4047,
+   "name": "Black Cat"
+  },
+  "before": {
+   "turn": 17,
+   "unit": 1689,
+   "type": {
+    "id": 4046,
+    "name": "Sorgina"
+   },
+   "hp": 10,
+   "location": 46,
+   "afflictions": [],
+   "magic": {
+    "fire": 1,
+    "air": 1,
+    "blood": 1
+   },
+   "order": {
+    "code": 4,
+    "name": "research",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "02000000000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "after": {
+   "turn": 18,
+   "unit": 1689,
+   "type": {
+    "id": 4046,
+    "name": "Sorgina"
+   },
+   "hp": 10,
+   "location": 46,
+   "afflictions": [],
+   "magic": {
+    "fire": 1,
+    "air": 1,
+    "blood": 1
+   },
+   "order": {
+    "code": 4,
+    "name": "research",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "03000000000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "hosted": true,
+  "rejected": [],
+  "cheat": [],
+  "log": [],
+  "messages": [
+   "An unexpected event has occured in The Forgotten Woods.\n\n A huge number of people have suddenly immigrated to this province##EFFPopulation +850",
+   "An unexpected event has occured in Kratas.\n\nA pack of sea dogs is roving the coastal lands.##EFF",
+   "There was a battle in Kratas.\n\nOur military force has been beaten by a stronger force from Independents. The enemy now controls our province.\n",
+   "The construction of the Palisades in Uliathum is completed."
+  ]
+ },
+ "test_la_pyrene:swap": {
+  "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\test_la_pyrene",
+  "cnr": 166,
+  "other_shape": {
+   "id": 4047,
+   "name": "Black Cat"
+  },
+  "before": {
+   "turn": 17,
+   "unit": 1689,
+   "type": {
+    "id": 4046,
+    "name": "Sorgina"
+   },
+   "hp": 10,
+   "location": 46,
+   "afflictions": [],
+   "magic": {
+    "fire": 1,
+    "air": 1,
+    "blood": 1
+   },
+   "order": {
+    "code": 4,
+    "name": "research",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "02000000000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "after": {
+   "turn": 18,
+   "unit": 1689,
+   "type": {
+    "id": 4047,
+    "name": "Black Cat"
+   },
+   "hp": 4,
+   "location": 46,
+   "afflictions": [],
+   "magic": {
+    "fire": 1,
+    "air": 1,
+    "blood": 1
+   },
+   "order": {
+    "code": 4,
+    "name": "research",
+    "parameter": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "raw": {
+    "unk_12": "000000",
+    "unk_16": "0000000000",
+    "unk_22": 0,
+    "unk_24": "00000000",
+    "unk_40": "03000000000000000000000000000000000000000000",
+    "unk_66": -1
+   }
+  },
+  "hosted": true,
+  "rejected": [],
+  "cheat": [],
+  "log": [],
+  "messages": [
+   "An unexpected event has occured in Dragon Ridge.\n\nA hurricane has struck the land, devastating the coastline.##EFFUnrest +30\nPopulation -580\n",
+   "The construction of the Palisades in Uliathum is completed."
+  ]
+ }
+}

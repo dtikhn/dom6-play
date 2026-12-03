@@ -1,0 +1,735 @@
+{
+ "host": "rejects_magic",
+ "orders": {
+  "mid_ind": [
+   {
+    "kind": "research",
+    "cnr": 213
+   },
+   {
+    "kind": "cast_ritual",
+    "cnr": 106,
+    "spell": 643,
+    "province": 7,
+    "gems": 2
+   },
+   {
+    "kind": "forge",
+    "cnr": 92,
+    "item": 7
+   },
+   {
+    "kind": "research",
+    "cnr": 151
+   },
+   {
+    "kind": "research",
+    "cnr": 105
+   },
+   {
+    "kind": "cast_ritual",
+    "cnr": 84,
+    "spell": 643,
+    "province": 7,
+    "gems": 2
+   },
+   {
+    "kind": "become_prophet",
+    "cnr": 202
+   },
+   {
+    "kind": "become_prophet",
+    "cnr": 100
+   }
+  ],
+  "mid_pythium": []
+ },
+ "keep": false,
+ "findings": [
+  [
+   "research",
+   {
+    "code": "RESEARCH_NEEDS_LAB",
+    "message": "commander 213 is in province 32, which has no laboratory",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "research.research"
+   }
+  ],
+  [
+   "cast_ritual",
+   {
+    "code": "RITUAL_NEEDS_LAB",
+    "message": "commander 106 is in province 53, which has no laboratory",
+    "hint": "move the mage to a province with a lab, or build one",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "rituals.lab"
+   }
+  ],
+  [
+   "forge",
+   {
+    "code": "FORGE_NEEDS_LAB",
+    "message": "commander 92 is in province 32, which has no laboratory",
+    "hint": "move the mage to a province with a lab",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "forge.lab"
+   }
+  ],
+  [
+   "research",
+   {
+    "code": "RESEARCH_NEEDS_MAGE",
+    "message": "commander 151 has no magic path and cannot research",
+    "hint": "a few nations' philosophers and Divine Insight units can; the host decides",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "research.research"
+   }
+  ],
+  [
+   "research",
+   {
+    "code": "RESEARCH_NEEDS_LAB",
+    "message": "commander 105 is in province 40, which has no laboratory",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "research.research"
+   }
+  ],
+  [
+   "cast_ritual",
+   {
+    "code": "RITUAL_PATH_TOO_LOW",
+    "message": "commander 84 cannot cast Astral Projection: needs astral 1 (has 0)",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "rituals.paths",
+    "data": {
+     "needs": [
+      [
+       "astral",
+       1
+      ]
+     ],
+     "has": {
+      "holy": 2
+     }
+    }
+   }
+  ],
+  [
+   "become_prophet",
+   {
+    "code": "PROPHET_EXISTS",
+    "message": "commander 92 (Aviklava) is already the prophet",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "prophet.prophet"
+   }
+  ],
+  [
+   "become_prophet",
+   {
+    "code": "PROPHET_IS_PRETENDER",
+    "message": "the pretender cannot be its own prophet",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "prophet.prophet"
+   }
+  ],
+  [
+   "become_prophet",
+   {
+    "code": "PROPHET_EXISTS",
+    "message": "commander 92 (Aviklava) is already the prophet",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "prophet.prophet"
+   }
+  ],
+  [
+   "become_prophet",
+   {
+    "code": "PROPHET_EXISTS",
+    "message": "commander 202 (Fountain of Test) is already ordered to become the prophet this turn",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "prophet.prophet"
+   }
+  ]
+ ],
+ "writer_warnings": [],
+ "hosted": true,
+ "ok": true,
+ "turn_after": 22,
+ "rejected_orders": [
+  {
+   "who": "Bhattara the Bishop Vicomte",
+   "order": 9,
+   "lnr": 33,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  },
+  {
+   "who": "Aviklava the Prester King",
+   "order": 11,
+   "lnr": 32,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 0,
+   "sneaking": 0
+  },
+  {
+   "who": "Abhirastra the Bishop Vicomte",
+   "order": 10,
+   "lnr": 33,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  },
+  {
+   "who": "Peitevins the Cannibal Shaman Chief",
+   "order": 4,
+   "lnr": 40,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 0,
+   "sneaking": 0
+  },
+  {
+   "who": "Sevree the Abbot Magus Supreme",
+   "order": 9,
+   "lnr": 53,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 0,
+   "sneaking": 0
+  },
+  {
+   "who": "Dhruvasva the Bishop General",
+   "order": 4,
+   "lnr": 33,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  },
+  {
+   "who": "Fountain of Test the Fountain of Blood",
+   "order": 10,
+   "lnr": 35,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  },
+  {
+   "who": "Tomaso the Abbot Magus Supreme",
+   "order": 4,
+   "lnr": 32,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 0,
+   "sneaking": 0
+  }
+ ],
+ "illegal_moves": [],
+ "cheat_warnings": [],
+ "nations": {
+  "mid_ind": {
+   "nation": 67,
+   "turn_before": 21,
+   "turn_after": 22,
+   "gold_before": 676,
+   "gold_after": 1576,
+   "gold_delta": 900,
+   "gems_delta": {
+    "fire": 2,
+    "air": 3,
+    "water": 1,
+    "earth": 2,
+    "astral": 4
+   },
+   "dropped_recruits": [],
+   "buildings_changed": [
+    {
+     "province": 18,
+     "before": {
+      "temple": false,
+      "fort_type": 0,
+      "under_construction": 1,
+      "lab": true,
+      "defence": 26
+     },
+     "after": {
+      "temple": false,
+      "fort_type": 1,
+      "under_construction": 0,
+      "lab": true,
+      "defence": 26
+     }
+    }
+   ]
+  },
+  "mid_pythium": {
+   "nation": 56,
+   "turn_before": 21,
+   "turn_after": 22,
+   "gold_before": 13266,
+   "gold_after": 13903,
+   "gold_delta": 637,
+   "gems_delta": {
+    "air": 2,
+    "water": 1,
+    "astral": 5
+   },
+   "dropped_recruits": [],
+   "buildings_changed": []
+  }
+ },
+ "units_before": {
+  "mid_ind": {
+   "32": {
+    "Abbot Magus Supreme": 1,
+    "Prester King": 1,
+    "Wolf Tribe Warrior": 1
+   },
+   "33": {
+    "Baculite": 10,
+    "Soldier Priest": 44,
+    "Wolf Tribe Warrior": 2,
+    "Bishop Vicomte": 2,
+    "Cannibal Warlord": 1,
+    "Azenach Archer": 3,
+    "Cannibal Warrior": 5,
+    "Vintefolei Horseman": 2,
+    "Steppe Horse": 2,
+    "Bishop General": 1,
+    "Archer Priest": 8
+   },
+   "18": {
+    "Archer": 8,
+    "Cannibal Warlord": 1
+   },
+   "35": {
+    "Abbot Magus Supreme": 3,
+    "Clockwork Soldier": 10,
+    "Soldier Priest": 6,
+    "Baculite": 3,
+    "Fountain of Blood": 1
+   },
+   "12": {
+    "Scout": 1
+   },
+   "40": {
+    "Cannibal Shaman Chief": 1,
+    "Cannibal Warlord": 1,
+    "Gog Reaver": 7
+   },
+   "53": {
+    "Abbot Magus Supreme": 1
+   },
+   "47": {
+    "Soldier Priest": 1
+   }
+  },
+  "mid_pythium": {
+   "34": {
+    "Hero": 1,
+    "Armored Serpent": 1,
+    "Centurion": 1,
+    "Velite": 20,
+    "Alae Legionnaire": 25,
+    "Scout": 1
+   },
+   "-7": {
+    "Monument": 1
+   }
+  }
+ },
+ "units_after": {
+  "mid_ind": {
+   "32": {
+    "Abbot Magus Supreme": 1,
+    "Prester King": 1,
+    "Wolf Tribe Warrior": 1
+   },
+   "33": {
+    "Baculite": 10,
+    "Soldier Priest": 44,
+    "Wolf Tribe Warrior": 2,
+    "Bishop Vicomte": 2,
+    "Cannibal Warlord": 1,
+    "Azenach Archer": 3,
+    "Cannibal Warrior": 5,
+    "Vintefolei Horseman": 2,
+    "Steppe Horse": 2,
+    "Bishop General": 1,
+    "Archer Priest": 8
+   },
+   "18": {
+    "Archer": 8,
+    "Cannibal Warlord": 1
+   },
+   "35": {
+    "Abbot Magus Supreme": 3,
+    "Clockwork Soldier": 10,
+    "Soldier Priest": 6,
+    "Baculite": 3,
+    "Fountain of Blood": 1
+   },
+   "12": {
+    "Scout": 1
+   },
+   "40": {
+    "Cannibal Shaman Chief": 1,
+    "Cannibal Warlord": 1,
+    "Gog Reaver": 7
+   },
+   "53": {
+    "Abbot Magus Supreme": 1
+   },
+   "47": {
+    "Soldier Priest": 1
+   }
+  },
+  "mid_pythium": {
+   "34": {
+    "Hero": 1,
+    "Armored Serpent": 1,
+    "Centurion": 1,
+    "Velite": 20,
+    "Alae Legionnaire": 25,
+    "Scout": 1
+   },
+   "-7": {
+    "Monument": 1
+   }
+  }
+ },
+ "commanders_after": {
+  "mid_ind": {
+   "46": {
+    "name": "Dharmasindhu",
+    "prov": 18,
+    "order": "defend",
+    "param": 1,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "72": {
+    "name": "Abhimanyusuta",
+    "prov": 35,
+    "order": "research",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "earth": 1,
+     "astral": 3,
+     "nature": 1,
+     "holy": 2
+    }
+   },
+   "84": {
+    "name": "Bhattara",
+    "prov": 33,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "92": {
+    "name": "Aviklava",
+    "prov": 32,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": true,
+    "magic": {
+     "earth": 1,
+     "astral": 1,
+     "holy": 4
+    }
+   },
+   "93": {
+    "name": "Servilius",
+    "prov": 12,
+    "order": "sneak",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "100": {
+    "name": "Abhirastra",
+    "prov": 33,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "101": {
+    "name": "Ekayana",
+    "prov": 35,
+    "order": "defend",
+    "param": 143,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 1,
+     "earth": 1,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "105": {
+    "name": "Peitevins",
+    "prov": 40,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "death": 1,
+     "blood": 1
+    }
+   },
+   "106": {
+    "name": "Sevree",
+    "prov": 53,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 2,
+     "earth": 1,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "117": {
+    "name": "Blandune",
+    "prov": 35,
+    "order": "defend",
+    "param": 319,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "earth": 2,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "138": {
+    "name": "Saisonie",
+    "prov": 33,
+    "order": "defend",
+    "param": 33,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "147": {
+    "name": "Grossaille",
+    "prov": 40,
+    "order": "build_fort",
+    "param": 2,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "151": {
+    "name": "Dhruvasva",
+    "prov": 33,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "202": {
+    "name": "Fountain of Test",
+    "prov": 35,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "death": 4,
+     "blood": 8
+    }
+   },
+   "213": {
+    "name": "Tomaso",
+    "prov": 32,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 1,
+     "earth": 2,
+     "astral": 3,
+     "holy": 2
+    }
+   }
+  },
+  "mid_pythium": {
+   "113": {
+    "name": "Elbalus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "114": {
+    "name": "Decimus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "199": {
+    "name": "Hierogallus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "201": {
+    "name": "test_sphinx",
+    "prov": -7,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "earth": 6,
+     "astral": 4
+    }
+   }
+  }
+ },
+ "provinces_after": {
+  "18": {
+   "fort": 1,
+   "temple": false,
+   "lab": true,
+   "uc": 0,
+   "queue": []
+  },
+  "32": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  },
+  "33": {
+   "fort": 0,
+   "temple": true,
+   "lab": true,
+   "uc": 0,
+   "queue": []
+  },
+  "35": {
+   "fort": 13,
+   "temple": true,
+   "lab": true,
+   "uc": 0,
+   "queue": []
+  },
+  "40": {
+   "fort": 1,
+   "temple": true,
+   "lab": false,
+   "uc": 2,
+   "queue": []
+  },
+  "47": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  },
+  "53": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  }
+ },
+ "log_lines": [
+  "*** Bhattara the Bishop Vicomte has an invalid host_order 9 (lnr 33, myland 1, myfort 1, lab 1, sneaking 0)",
+  "*** Aviklava the Prester King has an invalid host_order 11 (lnr 32, myland 1, myfort 1, lab 0, sneaking 0)",
+  "*** Abhirastra the Bishop Vicomte has an invalid host_order 10 (lnr 33, myland 1, myfort 1, lab 1, sneaking 0)",
+  "*** Peitevins the Cannibal Shaman Chief has an invalid host_order 4 (lnr 40, myland 1, myfort 1, lab 0, sneaking 0)",
+  "*** Sevree the Abbot Magus Supreme has an invalid host_order 9 (lnr 53, myland 1, myfort 1, lab 0, sneaking 0)",
+  "*** Dhruvasva the Bishop General has an invalid host_order 4 (lnr 33, myland 1, myfort 1, lab 1, sneaking 0)",
+  "*** Fountain of Test the Fountain of Blood has an invalid host_order 10 (lnr 35, myland 1, myfort 1, lab 1, sneaking 0)",
+  "*** Tomaso the Abbot Magus Supreme has an invalid host_order 4 (lnr 32, myland 1, myfort 1, lab 0, sneaking 0)",
+  "A sectarian movement has emerged in the province. Their false prophet is preaching and gathering his flock. Faith will decrease until you root them out.'",
+  "stealthcom: Quellan the False Prophet",
+  "  event_xd6units 'Quellan the False Prophet'(cnr 3), mu 50, nr 24, type 2276",
+  "newunits_comlimit: 1 Heretic to Woledar the False Prophet",
+  "newunits_comlimit: 1 Heretic to Quellan the False Prophet",
+  "newunits_comlimit: 1 Heretic to Vather the False Prophet",
+  "newunits_comlimit: 1 Heretic to Robior the False Prophet"
+ ]
+}

@@ -1,0 +1,638 @@
+{
+ "host": "recruits",
+ "orders": {
+  "mid_ind": [
+   {
+    "kind": "recruit",
+    "province": 33,
+    "unit": 3281,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 32,
+    "unit": 3284,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 35,
+    "unit": 3290,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 35,
+    "unit": 3280,
+    "count": 5
+   },
+   {
+    "kind": "recruit",
+    "province": 53,
+    "unit": 3297,
+    "count": 1
+   }
+  ],
+  "mid_pythium": [
+   {
+    "kind": "recruit",
+    "province": 34,
+    "unit": 51,
+    "count": 2
+   },
+   {
+    "kind": "recruit",
+    "province": 34,
+    "unit": 3281,
+    "count": 1
+   }
+  ]
+ },
+ "keep": false,
+ "findings": [
+  [
+   "recruit",
+   {
+    "code": "RECRUIT_CAPITAL_ONLY",
+    "message": "Baculite can be recruited in the capital; province 33 is a province without a fort, plains",
+    "hint": "`dom show recruitable 33` lists what this province can recruit",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "recruit.location",
+    "data": {
+     "unit": 3281,
+     "province": 33,
+     "where": "the capital",
+     "province_is": "a province without a fort, plains",
+     "source": "manual 17.53 (p335): can only be recruited in the capital"
+    }
+   }
+  ],
+  [
+   "recruit",
+   {
+    "code": "RECRUIT_NOT_HERE",
+    "message": "Abbot Sage can be recruited in forts; province 32 is a province without a fort, plains",
+    "hint": "`dom show recruitable 32` lists what this province can recruit",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "recruit.location",
+    "data": {
+     "unit": 3284,
+     "province": 32,
+     "where": "forts",
+     "province_is": "a province without a fort, plains",
+     "source": "manual 17.53 (p335): recruited in forts"
+    }
+   }
+  ],
+  [
+   "recruit",
+   {
+    "code": "RECRUIT_NOT_HERE",
+    "message": "Bishop Vicomte can be recruited in non-fort provinces; province 35 is the capital, coastal, plains/freshwater",
+    "hint": "`dom show recruitable 35` lists what this province can recruit",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "recruit.location",
+    "data": {
+     "unit": 3290,
+     "province": 35,
+     "where": "non-fort provinces",
+     "province_is": "the capital, coastal, plains/freshwater",
+     "source": "manual 17.53 (p335): can be recruited in non-fort provinces"
+    }
+   }
+  ],
+  [
+   "recruit",
+   {
+    "code": "RECRUIT_LIMIT",
+    "message": "Mirror Guard: at most 3 per month are recruited; 5 would be queued in province 35, the rest wait for later months",
+    "hint": "",
+    "severity": "warning",
+    "evidence": "hypothesis",
+    "rule": "recruit.limit",
+    "data": {
+     "max_per_month": 3,
+     "queued": 5
+    }
+   }
+  ]
+ ],
+ "writer_warnings": [],
+ "hosted": true,
+ "ok": true,
+ "turn_after": 22,
+ "rejected_orders": [],
+ "illegal_moves": [],
+ "cheat_warnings": [],
+ "nations": {
+  "mid_ind": {
+   "nation": 67,
+   "turn_before": 21,
+   "turn_after": 22,
+   "gold_before": 127,
+   "gold_after": 1411,
+   "gold_delta": 1284,
+   "gems_delta": {
+    "fire": 2,
+    "air": 3,
+    "water": 1,
+    "earth": 2,
+    "astral": 4
+   },
+   "dropped_recruits": [
+    {
+     "province": 32,
+     "unit": 3284
+    },
+    {
+     "province": 33,
+     "unit": 3281
+    },
+    {
+     "province": 35,
+     "unit": 3290
+    },
+    {
+     "province": 53,
+     "unit": 3297
+    }
+   ],
+   "buildings_changed": [
+    {
+     "province": 18,
+     "before": {
+      "temple": false,
+      "fort_type": 0,
+      "under_construction": 1,
+      "lab": true,
+      "defence": 26
+     },
+     "after": {
+      "temple": false,
+      "fort_type": 1,
+      "under_construction": 0,
+      "lab": true,
+      "defence": 26
+     }
+    }
+   ]
+  },
+  "mid_pythium": {
+   "nation": 56,
+   "turn_before": 21,
+   "turn_after": 22,
+   "gold_before": 13217,
+   "gold_after": 15802,
+   "gold_delta": 2585,
+   "gems_delta": {
+    "fire": 3,
+    "air": 4,
+    "water": 3,
+    "astral": 5
+   },
+   "dropped_recruits": [
+    {
+     "province": 34,
+     "unit": 3281
+    }
+   ],
+   "buildings_changed": []
+  }
+ },
+ "units_before": {
+  "mid_ind": {
+   "32": {
+    "Abbot Magus Supreme": 1,
+    "Prester King": 1,
+    "Wolf Tribe Warrior": 1
+   },
+   "33": {
+    "Baculite": 10,
+    "Soldier Priest": 44,
+    "Wolf Tribe Warrior": 2,
+    "Bishop Vicomte": 2,
+    "Cannibal Warlord": 1,
+    "Azenach Archer": 3,
+    "Cannibal Warrior": 5,
+    "Vintefolei Horseman": 2,
+    "Steppe Horse": 2,
+    "Bishop General": 1,
+    "Archer Priest": 8
+   },
+   "18": {
+    "Archer": 8,
+    "Cannibal Warlord": 1
+   },
+   "35": {
+    "Abbot Magus Supreme": 3,
+    "Clockwork Soldier": 10,
+    "Soldier Priest": 6,
+    "Baculite": 3,
+    "Fountain of Blood": 1
+   },
+   "12": {
+    "Scout": 1
+   },
+   "40": {
+    "Cannibal Shaman Chief": 1,
+    "Cannibal Warlord": 1,
+    "Gog Reaver": 7
+   },
+   "53": {
+    "Abbot Magus Supreme": 1
+   },
+   "47": {
+    "Soldier Priest": 1
+   }
+  },
+  "mid_pythium": {
+   "34": {
+    "Hero": 1,
+    "Armored Serpent": 1,
+    "Centurion": 1,
+    "Velite": 20,
+    "Alae Legionnaire": 25,
+    "Scout": 1
+   },
+   "-7": {
+    "Monument": 1
+   }
+  }
+ },
+ "units_after": {
+  "mid_ind": {
+   "32": {
+    "Abbot Magus Supreme": 1,
+    "Prester King": 1,
+    "Wolf Tribe Warrior": 1
+   },
+   "33": {
+    "Baculite": 10,
+    "Soldier Priest": 44,
+    "Wolf Tribe Warrior": 2,
+    "Bishop Vicomte": 2,
+    "Cannibal Warlord": 1,
+    "Azenach Archer": 3,
+    "Cannibal Warrior": 12,
+    "Vintefolei Horseman": 2,
+    "Steppe Horse": 2,
+    "Bishop General": 1,
+    "Archer Priest": 8
+   },
+   "18": {
+    "Archer": 8,
+    "Cannibal Warlord": 1
+   },
+   "35": {
+    "Abbot Magus Supreme": 3,
+    "Mirror Guard": 3,
+    "Clockwork Soldier": 10,
+    "Soldier Priest": 6,
+    "Baculite": 3,
+    "Fountain of Blood": 1
+   },
+   "12": {
+    "Scout": 1
+   },
+   "40": {
+    "Cannibal Shaman Chief": 1,
+    "Cannibal Warlord": 1,
+    "Gog Reaver": 7
+   },
+   "53": {
+    "Abbot Magus Supreme": 1
+   },
+   "47": {
+    "Soldier Priest": 1
+   }
+  },
+  "mid_pythium": {
+   "34": {
+    "Battle Vestal": 2,
+    "Hero": 1,
+    "Armored Serpent": 1,
+    "Centurion": 1,
+    "Velite": 20,
+    "Alae Legionnaire": 25,
+    "Scout": 1
+   },
+   "-7": {
+    "Monument": 1
+   }
+  }
+ },
+ "commanders_after": {
+  "mid_ind": {
+   "46": {
+    "name": "Dharmasindhu",
+    "prov": 18,
+    "order": "defend",
+    "param": 1,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "72": {
+    "name": "Abhimanyusuta",
+    "prov": 35,
+    "order": "research",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "earth": 1,
+     "astral": 3,
+     "nature": 1,
+     "holy": 2
+    }
+   },
+   "84": {
+    "name": "Bhattara",
+    "prov": 33,
+    "order": "order_51",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "92": {
+    "name": "Aviklava",
+    "prov": 32,
+    "order": "defend",
+    "param": 32,
+    "gems": {},
+    "items": {},
+    "prophet": true,
+    "magic": {
+     "earth": 1,
+     "astral": 1,
+     "holy": 4
+    }
+   },
+   "93": {
+    "name": "Servilius",
+    "prov": 12,
+    "order": "sneak",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "100": {
+    "name": "Abhirastra",
+    "prov": 33,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "101": {
+    "name": "Ekayana",
+    "prov": 35,
+    "order": "defend",
+    "param": 143,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 1,
+     "earth": 1,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "105": {
+    "name": "Peitevins",
+    "prov": 40,
+    "order": "defend",
+    "param": 40,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "death": 1,
+     "blood": 1
+    }
+   },
+   "106": {
+    "name": "Sevree",
+    "prov": 53,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 2,
+     "earth": 1,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "117": {
+    "name": "Blandune",
+    "prov": 35,
+    "order": "defend",
+    "param": 319,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "earth": 2,
+     "astral": 3,
+     "holy": 2
+    }
+   },
+   "138": {
+    "name": "Saisonie",
+    "prov": 33,
+    "order": "defend",
+    "param": 33,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "147": {
+    "name": "Grossaille",
+    "prov": 40,
+    "order": "build_fort",
+    "param": 2,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "151": {
+    "name": "Dhruvasva",
+    "prov": 33,
+    "order": "defend",
+    "param": 33,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "holy": 2
+    }
+   },
+   "202": {
+    "name": "Fountain of Test",
+    "prov": 35,
+    "order": "research",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "death": 4,
+     "blood": 8
+    }
+   },
+   "213": {
+    "name": "Tomaso",
+    "prov": 32,
+    "order": "defend",
+    "param": 32,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "fire": 1,
+     "water": 1,
+     "earth": 2,
+     "astral": 3,
+     "holy": 2
+    }
+   }
+  },
+  "mid_pythium": {
+   "113": {
+    "name": "Elbalus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "114": {
+    "name": "Decimus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "199": {
+    "name": "Hierogallus",
+    "prov": 34,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {}
+   },
+   "201": {
+    "name": "test_sphinx",
+    "prov": -7,
+    "order": "defend",
+    "param": 0,
+    "gems": {},
+    "items": {},
+    "prophet": false,
+    "magic": {
+     "earth": 6,
+     "astral": 4
+    }
+   }
+  }
+ },
+ "provinces_after": {
+  "18": {
+   "fort": 1,
+   "temple": false,
+   "lab": true,
+   "uc": 0,
+   "queue": []
+  },
+  "32": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  },
+  "33": {
+   "fort": 0,
+   "temple": true,
+   "lab": true,
+   "uc": 0,
+   "queue": []
+  },
+  "35": {
+   "fort": 13,
+   "temple": true,
+   "lab": true,
+   "uc": 0,
+   "queue": [
+    "Mirror Guard",
+    "Mirror Guard",
+    "Mirror Guard",
+    "Mirror Guard",
+    "Mirror Guard"
+   ]
+  },
+  "40": {
+   "fort": 1,
+   "temple": true,
+   "lab": false,
+   "uc": 2,
+   "queue": []
+  },
+  "47": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  },
+  "53": {
+   "fort": 0,
+   "temple": false,
+   "lab": false,
+   "uc": 0,
+   "queue": []
+  }
+ },
+ "log_lines": [
+  "illegal com: Abbot Sage in que 32 (liberal 1, p 67)",
+  "illegal unit: Baculite in que 33 (liberal 1, p 67)",
+  "illegal unit: Baculite in que 34 (liberal 1, p 56)",
+  "illegal com: Bishop Vicomte in que 35 (liberal 1, p 67)",
+  "newunits_comlimit: 1 Heretic to Woledar the False Prophet",
+  "newunits_comlimit: 1 Heretic to Vather the False Prophet",
+  "newunits_comlimit: 1 Heretic to Robior the False Prophet",
+  "illegal com: Cannibal Shaman Chief in que 53 (liberal 0, p 67)"
+ ]
+}

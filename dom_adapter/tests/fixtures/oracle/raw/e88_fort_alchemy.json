@@ -1,0 +1,289 @@
+{
+ "control": {
+  "orders": [],
+  "gold_override": null,
+  "writer_warnings": null,
+  "before": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "written": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "after": {
+   "gold": 4432,
+   "gems": {
+    "fire": 0,
+    "air": 64,
+    "water": 18,
+    "earth": 74,
+    "astral": 51,
+    "death": 3,
+    "nature": 56,
+    "glamour": 34,
+    "blood": 0
+   },
+   "forts": {
+    "16": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     0
+    ]
+   }
+  },
+  "cheat": [],
+  "rejected": []
+ },
+ "up31": {
+  "orders": [
+   {
+    "kind": "build_fort",
+    "cnr": 25
+   }
+  ],
+  "gold_override": "keep",
+  "writer_warnings": [
+   {
+    "code": "COST_UNKNOWN",
+    "evidence": "unknown",
+    "message": "build_fort: gold cost not mirrored in the treasury (no fort can be built here); the host charges it and may log a cheat warning"
+   }
+  ],
+  "before": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "written": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "after": {
+   "gold": 3432,
+   "gems": {
+    "fire": 0,
+    "air": 64,
+    "water": 18,
+    "earth": 74,
+    "astral": 51,
+    "death": 3,
+    "nature": 56,
+    "glamour": 34,
+    "blood": 0
+   },
+   "forts": {
+    "16": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     1
+    ]
+   }
+  },
+  "cheat": [
+   {
+    "who": "Arcoscephale",
+    "gold": 1000,
+    "gems": 0,
+    "items": 0
+   }
+  ],
+  "rejected": []
+ },
+ "new16": {
+  "orders": [
+   {
+    "kind": "build_fort",
+    "cnr": 36
+   }
+  ],
+  "gold_override": "keep",
+  "writer_warnings": [],
+  "before": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "written": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "after": {
+   "gold": 3364,
+   "gems": {
+    "fire": 2,
+    "air": 64,
+    "water": 18,
+    "earth": 74,
+    "astral": 52,
+    "death": 3,
+    "nature": 56,
+    "glamour": 34,
+    "blood": 0
+   },
+   "forts": {
+    "16": [
+     0,
+     1
+    ],
+    "31": [
+     3,
+     0
+    ]
+   }
+  },
+  "cheat": [
+   {
+    "who": "Arcoscephale",
+    "gold": 1000,
+    "gems": 0,
+    "items": 0
+   }
+  ],
+  "rejected": []
+ },
+ "alch": {
+  "orders": [
+   {
+    "kind": "alchemy",
+    "path": "air",
+    "amount": 8
+   },
+   {
+    "kind": "alchemy",
+    "path": "glamour",
+    "amount": 8
+   },
+   {
+    "kind": "alchemy",
+    "path": "water",
+    "amount": 4
+   },
+   {
+    "kind": "alchemy",
+    "path": "nature",
+    "amount": 2
+   }
+  ],
+  "gold_override": null,
+  "writer_warnings": [],
+  "before": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 61,
+    "water": 17,
+    "earth": 69,
+    "astral": 48,
+    "death": 2,
+    "nature": 50,
+    "glamour": 31,
+    "blood": 0
+   }
+  },
+  "written": {
+   "gold": 3999,
+   "gems": {
+    "fire": 0,
+    "air": 53,
+    "water": 13,
+    "earth": 69,
+    "astral": 59,
+    "death": 2,
+    "nature": 48,
+    "glamour": 23,
+    "blood": 0
+   }
+  },
+  "after": {
+   "gold": 4411,
+   "gems": {
+    "fire": 0,
+    "air": 56,
+    "water": 14,
+    "earth": 74,
+    "astral": 62,
+    "death": 3,
+    "nature": 54,
+    "glamour": 26,
+    "blood": 0
+   },
+   "forts": {
+    "16": [
+     0,
+     0
+    ],
+    "31": [
+     3,
+     0
+    ]
+   }
+  },
+  "cheat": [],
+  "rejected": []
+ }
+}

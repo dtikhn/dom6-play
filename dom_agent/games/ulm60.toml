@@ -1,0 +1,30 @@
+# Rematch of ai40, planned for 60 turns: Middle Age, one LLM seat against three built-in AI nations (normal).
+# Ulm (60, the user's pretender newlords/mid_ulm_0.2h) is played by Claude Code (Opus 5.5, high effort) as an
+# experimentator; Man (57), C'tis (75) and R'lyeh (89) are AI nations played by the host.
+# Created 2026-11-12 as an exact copy of ai40's turn 1, not with `dom game new`:
+#   domplay export --game ai40 --turn 1 --name ulm60
+#   then mid_ulm.2h <- mid_ulm.2h.orig (the fresh, order-less file) and mid_ulm.orders.json, REVIEW.txt removed.
+# So the map, start positions, independents, AI nations and the game's settings are ai40's (see games/ai40.toml):
+# a random map with 15 provinces per player, --seapart 60 (one sea of 12 for R'lyeh), random caves (--cavepart 30,
+# entrances 3<->65 and 40<->87); Ulm starts in 49 (plains), on the coast of that sea. The map files keep their
+# ai40 names (__randommap_ai40.map, __under_ai40.map); the game finds them by those names.
+# New since ai40: the national guide prompts/national/default/ma_ulm.md is put into the system prompt (picked from
+# nation_file mid_ulm). Sessions are episodic as in ai40 (8 turns or 500k tokens per conversation).
+# Run: domplay run --game ulm60 --host headless --until-turn 61 --wait-on-limit
+[game]
+name = "ulm60"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "mid_ulm"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "default"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 300
+turn_timeout = 7200

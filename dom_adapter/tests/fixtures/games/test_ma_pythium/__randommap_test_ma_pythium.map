@@ -1,0 +1,400 @@
+--
+-- Random map file for Dominions 6
+--
+-- Illwinter Game Design
+-- www.illwinter.com
+--
+
+#dom2title __randommap_test_ma_pythium
+#imagefile __randommap_test_ma_pythium.d6m
+#mapsize 3584 2784
+#domversion 575
+#hwraparound
+-- defaultmapzoom is not used in Dominions 6, 5 or 4, but it is here if you want the map for Dominions 3
+#defaultmapzoom 0.416884
+
+#description "This is a randomly created map. It has 92 provinces and is 3584 x 2784 pixels large."
+
+#neighbour 1 4
+#neighbour 1 5
+#neighbour 1 14
+#neighbour 1 15
+#neighbourspec 1 15 2
+#neighbour 1 22
+#neighbourspec 1 22 2
+#neighbour 2 6
+#neighbour 2 11
+#neighbour 2 23
+#neighbour 2 24
+#neighbour 3 8
+#neighbour 3 10
+#neighbour 3 13
+#neighbour 3 17
+#neighbourspec 3 17 36
+#neighbour 4 12
+#neighbour 4 15
+#neighbourspec 4 15 16
+#neighbour 4 18
+#neighbourspec 4 18 16
+#neighbour 5 11
+#neighbour 5 14
+#neighbour 6 9
+#neighbour 6 19
+#neighbour 6 23
+#neighbour 7 9
+#neighbour 7 10
+#neighbour 7 16
+#neighbour 7 21
+#neighbour 8 12
+#neighbour 8 13
+#neighbour 9 16
+#neighbour 9 19
+#neighbour 10 17
+#neighbour 10 21
+#neighbour 10 30
+#neighbour 11 14
+#neighbourspec 11 14 36
+#neighbour 11 20
+#neighbourspec 11 20 33
+#neighbour 11 24
+#neighbour 12 13
+#neighbourspec 12 13 2
+#neighbour 12 18
+#neighbourspec 12 18 2
+#neighbour 12 26
+#neighbour 12 32
+#neighbour 13 17
+#neighbour 13 26
+#neighbour 14 20
+#neighbour 14 22
+#neighbourspec 14 22 16
+#neighbour 14 29
+#neighbourspec 14 29 2
+#neighbour 15 18
+#neighbour 15 22
+#neighbour 15 32
+#neighbour 16 19
+#neighbour 16 21
+#neighbour 16 25
+#neighbour 16 28
+#neighbour 17 26
+#neighbour 17 30
+#neighbour 18 32
+#neighbour 19 23
+#neighbour 19 28
+#neighbourspec 19 28 2
+#neighbour 19 33
+#neighbourspec 19 33 2
+#neighbour 20 24
+#neighbour 20 27
+#neighbourspec 20 27 2
+#neighbour 20 29
+#neighbourspec 20 29 2
+#neighbour 21 25
+#neighbour 21 30
+#neighbour 21 31
+#neighbourspec 21 31 36
+#neighbour 21 35
+#neighbour 22 29
+#neighbour 22 32
+#neighbour 22 43
+#neighbour 23 24
+#neighbour 23 33
+#neighbourspec 23 33 2
+#neighbour 23 34
+#neighbourspec 23 34 2
+#neighbour 24 27
+#neighbourspec 24 27 2
+#neighbour 24 34
+#neighbourspec 24 34 2
+#neighbour 25 28
+#neighbour 25 31
+#neighbour 25 36
+#neighbourspec 25 36 33
+#neighbour 26 30
+#neighbour 26 32
+#neighbour 26 40
+#neighbour 26 42
+#neighbour 27 29
+#neighbour 27 34
+#neighbourspec 27 34 2
+#neighbour 27 39
+#neighbour 28 33
+#neighbour 28 36
+#neighbour 29 39
+#neighbour 29 43
+#neighbour 30 35
+#neighbour 30 38
+#neighbour 30 40
+#neighbour 31 35
+#neighbour 31 36
+#neighbour 31 37
+#neighbour 32 42
+#neighbour 32 43
+#neighbour 32 51
+#neighbour 33 34
+#neighbour 33 36
+#neighbour 33 44
+#neighbour 34 39
+#neighbour 34 44
+#neighbour 34 48
+#neighbourspec 34 48 2
+#neighbour 35 37
+#neighbourspec 35 37 33
+#neighbour 35 38
+#neighbour 35 41
+#neighbourspec 35 41 36
+#neighbour 35 45
+#neighbour 36 37
+#neighbour 36 44
+#neighbour 36 46
+#neighbourspec 36 46 36
+#neighbour 37 41
+#neighbour 37 46
+#neighbour 38 40
+#neighbour 38 45
+#neighbour 38 47
+#neighbour 39 43
+#neighbour 39 48
+#neighbour 39 55
+#neighbour 40 42
+#neighbour 40 47
+#neighbour 40 52
+#neighbour 40 56
+#neighbour 41 45
+#neighbour 41 46
+#neighbour 42 51
+#neighbour 42 56
+#neighbour 43 51
+#neighbour 43 55
+#neighbour 43 61
+#neighbour 44 46
+#neighbour 44 48
+#neighbour 44 50
+#neighbour 44 53
+#neighbour 45 46
+#neighbour 45 47
+#neighbour 45 49
+#neighbour 46 49
+#neighbour 46 50
+#neighbour 47 49
+#neighbour 47 52
+#neighbour 47 54
+#neighbour 48 53
+#neighbour 48 55
+#neighbour 48 58
+#neighbour 49 50
+#neighbour 49 54
+#neighbour 49 59
+#neighbourspec 49 59 33
+#neighbour 50 53
+#neighbour 50 57
+#neighbour 50 59
+#neighbourspec 50 59 36
+#neighbour 51 56
+#neighbour 51 61
+#neighbour 51 71
+#neighbour 51 72
+#neighbour 52 54
+#neighbour 52 56
+#neighbour 52 60
+#neighbour 52 65
+#neighbour 53 57
+#neighbour 53 58
+#neighbour 53 63
+#neighbour 53 64
+#neighbour 54 59
+#neighbourspec 54 59 36
+#neighbour 54 62
+#neighbour 54 65
+#neighbour 55 58
+#neighbour 55 61
+#neighbour 55 64
+#neighbour 55 66
+#neighbour 56 60
+#neighbour 56 68
+#neighbour 56 71
+#neighbour 57 59
+#neighbour 57 63
+#neighbour 58 64
+#neighbour 59 62
+#neighbour 59 63
+#neighbourspec 59 63 36
+#neighbour 59 67
+#neighbourspec 59 67 33
+#neighbour 60 65
+#neighbour 60 68
+#neighbour 60 73
+#neighbour 61 66
+#neighbour 61 72
+#neighbour 61 79
+#neighbour 61 84
+#neighbour 62 65
+#neighbour 62 67
+#neighbour 62 70
+#neighbour 63 64
+#neighbour 63 67
+#neighbour 63 74
+#neighbourspec 63 74 33
+#neighbour 64 66
+#neighbour 64 69
+#neighbour 64 74
+#neighbour 65 70
+#neighbour 65 73
+#neighbour 66 69
+#neighbour 66 79
+#neighbourspec 66 79 2
+#neighbour 66 80
+#neighbour 67 70
+#neighbour 67 74
+#neighbour 67 75
+#neighbour 67 77
+#neighbour 68 71
+#neighbour 68 73
+#neighbour 68 78
+#neighbour 68 83
+#neighbour 69 74
+#neighbour 69 80
+#neighbour 69 86
+#neighbour 70 73
+#neighbour 70 75
+#neighbour 70 76
+#neighbour 70 85
+#neighbour 71 72
+#neighbourspec 71 72 2
+#neighbour 71 78
+#neighbour 71 81
+#neighbour 71 87
+#neighbour 71 88
+#neighbour 72 81
+#neighbour 72 84
+#neighbour 72 90
+#neighbour 73 76
+#neighbour 73 82
+#neighbour 73 83
+#neighbour 74 77
+#neighbour 74 86
+#neighbour 75 77
+#neighbour 75 85
+#neighbour 75 91
+#neighbour 76 82
+#neighbour 76 85
+#neighbour 76 92
+#neighbour 77 86
+#neighbour 77 91
+#neighbour 78 83
+#neighbour 78 87
+#neighbour 79 80
+#neighbour 79 84
+#neighbour 80 86
+#neighbour 81 88
+#neighbour 81 90
+#neighbour 82 83
+#neighbour 82 89
+#neighbour 82 92
+#neighbour 83 87
+#neighbourspec 83 87 36
+#neighbour 83 89
+#neighbourspec 83 89 36
+#neighbour 84 90
+#neighbour 85 91
+#neighbour 85 92
+#neighbour 86 91
+#neighbour 87 88
+#neighbour 88 90
+#neighbour 89 92
+
+#terrain 1 8
+#terrain 2 0
+#terrain 3 8388608
+#terrain 4 8
+#terrain 5 0
+#terrain 6 0
+#terrain 7 0
+#terrain 8 0
+#terrain 9 0
+#terrain 10 0
+#terrain 11 8388608
+#terrain 12 10
+#terrain 13 8
+#terrain 14 8388617
+#terrain 15 8
+#terrain 16 0
+#terrain 17 8388608
+#terrain 18 8
+#terrain 19 8
+#terrain 20 8388617
+#terrain 21 8388608
+#terrain 22 10
+#terrain 23 8
+#terrain 24 8
+#terrain 25 8388609
+#terrain 26 5
+#terrain 27 8
+#terrain 28 8
+#terrain 29 8
+#terrain 30 0
+#terrain 31 8388609
+#terrain 32 4
+#terrain 33 8
+#terrain 34 8
+#terrain 35 8388609
+#terrain 36 8388609
+#terrain 37 8388609
+#terrain 38 1
+#terrain 39 4
+#terrain 40 4
+#terrain 41 8388609
+#terrain 42 2052
+#terrain 43 2052
+#terrain 44 0
+#terrain 45 1
+#terrain 46 8388609
+#terrain 47 0
+#terrain 48 8
+#terrain 49 8388608
+#terrain 50 8388608
+#terrain 51 4
+#terrain 52 2
+#terrain 53 1
+#terrain 54 8388608
+#terrain 55 4
+#terrain 56 4
+#terrain 57 1
+#terrain 58 1
+#terrain 59 8388608
+#terrain 60 2
+#terrain 61 4
+#terrain 62 0
+#terrain 63 8388608
+#terrain 64 0
+#terrain 65 0
+#terrain 66 8
+#terrain 67 8388608
+#terrain 68 2
+#terrain 69 0
+#terrain 70 0
+#terrain 71 10
+#terrain 72 10
+#terrain 73 0
+#terrain 74 8388608
+#terrain 75 0
+#terrain 76 0
+#terrain 77 0
+#terrain 78 0
+#terrain 79 10
+#terrain 80 2
+#terrain 81 0
+#terrain 82 1
+#terrain 83 8388610
+#terrain 84 2
+#terrain 85 0
+#terrain 86 2
+#terrain 87 8388609
+#terrain 88 1
+#terrain 89 8388609
+#terrain 90 0
+#terrain 91 0
+#terrain 92 1
+
+

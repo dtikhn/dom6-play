@@ -1,0 +1,15 @@
+{
+  "_doc": "Meanings of turn-file fields confirmed against the host (RE_LOG E18, E19).",
+  "entries": [
+    {"key": "lab_bit", "value": "land.buildings & 0x100", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "E19: the host's 'lab' flag in rejection lines matched the bit in provinces 32, 33, 35, 40, 53; building a lab in 32 set it next turn"},
+    {"key": "prophet_bit", "value": "unit +15 & 0x02", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "E19 prophet host: Hierogallus became prophet ('appointing 199 as prophet') and the bit appeared; only Aviklava had it before"},
+    {"key": "pretender_bit", "value": "unit +21 & 0x04", "evidence": "hypothesis", "date": "2026-11-08",
+     "source": "E18: set on every pretender in the fixtures; the host rejected become_prophet for the commander carrying it (E19)"},
+    {"key": "magic_paths", "value": "commander block +154..+163 (F A W E S D N G B H)", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "E18: never below the fixed paths, random picks visible; E19: the new prophet's holy level went 0 -> 3 there; the host rejected a ritual by a caster the bytes show without the path"},
+    {"key": "under_construction", "value": "land.under_construction = the fort type being built", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "E19: the GUI sets it when a fort is ordered (t21_41 -> t21_42: 0 -> 1); a fort order without it aborts hosting ('kdv: bad f')"}
+  ]
+}

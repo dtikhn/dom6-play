@@ -1,0 +1,741 @@
+{
+ "host": "missives",
+ "orders": [
+  {
+   "kind": "message",
+   "nation": 56,
+   "text": "Greetings from Ind, probe E22."
+  },
+  {
+   "kind": "gift_gold",
+   "nation": 56,
+   "amount": 50
+  },
+  {
+   "kind": "gift_gems",
+   "nation": 56,
+   "path": "fire",
+   "amount": 1
+  },
+  {
+   "kind": "gift_item",
+   "nation": 56,
+   "item": 143
+  },
+  {
+   "kind": "nap",
+   "nation": 56
+  }
+ ],
+ "findings": [],
+ "before": {
+  "ind": {
+   "gold": 626,
+   "gems": {
+    "fire": 20,
+    "air": 27,
+    "water": 25,
+    "earth": 26,
+    "astral": 49,
+    "death": 0,
+    "nature": 9,
+    "glamour": 9,
+    "blood": 0
+   },
+   "capital": 35,
+   "turn_unfinished": true,
+   "lab_items": [
+    {
+     "slot": 1,
+     "id": 319,
+     "name": "Fire in a Jar"
+    }
+   ],
+   "mercenary_bids": []
+  },
+  "commanders": {
+   "46": {
+    "prov": 18,
+    "order": "build_fort",
+    "code": 20,
+    "param": 1,
+    "param2": 0,
+    "param3": 0
+   },
+   "72": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "84": {
+    "prov": 33,
+    "order": "order_51",
+    "code": 51,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "92": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   },
+   "93": {
+    "prov": 12,
+    "order": "sneak",
+    "code": 2,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "100": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "101": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 143,
+    "param2": 5,
+    "param3": 0
+   },
+   "105": {
+    "prov": 40,
+    "order": "defend",
+    "code": 0,
+    "param": 40,
+    "param2": 0,
+    "param3": 0
+   },
+   "106": {
+    "prov": 53,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "117": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 319,
+    "param2": 5,
+    "param3": 0
+   },
+   "138": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "147": {
+    "prov": 40,
+    "order": "build_fort",
+    "code": 20,
+    "param": 2,
+    "param2": 0,
+    "param3": 0
+   },
+   "151": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "202": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "213": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   }
+  }
+ },
+ "first": {
+  "hosted": true,
+  "turn_after": 22,
+  "rejected": [
+   {
+    "who": "Obscuro the Illusionist",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Milun the High Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Guitsand the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Muneigre the Witch Hunter",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Otun the Witch Hunter",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Sorz the Initiate",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Carmont the Cardinal",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Sorence the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Malduiz the Initiate",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Gailne the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Tierris the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Maltet the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Guide the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Belserne the Inquisitor",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   },
+   {
+    "who": "Peitou the Initiate",
+    "order": 4,
+    "lnr": 12,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   }
+  ],
+  "cheat": [],
+  "illegal_recruits": [],
+  "nations": {
+   "mid_ind": {
+    "nation": 67,
+    "turn_before": 21,
+    "turn_after": 22,
+    "gold_before": 626,
+    "gold_after": 1516,
+    "gold_delta": 890,
+    "gems_delta": {
+     "fire": 2,
+     "air": 3,
+     "water": 1,
+     "earth": 7,
+     "astral": 4,
+     "glamour": 3
+    },
+    "dropped_recruits": [],
+    "buildings_changed": [
+     {
+      "province": 18,
+      "before": {
+       "temple": false,
+       "fort_type": 0,
+       "under_construction": 1,
+       "lab": true,
+       "defence": 26
+      },
+      "after": {
+       "temple": false,
+       "fort_type": 1,
+       "under_construction": 0,
+       "lab": true,
+       "defence": 26
+      }
+     }
+    ]
+   },
+   "mid_pythium": {
+    "nation": 56,
+    "turn_before": 21,
+    "turn_after": 22,
+    "gold_before": 13266,
+    "gold_after": 13953,
+    "gold_delta": 687,
+    "gems_delta": {
+     "fire": 1,
+     "air": 2,
+     "water": 1,
+     "astral": 5
+    },
+    "dropped_recruits": [],
+    "buildings_changed": []
+   }
+  },
+  "ind_gems": {
+   "fire": 22,
+   "air": 30,
+   "water": 26,
+   "earth": 33,
+   "astral": 53,
+   "death": 0,
+   "nature": 9,
+   "glamour": 12,
+   "blood": 0
+  },
+  "ind_gold": 1516,
+  "pyt_gems": {
+   "fire": 5,
+   "air": 46,
+   "water": 22,
+   "earth": 2,
+   "astral": 112,
+   "death": 2,
+   "nature": 2,
+   "glamour": 0,
+   "blood": 0
+  },
+  "pyt_gold": 13953,
+  "pyt_lab": [
+   191,
+   143
+  ],
+  "ind_messages": [
+   {
+    "kind": "research",
+    "from": null,
+    "text": "Research in Enchantment is completed\n\nEnchantment has been researched to level 2.\nNothing next in research queue."
+   },
+   {
+    "kind": "event",
+    "from": null,
+    "text": "An unexpected event has occured in Latien.\n\nA handful of magic gems were found under a huge rock.##EFFEarth Gems +5\n"
+   },
+   {
+    "kind": "event",
+    "from": null,
+    "text": "An unexpected event has occured in Latien.\n\nA handful of gems have been found in the shards of a broken mirror.##EFFGlamour Gems +3\n"
+   },
+   {
+    "kind": "event",
+    "from": null,
+    "text": "The construction of the Palisades in Greendale is completed."
+   }
+  ],
+  "pyt_messages": [
+   {
+    "kind": "diplomacy",
+    "from": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "text": "A messenger has arrived from Ind.\n\nGreetings from Ind, probe E22."
+   },
+   {
+    "kind": "diplomacy",
+    "from": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "text": "We have received 50 gold from Ind."
+   },
+   {
+    "kind": "diplomacy",
+    "from": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "text": "We have received 1 Fire gems from Ind."
+   },
+   {
+    "kind": "diplomacy",
+    "from": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "text": "We have received a magic Just Man's Cross from Ind."
+   },
+   {
+    "kind": "diplomacy",
+    "from": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "text": "A herald has arrived from Ind.\n\n Let it be known that Fountain of Test, God of Ind, Eater of Children, Seducer of Life, Patron of Gamblers proposes peace and a non-aggression pact between our nations. As part of the deal, once  Patron of Gamblers has ascended the people of Pythium will be remembered for this peace and treated favorably."
+   }
+  ],
+  "ind_relations": {
+   "available": true,
+   "participants": [
+    {
+     "id": 54,
+     "name": "Ermor"
+    },
+    {
+     "id": 56,
+     "name": "Pythium"
+    },
+    {
+     "id": 60,
+     "name": "Ulm"
+    },
+    {
+     "id": 61,
+     "name": "Marignon"
+    },
+    {
+     "id": 67,
+     "name": "Ind"
+    }
+   ],
+   "own": [
+    {
+     "nation": {
+      "id": 0,
+      "name": "Independents"
+     },
+     "code": 14
+    }
+   ],
+   "note": "codes are raw: -99 marks a nation in the game; the meaning of the others (NAP, war, independents' hostility) is not decoded"
+  },
+  "pyt_relations": {
+   "available": true,
+   "participants": [
+    {
+     "id": 54,
+     "name": "Ermor"
+    },
+    {
+     "id": 56,
+     "name": "Pythium"
+    },
+    {
+     "id": 60,
+     "name": "Ulm"
+    },
+    {
+     "id": 61,
+     "name": "Marignon"
+    },
+    {
+     "id": 67,
+     "name": "Ind"
+    }
+   ],
+   "own": [],
+   "note": "codes are raw: -99 marks a nation in the game; the meaning of the others (NAP, war, independents' hostility) is not decoded"
+  },
+  "units_capital": {
+   "Abbot Magus Supreme": 3,
+   "Clockwork Soldier": 10,
+   "Soldier Priest": 6,
+   "Baculite": 3,
+   "Fountain of Blood": 1
+  },
+  "commanders": {
+   "46": {
+    "prov": 18,
+    "order": "defend",
+    "code": 0,
+    "param": 1,
+    "param2": 0,
+    "param3": 0
+   },
+   "72": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "84": {
+    "prov": 33,
+    "order": "order_51",
+    "code": 51,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "92": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   },
+   "93": {
+    "prov": 12,
+    "order": "sneak",
+    "code": 2,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "100": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "101": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 143,
+    "param2": 5,
+    "param3": 0
+   },
+   "105": {
+    "prov": 40,
+    "order": "defend",
+    "code": 0,
+    "param": 40,
+    "param2": 0,
+    "param3": 0
+   },
+   "106": {
+    "prov": 53,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "117": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 319,
+    "param2": 5,
+    "param3": 0
+   },
+   "138": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "147": {
+    "prov": 40,
+    "order": "build_fort",
+    "code": 20,
+    "param": 2,
+    "param2": 0,
+    "param3": 0
+   },
+   "151": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "202": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "213": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   }
+  },
+  "log_lines": [
+   "msg to 56: 'A messenger has arrived from Ind.",
+   "msg to 56: 'We have received 50 gold from Ind.'",
+   "msg to 56: 'We have received 1 Fire gems from Ind.'",
+   "msg to 56: 'We have received a magic Just Man's Cross from Ind.'",
+   "msg to 56: 'A herald has arrived from Ind.",
+   "msg to 67: 'Research in Enchantment is completed",
+   "msg to 67: 'Enchantment has been researched to level 2.",
+   "msg to 67: 'Nothing next in research queue.'",
+   "msg to 67: 'An unexpected event has occured in Latien.",
+   "msg to 67: '##EFF'",
+   "msg to 67: 'Earth Gems +5",
+   "msg to 67: 'An unexpected event has occured in Latien.",
+   "msg to 67: '##EFF'",
+   "msg to 67: 'Glamour Gems +3",
+   "msg to 67: 'The construction of the Palisades in Greendale is completed.'",
+   "msg to 67: 'The province contains about 20 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Man at Arms'",
+   "msg to 67: ', '",
+   "msg to 67: 'Inquisitors'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Friars'",
+   "msg to 67: '. '",
+   "msg to 67: 'The local defence of this province appears to be very strong and well organized. '",
+   "msg to 67: 'There is a Citadel located here. The Citadel must be sieged and conquered if we are to take full control of this province. '",
+   "msg to 67: 'The province contains about 70 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Heavy Cavalries'",
+   "msg to 67: ', '",
+   "msg to 67: 'Ghouls'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Light Infantries'",
+   "msg to 67: '. '",
+   "msg to 67: 'There is a Fortress located here. The Fortress must be sieged and conquered if we are to take full control of this province. '",
+   "msg to 67: 'The province contains about 40 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Ghouls'",
+   "msg to 67: ', '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Longdeads'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province contains about 170 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Legionnaires'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Velites'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdeads'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Longdead Principes'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province contains about 30 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Principes'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Longdead Triarius'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province contains about 20 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Heavy Infantries'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Heavy Cavalries'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province is free from enemy military units. '",
+   "msg to 67: 'The province contains about 270 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Light Infantries'",
+   "msg to 67: ', '",
+   "msg to 67: 'Archers'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Militias'",
+   "msg to 67: '. '",
+   "msg to 56: 'The province contains about 80 enemy units. '",
+   "msg to 56: 'The army consists of mainly '",
+   "msg to 56: 'Horse Tribe Cavalries'"
+  ]
+ }
+}

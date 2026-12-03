@@ -1,0 +1,532 @@
+{
+ "orders": {
+  "late_agartha": [
+   {
+    "kind": "recruit",
+    "province": 8,
+    "unit": 1442,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 61,
+    "unit": 1442,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 12,
+    "unit": 1446,
+    "count": 1
+   },
+   {
+    "kind": "build_fort",
+    "cnr": 31
+   },
+   {
+    "kind": "claim_throne",
+    "cnr": 18
+   },
+   {
+    "kind": "sneak",
+    "cnr": 55,
+    "province": 21,
+    "via": 35
+   }
+  ],
+  "late_tienchi": [
+   {
+    "kind": "recruit",
+    "province": 40,
+    "unit": 1710,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 42,
+    "unit": 1710,
+    "count": 1
+   }
+  ]
+ },
+ "findings": {
+  "late_agartha": [
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_MAGE_NEEDS_LAB",
+     "message": "Attendant of the Dead is a mage and province 8 has no laboratory: this CLI recruits mages only where there is a laboratory",
+     "hint": "build a laboratory there first (`dom show buildable <cnr>`), or recruit the mage where there is one. Observed: cc35 and van3 (RE_LOG E27): every mage costing more than the month's commander points that was queued in a province without a laboratory was dropped by the host (Spirit Master in 42, Ktonian Alchemist in 12, Attendant of the Dead in 12 and 8, Cannibal Shaman Chief in 53); with a laboratory they waited",
+     "severity": "error",
+     "evidence": "policy",
+     "rule": "recruit.mage_needs_lab",
+     "data": {
+      "unit": 1442,
+      "province": 8,
+      "lab": false
+     }
+    }
+   ],
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_SACRED_NEEDS_TEMPLE",
+     "message": "Attendant of the Dead is sacred and province 8 has no temple: this CLI recruits sacred units only where there is a temple",
+     "hint": "build a temple there first with a priest (`dom show buildable <cnr>`), or recruit where there is one",
+     "severity": "error",
+     "evidence": "policy",
+     "rule": "recruit.sacred_needs_temple",
+     "data": {
+      "unit": 1442,
+      "province": 8,
+      "temple": false
+     }
+    }
+   ],
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_COMMANDER_POINTS",
+     "message": "Attendant of the Dead costs 2 commander points; province 61 (Palisades: 1 a month, 0 stored, 0 queued ahead): it waits in the queue and arrives in about 2 months (points carry over)",
+     "hint": "leave it queued: removing it loses the points gathered so far; commanders queued behind it wait too",
+     "severity": "warning",
+     "evidence": "confirmed",
+     "rule": "recruit.commander_points",
+     "data": {
+      "points_needed": 2,
+      "points_evidence": "confirmed",
+      "points_queued_ahead": 0,
+      "points_stored": 0,
+      "points_per_month": 1,
+      "per_month_evidence": "confirmed",
+      "where": "Palisades: 1 a month",
+      "months": 2,
+      "lab": true
+     }
+    }
+   ],
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_COMMANDER_POINTS",
+     "message": "Gate Lord costs 2 commander points and province 12 (Palisades: 1 a month) has no laboratory: the host dropped every commander queued like this so far instead of letting it wait",
+     "hint": "recruit it where the fort gives enough points in one month, or where there is a laboratory",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "recruit.commander_points",
+     "data": {
+      "points_needed": 2,
+      "points_evidence": "confirmed",
+      "points_queued_ahead": 0,
+      "points_stored": 0,
+      "points_per_month": 1,
+      "per_month_evidence": "confirmed",
+      "where": "Palisades: 1 a month",
+      "months": 2,
+      "lab": false
+     }
+    }
+   ],
+   [
+    "build_fort",
+    {
+     "code": "COST_DEFAULT",
+     "message": "build_fort: 600 gold deducted (manual tier table: fortress 600 gold; not yet measured against the host)",
+     "hint": "",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "apply.cost"
+    }
+   ],
+   [
+    "claim_throne",
+    {
+     "code": "NO_THRONE_HERE",
+     "message": "province 50 Agartha holds no Throne of Ascension",
+     "hint": "`dom show province <id>` gives throne_level; the brief lists the thrones",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "divine.claim_throne"
+    }
+   ],
+   [
+    "claim_throne",
+    {
+     "code": "NOT_A_CLAIMANT",
+     "message": "commander 18 is not the pretender, the prophet or a level-3 priest (holy 0)",
+     "hint": "send the pretender or the prophet",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "divine.claim_throne"
+    }
+   ],
+   [
+    "sneak",
+    {
+     "code": "BORDER_RIVER",
+     "message": "the river between 35 and 21 is frozen only in some seasons (Cold +1 needed on both sides; scales [2, 0], winter adds one, summer takes one); the CLI does not know this turn's season",
+     "hint": "the host decides",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "movement.borders",
+     "data": {
+      "from": 35,
+      "to": 21,
+      "border": "river",
+      "verdict": "seasonal"
+     }
+    }
+   ],
+   [
+    "sneak",
+    {
+     "code": "SNEAK_VIA_UNCONFIRMED",
+     "message": "a two-hop sneak is written like a two-hop move; this encoding is not yet confirmed with the game",
+     "hint": "if the next turn shows the commander where it started, sneak one hop a turn",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "movement.sneak_via"
+    }
+   ]
+  ],
+  "late_tienchi": [
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_MAGE_NEEDS_LAB",
+     "message": "Spirit Master is a mage and province 42 has no laboratory: this CLI recruits mages only where there is a laboratory",
+     "hint": "build a laboratory there first (`dom show buildable <cnr>`), or recruit the mage where there is one. Observed: cc35 and van3 (RE_LOG E27): every mage costing more than the month's commander points that was queued in a province without a laboratory was dropped by the host (Spirit Master in 42, Ktonian Alchemist in 12, Attendant of the Dead in 12 and 8, Cannibal Shaman Chief in 53); with a laboratory they waited",
+     "severity": "error",
+     "evidence": "policy",
+     "rule": "recruit.mage_needs_lab",
+     "data": {
+      "unit": 1710,
+      "province": 42,
+      "lab": false
+     }
+    }
+   ]
+  ]
+ },
+ "gold_before": {
+  "late_agartha": 8052,
+  "late_tienchi": 3797
+ },
+ "hosted": true,
+ "turn_after": 29,
+ "rejected": [
+  {
+   "who": "Thorismund the Ktonian Alchemist",
+   "order": 69,
+   "lnr": 50,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  }
+ ],
+ "illegal_recruits": [
+  {
+   "what": "commander",
+   "name": "Attendant of the Dead",
+   "province": 8,
+   "liberal": 0,
+   "nation": 102
+  },
+  {
+   "what": "commander",
+   "name": "Spirit Master",
+   "province": 42,
+   "liberal": 0,
+   "nation": 109
+  }
+ ],
+ "cheat": [],
+ "queues_before": {
+  "late_agartha": {
+   "8": {
+    "commanders": [
+     "Attendant of the Dead"
+    ],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": false,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   },
+   "12": {
+    "commanders": [
+     "Gate Lord"
+    ],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   },
+   "50": {
+    "commanders": [],
+    "fort_type": 4,
+    "under_construction": 0,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 2,
+     "waiting": true
+    }
+   },
+   "61": {
+    "commanders": [
+     "Attendant of the Dead"
+    ],
+    "fort_type": 1,
+    "under_construction": 2,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   }
+  },
+  "late_tienchi": {
+   "40": {
+    "commanders": [
+     "Spirit Master"
+    ],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 2,
+     "waiting": false
+    }
+   },
+   "42": {
+    "commanders": [
+     "Spirit Master"
+    ],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   }
+  }
+ },
+ "queues_after": {
+  "late_agartha": {
+   "8": {
+    "commanders": [],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": false,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   },
+   "12": {
+    "commanders": [
+     "Gate Lord"
+    ],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": true,
+    "commander_points": {
+     "stored": 1,
+     "waiting": false
+    }
+   },
+   "50": {
+    "commanders": [],
+    "fort_type": 4,
+    "under_construction": 0,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   },
+   "61": {
+    "commanders": [
+     "Attendant of the Dead"
+    ],
+    "fort_type": 1,
+    "under_construction": 2,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 1,
+     "waiting": true
+    }
+   }
+  },
+  "late_tienchi": {
+   "40": {
+    "commanders": [],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": true,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   },
+   "42": {
+    "commanders": [],
+    "fort_type": 1,
+    "under_construction": 0,
+    "lab": false,
+    "temple": true,
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    }
+   }
+  }
+ },
+ "commanders_of_probed_types_after": {
+  "late_agartha": [
+   {
+    "cnr": 67,
+    "type": "Attendant of the Dead",
+    "prov": 61
+   },
+   {
+    "cnr": 184,
+    "type": "Attendant of the Dead",
+    "prov": 53
+   },
+   {
+    "cnr": 185,
+    "type": "Attendant of the Dead",
+    "prov": 57
+   }
+  ],
+  "late_tienchi": [
+   {
+    "cnr": 24,
+    "type": "Spirit Master",
+    "prov": 40
+   },
+   {
+    "cnr": 84,
+    "type": "Spirit Master",
+    "prov": 46
+   }
+  ]
+ },
+ "sneak": {
+  "from": 45,
+  "via": 35,
+  "to": 21,
+  "now": 35,
+  "order_now": {
+   "code": 2,
+   "name": "sneak",
+   "parameter": 24,
+   "param2": 21,
+   "param3": 0
+  }
+ },
+ "nations": {
+  "late_agartha": {
+   "gold_before": 7022,
+   "gold_after": 10462,
+   "gold_delta": 3440,
+   "dropped_recruits": [
+    {
+     "province": 8,
+     "unit": 1442
+    }
+   ],
+   "buildings_changed": [
+    {
+     "province": 61,
+     "before": {
+      "temple": true,
+      "fort_type": 1,
+      "under_construction": 0,
+      "lab": true,
+      "defence": 1
+     },
+     "after": {
+      "temple": true,
+      "fort_type": 1,
+      "under_construction": 2,
+      "lab": true,
+      "defence": 1
+     }
+    }
+   ]
+  },
+  "late_tienchi": {
+   "gold_before": 3177,
+   "gold_after": 5726,
+   "gold_delta": 2549,
+   "dropped_recruits": [
+    {
+     "province": 42,
+     "unit": 1710
+    }
+   ],
+   "buildings_changed": [
+    {
+     "province": 43,
+     "before": {
+      "temple": false,
+      "fort_type": 0,
+      "under_construction": 1,
+      "lab": false,
+      "defence": 21
+     },
+     "after": {
+      "temple": false,
+      "fort_type": 1,
+      "under_construction": 0,
+      "lab": false,
+      "defence": 21
+     }
+    },
+    {
+     "province": 46,
+     "before": {
+      "temple": true,
+      "fort_type": 14,
+      "under_construction": 0,
+      "lab": true,
+      "defence": 40
+     },
+     "after": {
+      "temple": false,
+      "fort_type": 14,
+      "under_construction": 0,
+      "lab": true,
+      "defence": 40
+     }
+    }
+   ]
+  }
+ },
+ "log_lines": [
+  "*** Thorismund the Ktonian Alchemist has an invalid host_order 69 (lnr 50, myland 1, myfort 1, lab 1, sneaking 0)",
+  "msg to 102: 'A fortification is under construction in this province.'",
+  "illegal com: Attendant of the Dead in que 8 (liberal 0, p 102)",
+  "illegal com: Spirit Master in que 42 (liberal 0, p 109)"
+ ]
+}

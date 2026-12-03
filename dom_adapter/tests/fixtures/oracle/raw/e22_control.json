@@ -1,0 +1,540 @@
+{
+ "host": "control",
+ "orders": [],
+ "findings": [],
+ "before": {
+  "ind": {
+   "gold": 676,
+   "gems": {
+    "fire": 21,
+    "air": 27,
+    "water": 25,
+    "earth": 26,
+    "astral": 49,
+    "death": 0,
+    "nature": 9,
+    "glamour": 9,
+    "blood": 0
+   },
+   "capital": 35,
+   "turn_unfinished": true,
+   "lab_items": [
+    {
+     "slot": 0,
+     "id": 143,
+     "name": "Just Man's Cross"
+    },
+    {
+     "slot": 1,
+     "id": 319,
+     "name": "Fire in a Jar"
+    }
+   ],
+   "mercenary_bids": []
+  },
+  "commanders": {
+   "46": {
+    "prov": 18,
+    "order": "build_fort",
+    "code": 20,
+    "param": 1,
+    "param2": 0,
+    "param3": 0
+   },
+   "72": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "84": {
+    "prov": 33,
+    "order": "order_51",
+    "code": 51,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "92": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   },
+   "93": {
+    "prov": 12,
+    "order": "sneak",
+    "code": 2,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "100": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "101": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 143,
+    "param2": 5,
+    "param3": 0
+   },
+   "105": {
+    "prov": 40,
+    "order": "defend",
+    "code": 0,
+    "param": 40,
+    "param2": 0,
+    "param3": 0
+   },
+   "106": {
+    "prov": 53,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "117": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 319,
+    "param2": 5,
+    "param3": 0
+   },
+   "138": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "147": {
+    "prov": 40,
+    "order": "build_fort",
+    "code": 20,
+    "param": 2,
+    "param2": 0,
+    "param3": 0
+   },
+   "151": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "202": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "213": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   }
+  }
+ },
+ "first": {
+  "hosted": true,
+  "turn_after": 22,
+  "rejected": [],
+  "cheat": [],
+  "illegal_recruits": [],
+  "nations": {
+   "mid_ind": {
+    "nation": 67,
+    "turn_before": 21,
+    "turn_after": 22,
+    "gold_before": 676,
+    "gold_after": 1555,
+    "gold_delta": 879,
+    "gems_delta": {
+     "fire": 2,
+     "air": 3,
+     "water": 1,
+     "earth": 2,
+     "astral": 4
+    },
+    "dropped_recruits": [],
+    "buildings_changed": [
+     {
+      "province": 18,
+      "before": {
+       "temple": false,
+       "fort_type": 0,
+       "under_construction": 1,
+       "lab": true,
+       "defence": 26
+      },
+      "after": {
+       "temple": false,
+       "fort_type": 1,
+       "under_construction": 0,
+       "lab": true,
+       "defence": 26
+      }
+     }
+    ]
+   },
+   "mid_pythium": {
+    "nation": 56,
+    "turn_before": 21,
+    "turn_after": 22,
+    "gold_before": 13266,
+    "gold_after": 13903,
+    "gold_delta": 637,
+    "gems_delta": {
+     "air": 2,
+     "water": 1,
+     "astral": 5
+    },
+    "dropped_recruits": [],
+    "buildings_changed": []
+   }
+  },
+  "ind_gems": {
+   "fire": 23,
+   "air": 30,
+   "water": 26,
+   "earth": 28,
+   "astral": 53,
+   "death": 0,
+   "nature": 9,
+   "glamour": 9,
+   "blood": 0
+  },
+  "ind_gold": 1555,
+  "pyt_gems": {
+   "fire": 4,
+   "air": 46,
+   "water": 22,
+   "earth": 2,
+   "astral": 112,
+   "death": 2,
+   "nature": 2,
+   "glamour": 0,
+   "blood": 0
+  },
+  "pyt_gold": 13903,
+  "pyt_lab": [
+   191
+  ],
+  "ind_messages": [
+   {
+    "kind": "research",
+    "from": null,
+    "text": "Research in Enchantment is completed\n\nEnchantment has been researched to level 2.\nNothing next in research queue."
+   },
+   {
+    "kind": "event",
+    "from": null,
+    "text": "An unexpected event has occured in Grey Barrier.\n\nThe wolves are hungry this winter and locals are being attacked and killed by the score.##EFFPopulation -130\nUnrest +10\n"
+   },
+   {
+    "kind": "battle",
+    "from": null,
+    "text": "There was a battle in Grey Barrier.\n\nOur forces defeated the attacking force from Independents.\n"
+   },
+   {
+    "kind": "event",
+    "from": null,
+    "text": "The construction of the Palisades in Greendale is completed."
+   }
+  ],
+  "pyt_messages": [],
+  "ind_relations": {
+   "available": true,
+   "participants": [
+    {
+     "id": 54,
+     "name": "Ermor"
+    },
+    {
+     "id": 56,
+     "name": "Pythium"
+    },
+    {
+     "id": 60,
+     "name": "Ulm"
+    },
+    {
+     "id": 61,
+     "name": "Marignon"
+    },
+    {
+     "id": 67,
+     "name": "Ind"
+    }
+   ],
+   "own": [
+    {
+     "nation": {
+      "id": 0,
+      "name": "Independents"
+     },
+     "code": 14
+    }
+   ],
+   "note": "codes are raw: -99 marks a nation in the game; the meaning of the others (NAP, war, independents' hostility) is not decoded"
+  },
+  "pyt_relations": {
+   "available": true,
+   "participants": [
+    {
+     "id": 54,
+     "name": "Ermor"
+    },
+    {
+     "id": 56,
+     "name": "Pythium"
+    },
+    {
+     "id": 60,
+     "name": "Ulm"
+    },
+    {
+     "id": 61,
+     "name": "Marignon"
+    },
+    {
+     "id": 67,
+     "name": "Ind"
+    }
+   ],
+   "own": [],
+   "note": "codes are raw: -99 marks a nation in the game; the meaning of the others (NAP, war, independents' hostility) is not decoded"
+  },
+  "units_capital": {
+   "Abbot Magus Supreme": 3,
+   "Clockwork Soldier": 10,
+   "Soldier Priest": 6,
+   "Baculite": 3,
+   "Fountain of Blood": 1
+  },
+  "commanders": {
+   "46": {
+    "prov": 18,
+    "order": "defend",
+    "code": 0,
+    "param": 1,
+    "param2": 0,
+    "param3": 0
+   },
+   "72": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "84": {
+    "prov": 33,
+    "order": "order_51",
+    "code": 51,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "92": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   },
+   "93": {
+    "prov": 12,
+    "order": "sneak",
+    "code": 2,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "100": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "101": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 143,
+    "param2": 5,
+    "param3": 0
+   },
+   "105": {
+    "prov": 40,
+    "order": "defend",
+    "code": 0,
+    "param": 40,
+    "param2": 0,
+    "param3": 0
+   },
+   "106": {
+    "prov": 53,
+    "order": "defend",
+    "code": 0,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "117": {
+    "prov": 35,
+    "order": "defend",
+    "code": 0,
+    "param": 319,
+    "param2": 5,
+    "param3": 0
+   },
+   "138": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "147": {
+    "prov": 40,
+    "order": "build_fort",
+    "code": 20,
+    "param": 2,
+    "param2": 0,
+    "param3": 0
+   },
+   "151": {
+    "prov": 33,
+    "order": "defend",
+    "code": 0,
+    "param": 33,
+    "param2": 0,
+    "param3": 0
+   },
+   "202": {
+    "prov": 35,
+    "order": "research",
+    "code": 4,
+    "param": 0,
+    "param2": 0,
+    "param3": 0
+   },
+   "213": {
+    "prov": 32,
+    "order": "defend",
+    "code": 0,
+    "param": 32,
+    "param2": 0,
+    "param3": 0
+   }
+  },
+  "log_lines": [
+   "msg to 67: 'Research in Enchantment is completed",
+   "msg to 67: 'Enchantment has been researched to level 2.",
+   "msg to 67: 'Nothing next in research queue.'",
+   "msg to 67: 'An unexpected event has occured in Grey Barrier.",
+   "msg to 67: '##EFF'",
+   "msg to 67: 'Population -130",
+   "msg to 67: 'Unrest +10",
+   "msg to 67: 'There was a battle in Grey Barrier.",
+   "msg to 67: 'The construction of the Palisades in Greendale is completed.'",
+   "msg to 67: 'The province contains about 30 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Man at Arms'",
+   "msg to 67: ', '",
+   "msg to 67: 'Inquisitors'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Knights of the Chalice'",
+   "msg to 67: '. '",
+   "msg to 67: 'The local defence of this province appears to be very strong and well organized. '",
+   "msg to 67: 'There is a Citadel located here. The Citadel must be sieged and conquered if we are to take full control of this province. '",
+   "msg to 67: 'The province contains about 50 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Heavy Cavalries'",
+   "msg to 67: ', '",
+   "msg to 67: 'Ghouls'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Lictors'",
+   "msg to 67: '. '",
+   "msg to 67: 'There is a Fortress located here. The Fortress must be sieged and conquered if we are to take full control of this province. '",
+   "msg to 67: 'The province contains about 90 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Ghouls'",
+   "msg to 67: ', '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Longdeads'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province contains about 140 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Legionnaires'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Velites'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdeads'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Ghouls'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province contains about 50 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Soulless'",
+   "msg to 67: ', '",
+   "msg to 67: 'Longdead Principes'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Longdead Triarius'",
+   "msg to 67: '. '",
+   "msg to 67: 'The army appears to be commanded by ValgÃ¶mu the Spectator who radiates power. '",
+   "msg to 67: 'The province contains about 20 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Infantries of Ulm'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Black Knights'",
+   "msg to 67: '. '",
+   "msg to 67: 'The province is free from enemy military units. '",
+   "msg to 67: 'The province contains about 180 enemy units. '",
+   "msg to 67: 'The army consists of mainly '",
+   "msg to 67: 'Light Infantries'",
+   "msg to 67: ', '",
+   "msg to 67: 'Archers'",
+   "msg to 67: ' and '",
+   "msg to 67: 'Militias'",
+   "msg to 67: '. '",
+   "msg to 56: 'The province contains about 70 enemy units. '",
+   "msg to 56: 'The army consists of mainly '",
+   "msg to 56: 'Horse Tribe Cavalries'",
+   "msg to 56: '. '",
+   "msg to 56: 'The province contains about 40 enemy units. '",
+   "msg to 56: 'The army consists of mainly '",
+   "msg to 56: 'Light Infantries'",
+   "msg to 56: ', '"
+  ]
+ }
+}

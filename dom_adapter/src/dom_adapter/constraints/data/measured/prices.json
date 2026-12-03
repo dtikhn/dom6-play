@@ -1,0 +1,19 @@
+{
+  "_doc": "Prices observed in the game. key = '<kind>:<nation>' for buildings ('<kind>:<nation>:<terrain>' for a terrain price), 'fort:<nation>:<from>-><to>' for forts, 'recruit:<nation>:<unit>' for units, 'forge:<item>:<path>' for forge gems. Sources name the snapshot or the oracle host (tools/oracle/exp_phase1.py, RE_LOG E19; raw results in tests/fixtures/oracle/raw).",
+  "entries": [
+    {"key": "temple:67", "value": 300, "currency": "gold", "evidence": "confirmed", "date": "2026-11-08", "exe": "6.37", "game": "van3",
+     "source": "RE_LOG E17 (t21_33 -> t21_40 deducted 300) and E19 host probe: temple ordered with no deduction -> cheat line 'gold 300'; MA Ind"},
+    {"key": "lab:67", "value": 600, "currency": "gold", "evidence": "confirmed", "date": "2026-11-08", "exe": "6.37", "game": "van3",
+     "source": "RE_LOG E17 (t21_40 -> t21_41: +300 -600) and E19 host probe: lab ordered with no deduction -> cheat line 'gold 600'; MA Ind"},
+    {"key": "fort:102:1->2", "value": 600, "currency": "gold", "evidence": "confirmed", "date": "2026-11-10", "exe": "6.37", "game": "cc35",
+     "source": "E27 host probe: Palisades -> Fortress upgrade in Agartha's 61 with 600 deducted: no cheat line, under_construction 2 kept by the host"},
+    {"key": "fort:67:0->1", "value": 1000, "currency": "gold", "evidence": "confirmed", "date": "2026-11-08", "exe": "6.37", "game": "van3",
+     "source": "GUI t21_41 -> t21_42 (76 + 600 lab refund + 617 queue refund - fort = 293) and E19 host probe: Palisades with no deduction -> cheat line 'gold 1000'; MA Ind"},
+    {"key": "lab:53:forest", "value": 300, "currency": "gold", "evidence": "confirmed", "date": "2026-11-15", "exe": "6.37", "game": "e49a",
+     "source": "E53 host probe: laboratory rebuilt in Asphodel's forest capital with no deduction -> cheat line 'gold 300'; manual 17.39 'labs cost 300 in forests'"},
+    {"key": "temple:53:forest", "value": 300, "currency": "gold", "evidence": "confirmed", "date": "2026-11-15", "exe": "6.37", "game": "e49a",
+     "source": "E53 host probe: temple ordered in Asphodel's forest capital with no deduction -> cheat line 'gold 300'; manual 17.39 'temples cost 300 in forests'"},
+    {"key": "fort:53:0->1", "value": 1500, "currency": "gold", "evidence": "confirmed", "date": "2026-11-15", "exe": "6.37", "game": "e49a",
+     "source": "E53 host probe: Palisades ordered in Asphodel's capital after the fort was demolished, no deduction -> the cheat line less the gold added = 1500; manual 17.39 'Very Primitive Forts (50% more expensive)'"}
+  ]
+}

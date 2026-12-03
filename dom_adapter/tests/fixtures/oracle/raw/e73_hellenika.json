@@ -1,0 +1,3228 @@
+{
+ "orders": {
+  "modnat_181": [
+   {
+    "kind": "recruit",
+    "province": 61,
+    "unit": 12116,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 61,
+    "unit": 12114,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 61,
+    "unit": 12113,
+    "count": 1
+   }
+  ],
+  "modnat_226": [
+   {
+    "kind": "recruit",
+    "province": 79,
+    "unit": 11813,
+    "count": 1
+   },
+   {
+    "kind": "recruit",
+    "province": 79,
+    "unit": 1214,
+    "count": 10
+   }
+  ]
+ },
+ "noble_warrior": 1214,
+ "months": [
+  {
+   "research_orders": [
+    {
+     "kind": "defend",
+     "cnr": 206
+    },
+    {
+     "kind": "research",
+     "cnr": 207
+    },
+    {
+     "kind": "defend",
+     "cnr": 240
+    },
+    {
+     "kind": "defend",
+     "cnr": 285
+    },
+    {
+     "kind": "defend",
+     "cnr": 289
+    }
+   ],
+   "before": {
+    "modnat_181:61": {
+     "commanders": [
+      "Kaeonian Seer",
+      "Makedonian Captain",
+      "Makedonian Scout"
+     ],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_226:79": {
+     "commanders": [
+      "Boar Lord"
+     ],
+     "troops": [
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior",
+      "Marverni Noble Warrior"
+     ],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    }
+   },
+   "after": {
+    "modnat_181:61": {
+     "commanders": [
+      "Makedonian Captain",
+      "Makedonian Scout"
+     ],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_181:research": {
+     "levels": {
+      "conjuration": 2,
+      "alteration": 0,
+      "evocation": 1,
+      "construction": 1,
+      "enchantment": 1,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 66,
+      "alteration": 0,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 200,
+      "alteration": 50,
+      "evocation": 100,
+      "construction": 100,
+      "enchantment": 100,
+      "thaumaturgy": 50,
+      "blood": 50
+     },
+     "queue": [
+      "conjuration",
+      "conjuration",
+      "thaumaturgy",
+      "evocation",
+      "construction"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 1754,
+       "name": "Proud Steed"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 633,
+       "name": "Burning Hands"
+      },
+      {
+       "id": 634,
+       "name": "Fire Darts"
+      },
+      {
+       "id": 635,
+       "name": "Flame Bolt"
+      },
+      {
+       "id": 636,
+       "name": "Shocking Grasp"
+      },
+      {
+       "id": 637,
+       "name": "Gust of Winds"
+      },
+      {
+       "id": 638,
+       "name": "Slime"
+      },
+      {
+       "id": 639,
+       "name": "Water Strike"
+      },
+      {
+       "id": 640,
+       "name": "Cold Bolt"
+      },
+      {
+       "id": 641,
+       "name": "Geyser"
+      },
+      {
+       "id": 642,
+       "name": "Acid Spray"
+      },
+      {
+       "id": 643,
+       "name": "Astral Projection"
+      },
+      {
+       "id": 644,
+       "name": "Star Fires"
+      },
+      {
+       "id": 645,
+       "name": "Arcane Bolt"
+      },
+      {
+       "id": 646,
+       "name": "Vine Arrow"
+      },
+      {
+       "id": 647,
+       "name": "Bewitching Lights"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 920,
+       "name": "Tangle Vines"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 926,
+       "name": "Summon Fire Ants"
+      },
+      {
+       "id": 927,
+       "name": "Summon Hawk"
+      },
+      {
+       "id": 928,
+       "name": "Summon Storm Power"
+      },
+      {
+       "id": 929,
+       "name": "Summon Water Power"
+      },
+      {
+       "id": 931,
+       "name": "Summon Shades"
+      },
+      {
+       "id": 932,
+       "name": "Awaken Vine Men"
+      },
+      {
+       "id": 933,
+       "name": "Awaken Algae Men"
+      },
+      {
+       "id": 934,
+       "name": "Summon Killer Mantis"
+      },
+      {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      {
+       "id": 1103,
+       "name": "Protection from Fire"
+      },
+      {
+       "id": 1104,
+       "name": "Levitate"
+      },
+      {
+       "id": 1105,
+       "name": "Trueshot"
+      },
+      {
+       "id": 1106,
+       "name": "Windrunner"
+      },
+      {
+       "id": 1107,
+       "name": "Protection from Lightning"
+      },
+      {
+       "id": 1108,
+       "name": "Protection from Cold"
+      },
+      {
+       "id": 1109,
+       "name": "Strength of Giants"
+      },
+      {
+       "id": 1110,
+       "name": "Resist Magic"
+      },
+      {
+       "id": 1111,
+       "name": "Animate Skeleton"
+      },
+      {
+       "id": 1112,
+       "name": "Animate Dead"
+      },
+      {
+       "id": 1114,
+       "name": "Protection from Poison"
+      },
+      {
+       "id": 1115,
+       "name": "Healing Touch"
+      },
+      {
+       "id": 1116,
+       "name": "True Sight"
+      },
+      {
+       "id": 1117,
+       "name": "False Fetters"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1546,
+       "name": "Summon Horned Serpents"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1646,
+       "name": "Pack of Wolves"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1757,
+       "name": "Heroic Manifestation"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1906,
+       "name": "Summon Ogres"
+      },
+      {
+       "id": 1910,
+       "name": "Reanimation"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_181:units": {
+     "61": {
+      "Sage of the Wilds": 1,
+      "Sacred Band Commander": 1,
+      "Makedonian Hoplite": 10,
+      "Kaeonian Falxman": 5,
+      "Kaeonian Seer": 2,
+      "Makedonian Captain": 1,
+      "War Horse": 1,
+      "Kaeonian Peltast": 22
+     },
+     "59": {
+      "Makedonian Hoplite": 35,
+      "Kaeonian Falxman": 17,
+      "Commander": 1,
+      "Archer": 1,
+      "Lord of Heroes": 1,
+      "Pegasus": 1,
+      "Titan of War and Wisdom": 1
+     },
+     "75": {
+      "Makedonian Scout": 1
+     }
+    },
+    "modnat_181:commanders": [
+     [
+      "Commander",
+      59
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Lord of Heroes",
+      59
+     ],
+     [
+      "Makedonian Captain",
+      61
+     ],
+     [
+      "Makedonian Scout",
+      75
+     ],
+     [
+      "Sacred Band Commander",
+      61
+     ],
+     [
+      "Sage of the Wilds",
+      61
+     ],
+     [
+      "Titan of War and Wisdom",
+      59
+     ]
+    ],
+    "modnat_181:gold": 1868,
+    "modnat_226:79": {
+     "commanders": [],
+     "troops": [
+      "Marverni Noble Warrior"
+     ],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    },
+    "modnat_226:research": {
+     "levels": {
+      "conjuration": 1,
+      "alteration": 2,
+      "evocation": 0,
+      "construction": 1,
+      "enchantment": 0,
+      "thaumaturgy": 2,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 0,
+      "alteration": 165,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 100,
+      "alteration": 200,
+      "evocation": 50,
+      "construction": 100,
+      "enchantment": 50,
+      "thaumaturgy": 200,
+      "blood": 50
+     },
+     "queue": [
+      "alteration",
+      "alteration",
+      "thaumaturgy"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 759,
+       "name": "Distill Gold"
+      },
+      {
+       "id": 760,
+       "name": "Charge Body"
+      },
+      {
+       "id": 761,
+       "name": "Fists of Iron"
+      },
+      {
+       "id": 763,
+       "name": "Hand of Death"
+      },
+      {
+       "id": 764,
+       "name": "Skeletal Body"
+      },
+      {
+       "id": 765,
+       "name": "Eagle Eyes"
+      },
+      {
+       "id": 766,
+       "name": "Cat Eyes"
+      },
+      {
+       "id": 767,
+       "name": "Personal Poison Resistance"
+      },
+      {
+       "id": 768,
+       "name": "Personal Barkskin"
+      },
+      {
+       "id": 769,
+       "name": "Blurred Body"
+      },
+      {
+       "id": 770,
+       "name": "Burn"
+      },
+      {
+       "id": 771,
+       "name": "Resist Cold"
+      },
+      {
+       "id": 772,
+       "name": "Resist Fire"
+      },
+      {
+       "id": 773,
+       "name": "Quicken Self"
+      },
+      {
+       "id": 774,
+       "name": "Ice Shield"
+      },
+      {
+       "id": 775,
+       "name": "Gooey Water"
+      },
+      {
+       "id": 776,
+       "name": "Personal Mistform"
+      },
+      {
+       "id": 777,
+       "name": "Resist Lightning"
+      },
+      {
+       "id": 778,
+       "name": "Alchemical Transmutation"
+      },
+      {
+       "id": 779,
+       "name": "Personal Stoneskin"
+      },
+      {
+       "id": 780,
+       "name": "Armor of Achilles"
+      },
+      {
+       "id": 781,
+       "name": "Gift of Cheated Fate"
+      },
+      {
+       "id": 782,
+       "name": "Weakness"
+      },
+      {
+       "id": 783,
+       "name": "Enlarge"
+      },
+      {
+       "id": 784,
+       "name": "Mirror Image"
+      },
+      {
+       "id": 785,
+       "name": "Blur"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 1260,
+       "name": "Desiccation"
+      },
+      {
+       "id": 1261,
+       "name": "Farstrike"
+      },
+      {
+       "id": 1263,
+       "name": "Communion Master"
+      },
+      {
+       "id": 1264,
+       "name": "Communion Slave"
+      },
+      {
+       "id": 1265,
+       "name": "Horror Mark"
+      },
+      {
+       "id": 1266,
+       "name": "Dust to Dust"
+      },
+      {
+       "id": 1267,
+       "name": "Decay"
+      },
+      {
+       "id": 1269,
+       "name": "Seven Year Fever"
+      },
+      {
+       "id": 1270,
+       "name": "Fascination"
+      },
+      {
+       "id": 1271,
+       "name": "Personal Luck"
+      },
+      {
+       "id": 1272,
+       "name": "Curse"
+      },
+      {
+       "id": 1273,
+       "name": "Bonds of Fire"
+      },
+      {
+       "id": 1274,
+       "name": "Battle Fury"
+      },
+      {
+       "id": 1275,
+       "name": "Steal Breath"
+      },
+      {
+       "id": 1276,
+       "name": "Calm Emotions"
+      },
+      {
+       "id": 1277,
+       "name": "Scrying Pool"
+      },
+      {
+       "id": 1278,
+       "name": "Returning"
+      },
+      {
+       "id": 1279,
+       "name": "Mind Burn"
+      },
+      {
+       "id": 1280,
+       "name": "Beast Fury"
+      },
+      {
+       "id": 1281,
+       "name": "Sleep"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 2962,
+       "name": "World Meditation"
+      },
+      {
+       "id": 2963,
+       "name": "Great Slumber"
+      },
+      {
+       "id": 2974,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2975,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2976,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2978,
+       "name": "Dolmen Gate"
+      },
+      {
+       "id": 2985,
+       "name": "World Shard"
+      },
+      {
+       "id": 2986,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2987,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2988,
+       "name": "Ageless Cromlech"
+      },
+      {
+       "id": 2989,
+       "name": "Astral Megalith"
+      },
+      {
+       "id": 2990,
+       "name": "Ubiquitous Crystal"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_226:units": {
+     "79": {
+      "Marverni Noble Warrior": 24,
+      "Marverni Chieftain": 1,
+      "Marverni Slinger": 10,
+      "Boar Lord": 1,
+      "Imp": 1,
+      "Elder Stone": 1,
+      "Ageless Cromlech": 1,
+      "Wise Figure": 1,
+      "Singing Stone": 22,
+      "Menhir": 8,
+      "Cairn": 1,
+      "Druid Heresiarch": 1,
+      "Dolmen": 1
+     }
+    },
+    "modnat_226:commanders": [
+     [
+      "Ageless Cromlech",
+      79
+     ],
+     [
+      "Boar Lord",
+      79
+     ],
+     [
+      "Cairn",
+      79
+     ],
+     [
+      "Dolmen",
+      79
+     ],
+     [
+      "Druid Heresiarch",
+      79
+     ],
+     [
+      "Elder Stone",
+      79
+     ],
+     [
+      "Marverni Chieftain",
+      79
+     ],
+     [
+      "Wise Figure",
+      79
+     ]
+    ],
+    "modnat_226:gold": 1664
+   },
+   "hosted": true,
+   "turn_after": 8,
+   "rejected": [],
+   "illegal_recruits": [],
+   "cheat": [
+    {
+     "who": "Makedon",
+     "gold": 18757,
+     "gems": 0,
+     "items": 0
+    },
+    {
+     "who": "Karanaac",
+     "gold": 18688,
+     "gems": 0,
+     "items": 0
+    }
+   ],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ai_recruitcom: frt 1, minunits 0, gold 1431, gb 27, lnr 104",
+    "ai_recruitcom: frt 1, minunits 10, gold 436, gb 27, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 436, gb 27, lnr -1",
+    "ai_recruit: gold 436/4000, gb 27, lnr -1",
+    "ai_recruit: gold 436/500, gb 27, lnr 104",
+    " ai_recruit: t22 'Homunculus Soldier' 20@7",
+    "ai_recruitcom: frt 1, minunits 0, gold 296, gb 27, lnr -1",
+    "ai_recruit: gold 296/500, gb 27, lnr 104",
+    " ai_recruit: t24 'Homunculus' 10@7",
+    "ai_recruit: gold 226/1000, gb 27, lnr -1",
+    "ai_recruit: gold 226/1000, gb 27, lnr -1",
+    "ai_recruitcom: frt 1, minunits 10, gold 414, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 414, gb 24, lnr -1",
+    "ai_recruit: gold 180/500, gb 24, lnr 5",
+    "ai_recruitcom: frt 1, minunits 0, gold 180, gb 24, lnr -1",
+    "ai_recruit: gold 180/500, gb 24, lnr 5",
+    "ai_recruit: gold 180/1000, gb 24, lnr -1",
+    "ai_recruit: gold 180/1000, gb 24, lnr -1",
+    "ai_recruitcom: frt 1, minunits 0, gold 466, gb 24, lnr 20",
+    "ai_recruitcom: frt 1, minunits 10, gold 66, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 3, gb 24, lnr -1",
+    "ai_recruit: gold 3/500, gb 24, lnr 20",
+    "ai_recruitcom: frt 1, minunits 0, gold 3, gb 24, lnr -1",
+    "ai_recruit: gold 3/500, gb 24, lnr 20",
+    "ai_recruit: gold 3/1000, gb 24, lnr -1",
+    "ai_recruit: gold 3/1000, gb 24, lnr -1",
+    "msg to 180: 'Research in Conjuration is completed",
+    "msg to 180: 'Conjuration has been researched to level 1.",
+    "msg to 180: 'Nothing next in research queue.'"
+   ]
+  },
+  {
+   "research_orders": [
+    {
+     "kind": "defend",
+     "cnr": 206
+    },
+    {
+     "kind": "defend",
+     "cnr": 207
+    },
+    {
+     "kind": "defend",
+     "cnr": 285
+    },
+    {
+     "kind": "research",
+     "cnr": 289
+    }
+   ],
+   "before": {
+    "modnat_181:61": {
+     "commanders": [
+      "Makedonian Captain",
+      "Makedonian Scout"
+     ],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_226:79": {
+     "commanders": [],
+     "troops": [
+      "Marverni Noble Warrior"
+     ],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    }
+   },
+   "after": {
+    "modnat_181:61": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_181:research": {
+     "levels": {
+      "conjuration": 2,
+      "alteration": 0,
+      "evocation": 1,
+      "construction": 1,
+      "enchantment": 1,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 88,
+      "alteration": 0,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 200,
+      "alteration": 50,
+      "evocation": 100,
+      "construction": 100,
+      "enchantment": 100,
+      "thaumaturgy": 50,
+      "blood": 50
+     },
+     "queue": [
+      "conjuration",
+      "conjuration",
+      "thaumaturgy",
+      "evocation",
+      "construction"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 1754,
+       "name": "Proud Steed"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 633,
+       "name": "Burning Hands"
+      },
+      {
+       "id": 634,
+       "name": "Fire Darts"
+      },
+      {
+       "id": 635,
+       "name": "Flame Bolt"
+      },
+      {
+       "id": 636,
+       "name": "Shocking Grasp"
+      },
+      {
+       "id": 637,
+       "name": "Gust of Winds"
+      },
+      {
+       "id": 638,
+       "name": "Slime"
+      },
+      {
+       "id": 639,
+       "name": "Water Strike"
+      },
+      {
+       "id": 640,
+       "name": "Cold Bolt"
+      },
+      {
+       "id": 641,
+       "name": "Geyser"
+      },
+      {
+       "id": 642,
+       "name": "Acid Spray"
+      },
+      {
+       "id": 643,
+       "name": "Astral Projection"
+      },
+      {
+       "id": 644,
+       "name": "Star Fires"
+      },
+      {
+       "id": 645,
+       "name": "Arcane Bolt"
+      },
+      {
+       "id": 646,
+       "name": "Vine Arrow"
+      },
+      {
+       "id": 647,
+       "name": "Bewitching Lights"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 920,
+       "name": "Tangle Vines"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 926,
+       "name": "Summon Fire Ants"
+      },
+      {
+       "id": 927,
+       "name": "Summon Hawk"
+      },
+      {
+       "id": 928,
+       "name": "Summon Storm Power"
+      },
+      {
+       "id": 929,
+       "name": "Summon Water Power"
+      },
+      {
+       "id": 931,
+       "name": "Summon Shades"
+      },
+      {
+       "id": 932,
+       "name": "Awaken Vine Men"
+      },
+      {
+       "id": 933,
+       "name": "Awaken Algae Men"
+      },
+      {
+       "id": 934,
+       "name": "Summon Killer Mantis"
+      },
+      {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      {
+       "id": 1103,
+       "name": "Protection from Fire"
+      },
+      {
+       "id": 1104,
+       "name": "Levitate"
+      },
+      {
+       "id": 1105,
+       "name": "Trueshot"
+      },
+      {
+       "id": 1106,
+       "name": "Windrunner"
+      },
+      {
+       "id": 1107,
+       "name": "Protection from Lightning"
+      },
+      {
+       "id": 1108,
+       "name": "Protection from Cold"
+      },
+      {
+       "id": 1109,
+       "name": "Strength of Giants"
+      },
+      {
+       "id": 1110,
+       "name": "Resist Magic"
+      },
+      {
+       "id": 1111,
+       "name": "Animate Skeleton"
+      },
+      {
+       "id": 1112,
+       "name": "Animate Dead"
+      },
+      {
+       "id": 1114,
+       "name": "Protection from Poison"
+      },
+      {
+       "id": 1115,
+       "name": "Healing Touch"
+      },
+      {
+       "id": 1116,
+       "name": "True Sight"
+      },
+      {
+       "id": 1117,
+       "name": "False Fetters"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1546,
+       "name": "Summon Horned Serpents"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1646,
+       "name": "Pack of Wolves"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1757,
+       "name": "Heroic Manifestation"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1906,
+       "name": "Summon Ogres"
+      },
+      {
+       "id": 1910,
+       "name": "Reanimation"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_181:units": {
+     "61": {
+      "Sage of the Wilds": 1,
+      "Sacred Band Commander": 1,
+      "Makedonian Hoplite": 10,
+      "Kaeonian Falxman": 5,
+      "Kaeonian Seer": 2,
+      "Makedonian Captain": 2,
+      "War Horse": 2,
+      "Makedonian Scout": 1,
+      "Kaeonian Peltast": 22
+     },
+     "59": {
+      "Makedonian Hoplite": 35,
+      "Kaeonian Falxman": 17,
+      "Commander": 1,
+      "Archer": 1,
+      "Lord of Heroes": 1,
+      "Pegasus": 1,
+      "Titan of War and Wisdom": 1
+     },
+     "75": {
+      "Makedonian Scout": 1
+     }
+    },
+    "modnat_181:commanders": [
+     [
+      "Commander",
+      59
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Lord of Heroes",
+      59
+     ],
+     [
+      "Makedonian Captain",
+      61
+     ],
+     [
+      "Makedonian Captain",
+      61
+     ],
+     [
+      "Makedonian Scout",
+      61
+     ],
+     [
+      "Makedonian Scout",
+      75
+     ],
+     [
+      "Sacred Band Commander",
+      61
+     ],
+     [
+      "Sage of the Wilds",
+      61
+     ],
+     [
+      "Titan of War and Wisdom",
+      59
+     ]
+    ],
+    "modnat_181:gold": 2508,
+    "modnat_226:79": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    },
+    "modnat_226:research": {
+     "levels": {
+      "conjuration": 1,
+      "alteration": 2,
+      "evocation": 0,
+      "construction": 1,
+      "enchantment": 0,
+      "thaumaturgy": 2,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 0,
+      "alteration": 176,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 100,
+      "alteration": 200,
+      "evocation": 50,
+      "construction": 100,
+      "enchantment": 50,
+      "thaumaturgy": 200,
+      "blood": 50
+     },
+     "queue": [
+      "alteration",
+      "alteration",
+      "thaumaturgy"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 759,
+       "name": "Distill Gold"
+      },
+      {
+       "id": 760,
+       "name": "Charge Body"
+      },
+      {
+       "id": 761,
+       "name": "Fists of Iron"
+      },
+      {
+       "id": 763,
+       "name": "Hand of Death"
+      },
+      {
+       "id": 764,
+       "name": "Skeletal Body"
+      },
+      {
+       "id": 765,
+       "name": "Eagle Eyes"
+      },
+      {
+       "id": 766,
+       "name": "Cat Eyes"
+      },
+      {
+       "id": 767,
+       "name": "Personal Poison Resistance"
+      },
+      {
+       "id": 768,
+       "name": "Personal Barkskin"
+      },
+      {
+       "id": 769,
+       "name": "Blurred Body"
+      },
+      {
+       "id": 770,
+       "name": "Burn"
+      },
+      {
+       "id": 771,
+       "name": "Resist Cold"
+      },
+      {
+       "id": 772,
+       "name": "Resist Fire"
+      },
+      {
+       "id": 773,
+       "name": "Quicken Self"
+      },
+      {
+       "id": 774,
+       "name": "Ice Shield"
+      },
+      {
+       "id": 775,
+       "name": "Gooey Water"
+      },
+      {
+       "id": 776,
+       "name": "Personal Mistform"
+      },
+      {
+       "id": 777,
+       "name": "Resist Lightning"
+      },
+      {
+       "id": 778,
+       "name": "Alchemical Transmutation"
+      },
+      {
+       "id": 779,
+       "name": "Personal Stoneskin"
+      },
+      {
+       "id": 780,
+       "name": "Armor of Achilles"
+      },
+      {
+       "id": 781,
+       "name": "Gift of Cheated Fate"
+      },
+      {
+       "id": 782,
+       "name": "Weakness"
+      },
+      {
+       "id": 783,
+       "name": "Enlarge"
+      },
+      {
+       "id": 784,
+       "name": "Mirror Image"
+      },
+      {
+       "id": 785,
+       "name": "Blur"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 1260,
+       "name": "Desiccation"
+      },
+      {
+       "id": 1261,
+       "name": "Farstrike"
+      },
+      {
+       "id": 1263,
+       "name": "Communion Master"
+      },
+      {
+       "id": 1264,
+       "name": "Communion Slave"
+      },
+      {
+       "id": 1265,
+       "name": "Horror Mark"
+      },
+      {
+       "id": 1266,
+       "name": "Dust to Dust"
+      },
+      {
+       "id": 1267,
+       "name": "Decay"
+      },
+      {
+       "id": 1269,
+       "name": "Seven Year Fever"
+      },
+      {
+       "id": 1270,
+       "name": "Fascination"
+      },
+      {
+       "id": 1271,
+       "name": "Personal Luck"
+      },
+      {
+       "id": 1272,
+       "name": "Curse"
+      },
+      {
+       "id": 1273,
+       "name": "Bonds of Fire"
+      },
+      {
+       "id": 1274,
+       "name": "Battle Fury"
+      },
+      {
+       "id": 1275,
+       "name": "Steal Breath"
+      },
+      {
+       "id": 1276,
+       "name": "Calm Emotions"
+      },
+      {
+       "id": 1277,
+       "name": "Scrying Pool"
+      },
+      {
+       "id": 1278,
+       "name": "Returning"
+      },
+      {
+       "id": 1279,
+       "name": "Mind Burn"
+      },
+      {
+       "id": 1280,
+       "name": "Beast Fury"
+      },
+      {
+       "id": 1281,
+       "name": "Sleep"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 2962,
+       "name": "World Meditation"
+      },
+      {
+       "id": 2963,
+       "name": "Great Slumber"
+      },
+      {
+       "id": 2974,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2975,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2976,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2978,
+       "name": "Dolmen Gate"
+      },
+      {
+       "id": 2985,
+       "name": "World Shard"
+      },
+      {
+       "id": 2986,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2987,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2988,
+       "name": "Ageless Cromlech"
+      },
+      {
+       "id": 2989,
+       "name": "Astral Megalith"
+      },
+      {
+       "id": 2990,
+       "name": "Ubiquitous Crystal"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_226:units": {
+     "79": {
+      "Marverni Noble Warrior": 25,
+      "Marverni Chieftain": 1,
+      "Marverni Slinger": 10,
+      "Boar Lord": 1,
+      "Imp": 1,
+      "Elder Stone": 1,
+      "Ageless Cromlech": 1,
+      "Wise Figure": 1,
+      "Singing Stone": 22,
+      "Menhir": 8,
+      "Cairn": 1,
+      "Druid Heresiarch": 1,
+      "Dolmen": 1
+     }
+    },
+    "modnat_226:commanders": [
+     [
+      "Ageless Cromlech",
+      79
+     ],
+     [
+      "Boar Lord",
+      79
+     ],
+     [
+      "Cairn",
+      79
+     ],
+     [
+      "Dolmen",
+      79
+     ],
+     [
+      "Druid Heresiarch",
+      79
+     ],
+     [
+      "Elder Stone",
+      79
+     ],
+     [
+      "Marverni Chieftain",
+      79
+     ],
+     [
+      "Wise Figure",
+      79
+     ]
+    ],
+    "modnat_226:gold": 2028
+   },
+   "hosted": true,
+   "turn_after": 9,
+   "rejected": [],
+   "illegal_recruits": [],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ai_recruitcom: frt 1, minunits 0, gold 27, gb 27, lnr 104",
+    "ai_recruitcom: frt 1, minunits 10, gold 27, gb 27, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 27, gb 27, lnr -1",
+    "ai_recruit: gold 27/500, gb 27, lnr 104",
+    "ai_recruitcom: frt 1, minunits 0, gold 27, gb 27, lnr -1",
+    "ai_recruit: gold 27/500, gb 27, lnr 104",
+    "ai_recruit: gold 27/1000, gb 27, lnr -1",
+    "ai_recruit: gold 27/1000, gb 27, lnr -1",
+    "ai_recruitcom: frt 1, minunits 0, gold 648, gb 24, lnr 5",
+    "ai_recruitcom: frt 1, minunits 10, gold 503, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 458, gb 24, lnr -1",
+    "ai_recruit: gold 458/4000, gb 24, lnr -1",
+    "ai_recruit: gold 458/500, gb 24, lnr 5",
+    "ai_recruitcom: frt 1, minunits 0, gold 458, gb 24, lnr -1",
+    "ai_recruit: gold 458/500, gb 24, lnr 5",
+    " ai_recruit: t25 'Knossian Raider' 14@10",
+    "ai_recruit: gold 318/1000, gb 24, lnr -1",
+    "ai_recruit: gold 318/1000, gb 24, lnr -1",
+    "ai_recruitcom: frt 1, minunits 10, gold 482, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 420, gb 24, lnr -1",
+    "ai_recruit: gold 375/4000, gb 24, lnr -1",
+    "ai_recruit: gold 375/500, gb 24, lnr 20",
+    " ai_recruit: t6 'Spring Warrior' 16@8",
+    "ai_recruitcom: frt 1, minunits 0, gold 247, gb 24, lnr -1",
+    "ai_recruit: gold 247/500, gb 24, lnr 20",
+    "ai_recruit: gold 247/1000, gb 24, lnr -1",
+    "ai_recruit: gold 247/1000, gb 24, lnr -1"
+   ]
+  },
+  {
+   "research_orders": [
+    {
+     "kind": "research",
+     "cnr": 206
+    },
+    {
+     "kind": "research",
+     "cnr": 207
+    },
+    {
+     "kind": "defend",
+     "cnr": 285
+    },
+    {
+     "kind": "defend",
+     "cnr": 289
+    }
+   ],
+   "before": {
+    "modnat_181:61": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_226:79": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    }
+   },
+   "after": {
+    "modnat_181:61": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 2,
+     "resources": 124
+    },
+    "modnat_181:research": {
+     "levels": {
+      "conjuration": 2,
+      "alteration": 0,
+      "evocation": 1,
+      "construction": 1,
+      "enchantment": 1,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 110,
+      "alteration": 0,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 200,
+      "alteration": 50,
+      "evocation": 100,
+      "construction": 100,
+      "enchantment": 100,
+      "thaumaturgy": 50,
+      "blood": 50
+     },
+     "queue": [
+      "conjuration",
+      "conjuration",
+      "thaumaturgy",
+      "evocation",
+      "construction"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 1754,
+       "name": "Proud Steed"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 633,
+       "name": "Burning Hands"
+      },
+      {
+       "id": 634,
+       "name": "Fire Darts"
+      },
+      {
+       "id": 635,
+       "name": "Flame Bolt"
+      },
+      {
+       "id": 636,
+       "name": "Shocking Grasp"
+      },
+      {
+       "id": 637,
+       "name": "Gust of Winds"
+      },
+      {
+       "id": 638,
+       "name": "Slime"
+      },
+      {
+       "id": 639,
+       "name": "Water Strike"
+      },
+      {
+       "id": 640,
+       "name": "Cold Bolt"
+      },
+      {
+       "id": 641,
+       "name": "Geyser"
+      },
+      {
+       "id": 642,
+       "name": "Acid Spray"
+      },
+      {
+       "id": 643,
+       "name": "Astral Projection"
+      },
+      {
+       "id": 644,
+       "name": "Star Fires"
+      },
+      {
+       "id": 645,
+       "name": "Arcane Bolt"
+      },
+      {
+       "id": 646,
+       "name": "Vine Arrow"
+      },
+      {
+       "id": 647,
+       "name": "Bewitching Lights"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 920,
+       "name": "Tangle Vines"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 926,
+       "name": "Summon Fire Ants"
+      },
+      {
+       "id": 927,
+       "name": "Summon Hawk"
+      },
+      {
+       "id": 928,
+       "name": "Summon Storm Power"
+      },
+      {
+       "id": 929,
+       "name": "Summon Water Power"
+      },
+      {
+       "id": 931,
+       "name": "Summon Shades"
+      },
+      {
+       "id": 932,
+       "name": "Awaken Vine Men"
+      },
+      {
+       "id": 933,
+       "name": "Awaken Algae Men"
+      },
+      {
+       "id": 934,
+       "name": "Summon Killer Mantis"
+      },
+      {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      {
+       "id": 1103,
+       "name": "Protection from Fire"
+      },
+      {
+       "id": 1104,
+       "name": "Levitate"
+      },
+      {
+       "id": 1105,
+       "name": "Trueshot"
+      },
+      {
+       "id": 1106,
+       "name": "Windrunner"
+      },
+      {
+       "id": 1107,
+       "name": "Protection from Lightning"
+      },
+      {
+       "id": 1108,
+       "name": "Protection from Cold"
+      },
+      {
+       "id": 1109,
+       "name": "Strength of Giants"
+      },
+      {
+       "id": 1110,
+       "name": "Resist Magic"
+      },
+      {
+       "id": 1111,
+       "name": "Animate Skeleton"
+      },
+      {
+       "id": 1112,
+       "name": "Animate Dead"
+      },
+      {
+       "id": 1114,
+       "name": "Protection from Poison"
+      },
+      {
+       "id": 1115,
+       "name": "Healing Touch"
+      },
+      {
+       "id": 1116,
+       "name": "True Sight"
+      },
+      {
+       "id": 1117,
+       "name": "False Fetters"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1546,
+       "name": "Summon Horned Serpents"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1646,
+       "name": "Pack of Wolves"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1757,
+       "name": "Heroic Manifestation"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1906,
+       "name": "Summon Ogres"
+      },
+      {
+       "id": 1910,
+       "name": "Reanimation"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_181:units": {
+     "61": {
+      "Sage of the Wilds": 1,
+      "Sacred Band Commander": 1,
+      "Makedonian Hoplite": 10,
+      "Kaeonian Falxman": 5,
+      "Kaeonian Seer": 2,
+      "Makedonian Captain": 2,
+      "War Horse": 2,
+      "Makedonian Scout": 1,
+      "Kaeonian Peltast": 22
+     },
+     "59": {
+      "Makedonian Hoplite": 35,
+      "Kaeonian Falxman": 17,
+      "Commander": 1,
+      "Archer": 1,
+      "Lord of Heroes": 1,
+      "Pegasus": 1,
+      "Titan of War and Wisdom": 1
+     },
+     "75": {
+      "Makedonian Scout": 1
+     }
+    },
+    "modnat_181:commanders": [
+     [
+      "Commander",
+      59
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Kaeonian Seer",
+      61
+     ],
+     [
+      "Lord of Heroes",
+      59
+     ],
+     [
+      "Makedonian Captain",
+      61
+     ],
+     [
+      "Makedonian Captain",
+      61
+     ],
+     [
+      "Makedonian Scout",
+      61
+     ],
+     [
+      "Makedonian Scout",
+      75
+     ],
+     [
+      "Sacred Band Commander",
+      61
+     ],
+     [
+      "Sage of the Wilds",
+      61
+     ],
+     [
+      "Titan of War and Wisdom",
+      59
+     ]
+    ],
+    "modnat_181:gold": 3110,
+    "modnat_226:79": {
+     "commanders": [],
+     "troops": [],
+     "commander_points": {
+      "stored": 0,
+      "waiting": false
+     },
+     "fort_type": 1,
+     "resources": 116
+    },
+    "modnat_226:research": {
+     "levels": {
+      "conjuration": 1,
+      "alteration": 3,
+      "evocation": 0,
+      "construction": 1,
+      "enchantment": 0,
+      "thaumaturgy": 2,
+      "blood": 0
+     },
+     "progress": {
+      "conjuration": 0,
+      "alteration": 22,
+      "evocation": 0,
+      "construction": 0,
+      "enchantment": 0,
+      "thaumaturgy": 0,
+      "blood": 0
+     },
+     "cost_next": {
+      "conjuration": 100,
+      "alteration": 400,
+      "evocation": 50,
+      "construction": 100,
+      "enchantment": 50,
+      "thaumaturgy": 200,
+      "blood": 50
+     },
+     "queue": [
+      "alteration",
+      "thaumaturgy"
+     ],
+     "known_spells": [
+      {
+       "id": 244,
+       "name": "Fire Flies"
+      },
+      {
+       "id": 245,
+       "name": "Air Shield"
+      },
+      {
+       "id": 246,
+       "name": "Freezing Touch"
+      },
+      {
+       "id": 247,
+       "name": "Flying Shards"
+      },
+      {
+       "id": 123,
+       "name": "Stun Magic Being"
+      },
+      {
+       "id": 249,
+       "name": "Hand of Dust"
+      },
+      {
+       "id": 127,
+       "name": "Vine Fatigue"
+      },
+      {
+       "id": 105,
+       "name": "Entrancement"
+      },
+      {
+       "id": 252,
+       "name": "Bleed"
+      },
+      {
+       "id": 200,
+       "name": "Blessing"
+      },
+      {
+       "id": 201,
+       "name": "Banishment"
+      },
+      {
+       "id": 216,
+       "name": "Sermon of Courage"
+      },
+      {
+       "id": 217,
+       "name": "Smite Demon"
+      },
+      {
+       "id": 218,
+       "name": "Holy Word"
+      },
+      {
+       "id": 219,
+       "name": "Holy Avenger"
+      },
+      {
+       "id": 220,
+       "name": "Divine Blessing"
+      },
+      {
+       "id": 221,
+       "name": "Smite"
+      },
+      {
+       "id": 242,
+       "name": "Fanaticism"
+      },
+      {
+       "id": 243,
+       "name": "Divine Channeling"
+      },
+      {
+       "id": 248,
+       "name": "Twist Fate"
+      },
+      {
+       "id": 250,
+       "name": "Poison Touch"
+      },
+      {
+       "id": 251,
+       "name": "Sleep Ray"
+      },
+      {
+       "id": 759,
+       "name": "Distill Gold"
+      },
+      {
+       "id": 760,
+       "name": "Charge Body"
+      },
+      {
+       "id": 761,
+       "name": "Fists of Iron"
+      },
+      {
+       "id": 763,
+       "name": "Hand of Death"
+      },
+      {
+       "id": 764,
+       "name": "Skeletal Body"
+      },
+      {
+       "id": 765,
+       "name": "Eagle Eyes"
+      },
+      {
+       "id": 766,
+       "name": "Cat Eyes"
+      },
+      {
+       "id": 767,
+       "name": "Personal Poison Resistance"
+      },
+      {
+       "id": 768,
+       "name": "Personal Barkskin"
+      },
+      {
+       "id": 769,
+       "name": "Blurred Body"
+      },
+      {
+       "id": 770,
+       "name": "Burn"
+      },
+      {
+       "id": 771,
+       "name": "Resist Cold"
+      },
+      {
+       "id": 772,
+       "name": "Resist Fire"
+      },
+      {
+       "id": 773,
+       "name": "Quicken Self"
+      },
+      {
+       "id": 774,
+       "name": "Ice Shield"
+      },
+      {
+       "id": 775,
+       "name": "Gooey Water"
+      },
+      {
+       "id": 776,
+       "name": "Personal Mistform"
+      },
+      {
+       "id": 777,
+       "name": "Resist Lightning"
+      },
+      {
+       "id": 778,
+       "name": "Alchemical Transmutation"
+      },
+      {
+       "id": 779,
+       "name": "Personal Stoneskin"
+      },
+      {
+       "id": 780,
+       "name": "Armor of Achilles"
+      },
+      {
+       "id": 781,
+       "name": "Gift of Cheated Fate"
+      },
+      {
+       "id": 782,
+       "name": "Weakness"
+      },
+      {
+       "id": 783,
+       "name": "Enlarge"
+      },
+      {
+       "id": 784,
+       "name": "Mirror Image"
+      },
+      {
+       "id": 785,
+       "name": "Blur"
+      },
+      {
+       "id": 786,
+       "name": "Fire Resistance"
+      },
+      {
+       "id": 787,
+       "name": "Immolation"
+      },
+      {
+       "id": 788,
+       "name": "Inner Sun"
+      },
+      {
+       "id": 789,
+       "name": "Protective Winds"
+      },
+      {
+       "id": 790,
+       "name": "Mist"
+      },
+      {
+       "id": 791,
+       "name": "Cold Resistance"
+      },
+      {
+       "id": 792,
+       "name": "Freeze"
+      },
+      {
+       "id": 793,
+       "name": "Lightning Resistance"
+      },
+      {
+       "id": 794,
+       "name": "Personal Ironskin"
+      },
+      {
+       "id": 795,
+       "name": "Earth Meld"
+      },
+      {
+       "id": 796,
+       "name": "Body Ethereal"
+      },
+      {
+       "id": 797,
+       "name": "Gift of Cat Eyes"
+      },
+      {
+       "id": 798,
+       "name": "Barkskin"
+      },
+      {
+       "id": 799,
+       "name": "Animate Tree"
+      },
+      {
+       "id": 800,
+       "name": "Torpor"
+      },
+      {
+       "id": 801,
+       "name": "Mossbody"
+      },
+      {
+       "id": 802,
+       "name": "Displace Body"
+      },
+      {
+       "id": 803,
+       "name": "Group Blur"
+      },
+      {
+       "id": 919,
+       "name": "Summon Cave Grubs"
+      },
+      {
+       "id": 921,
+       "name": "Summon Animals"
+      },
+      {
+       "id": 922,
+       "name": "Summon Sea Dogs"
+      },
+      {
+       "id": 924,
+       "name": "Spirit Curse"
+      },
+      {
+       "id": 925,
+       "name": "Shadow Servant"
+      },
+      {
+       "id": 1260,
+       "name": "Desiccation"
+      },
+      {
+       "id": 1261,
+       "name": "Farstrike"
+      },
+      {
+       "id": 1263,
+       "name": "Communion Master"
+      },
+      {
+       "id": 1264,
+       "name": "Communion Slave"
+      },
+      {
+       "id": 1265,
+       "name": "Horror Mark"
+      },
+      {
+       "id": 1266,
+       "name": "Dust to Dust"
+      },
+      {
+       "id": 1267,
+       "name": "Decay"
+      },
+      {
+       "id": 1269,
+       "name": "Seven Year Fever"
+      },
+      {
+       "id": 1270,
+       "name": "Fascination"
+      },
+      {
+       "id": 1271,
+       "name": "Personal Luck"
+      },
+      {
+       "id": 1272,
+       "name": "Curse"
+      },
+      {
+       "id": 1273,
+       "name": "Bonds of Fire"
+      },
+      {
+       "id": 1274,
+       "name": "Battle Fury"
+      },
+      {
+       "id": 1275,
+       "name": "Steal Breath"
+      },
+      {
+       "id": 1276,
+       "name": "Calm Emotions"
+      },
+      {
+       "id": 1277,
+       "name": "Scrying Pool"
+      },
+      {
+       "id": 1278,
+       "name": "Returning"
+      },
+      {
+       "id": 1279,
+       "name": "Mind Burn"
+      },
+      {
+       "id": 1280,
+       "name": "Beast Fury"
+      },
+      {
+       "id": 1281,
+       "name": "Sleep"
+      },
+      {
+       "id": 1506,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1507,
+       "name": "Attunement to the Ark"
+      },
+      {
+       "id": 1636,
+       "name": "Burn the Ground"
+      },
+      {
+       "id": 1687,
+       "name": "Burn the Library"
+      },
+      {
+       "id": 1860,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1861,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 1862,
+       "name": "Tribute to the League"
+      },
+      {
+       "id": 2582,
+       "name": "Summon Crocodiles"
+      },
+      {
+       "id": 2962,
+       "name": "World Meditation"
+      },
+      {
+       "id": 2963,
+       "name": "Great Slumber"
+      },
+      {
+       "id": 2974,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2975,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2976,
+       "name": "Geodetic Pathways"
+      },
+      {
+       "id": 2978,
+       "name": "Dolmen Gate"
+      },
+      {
+       "id": 2985,
+       "name": "World Shard"
+      },
+      {
+       "id": 2986,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2987,
+       "name": "Ancient Tumulus"
+      },
+      {
+       "id": 2988,
+       "name": "Ageless Cromlech"
+      },
+      {
+       "id": 2989,
+       "name": "Astral Megalith"
+      },
+      {
+       "id": 2990,
+       "name": "Ubiquitous Crystal"
+      },
+      {
+       "id": 3095,
+       "name": "Supreme Architecture"
+      },
+      {
+       "id": 3098,
+       "name": "Carve Monumental Quarry"
+      }
+     ]
+    },
+    "modnat_226:units": {
+     "79": {
+      "Marverni Noble Warrior": 25,
+      "Marverni Chieftain": 1,
+      "Marverni Slinger": 10,
+      "Boar Lord": 1,
+      "Imp": 1,
+      "Elder Stone": 1,
+      "Ageless Cromlech": 1,
+      "Wise Figure": 1,
+      "Singing Stone": 22,
+      "Menhir": 8,
+      "Cairn": 1,
+      "Druid Heresiarch": 1,
+      "Dolmen": 1
+     }
+    },
+    "modnat_226:commanders": [
+     [
+      "Ageless Cromlech",
+      79
+     ],
+     [
+      "Boar Lord",
+      79
+     ],
+     [
+      "Cairn",
+      79
+     ],
+     [
+      "Dolmen",
+      79
+     ],
+     [
+      "Druid Heresiarch",
+      79
+     ],
+     [
+      "Elder Stone",
+      79
+     ],
+     [
+      "Marverni Chieftain",
+      79
+     ],
+     [
+      "Wise Figure",
+      79
+     ]
+    ],
+    "modnat_226:gold": 2372
+   },
+   "hosted": true,
+   "turn_after": 10,
+   "rejected": [],
+   "illegal_recruits": [],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ai_recruitcom: frt 1, minunits 10, gold 421, gb 27, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 421, gb 27, lnr -1",
+    "ai_recruit: gold 421/4000, gb 27, lnr -1",
+    "ai_recruit: gold 421/500, gb 27, lnr 104",
+    " ai_recruit: t33 'Homunculus Soldier' 19@7",
+    "ai_recruitcom: frt 1, minunits 0, gold 288, gb 27, lnr -1",
+    "ai_recruit: gold 288/500, gb 27, lnr 104",
+    "ai_recruit: gold 288/1000, gb 27, lnr -1",
+    "ai_recruit: gold 288/1000, gb 27, lnr -1",
+    "research school p180 sc5 s0 (t 0, minl 1)",
+    "research school p180 sc2 s0 (t 1, minl 1)",
+    "ai_recruitcom: frt 1, minunits 10, gold 898, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 808, gb 24, lnr -1",
+    "ai_recruit: gold 808/500, gb 24, lnr 5",
+    " ai_recruit: t2 'Knossian Spearman' 7@10",
+    "ai_recruitcom: frt 1, minunits 0, gold 738, gb 24, lnr -1",
+    "ai_recruit: gold 233/500, gb 24, lnr 5",
+    " ai_recruit: t8 'Knossian Raider' 18@10",
+    "ai_recruit: gold 53/1000, gb 24, lnr -1",
+    "ai_recruit: gold 53/1000, gb 24, lnr -1",
+    "ai_recruitcom: frt 1, minunits 10, gold 718, gb 24, lnr -1",
+    "ai_recruitcom: frt 0, minunits 10, gold 528, gb 24, lnr -1",
+    "ai_recruit: gold 483/4000, gb 24, lnr -1",
+    "ai_recruit: gold 302/500, gb 24, lnr 20",
+    "ai_recruitcom: frt 1, minunits 0, gold 302, gb 24, lnr -1",
+    "ai_recruit: gold 302/500, gb 24, lnr 20",
+    "ai_recruit: gold 302/1000, gb 24, lnr -1",
+    "ai_recruit: gold 302/1000, gb 24, lnr -1",
+    " ai_recruit: t2 'Warrior of the Clouds' 11@2",
+    "msg to 23: 'Research in Construction is completed",
+    "msg to 23: 'Construction has been researched to level 2.",
+    "msg to 23: 'Next to be researched is Blood Magic level 1.'",
+    "msg to 226: 'Research in Alteration is completed",
+    "msg to 226: 'Alteration has been researched to level 3.",
+    "msg to 226: 'Next to be researched is Alteration level 4.'",
+    "msg to 229: 'Research in Conjuration is completed",
+    "msg to 229: 'Conjuration has been researched to level 2.",
+    "msg to 229: 'Nothing next in research queue.'",
+    "dedicated researcher: Its-Feathers-Night the Manflayer Bird"
+   ]
+  }
+ ],
+ "findings": {
+  "modnat_181": [
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_COMMANDER_POINTS",
+     "message": "Makedonian Captain costs 1 commander points; province 61 (Fortress: 2 a month, 0 stored, 2 queued ahead): it waits in the queue and arrives in about 2 months (points carry over)",
+     "hint": "leave it queued: removing it loses the points gathered so far; commanders queued behind it wait too",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "recruit.commander_points",
+     "data": {
+      "points_needed": 1,
+      "points_evidence": "confirmed",
+      "points_queued_ahead": 2,
+      "points_stored": 0,
+      "points_per_month": 2,
+      "per_month_evidence": "hypothesis",
+      "where": "Fortress: 2 a month",
+      "months": 2,
+      "lab": true
+     }
+    }
+   ],
+   [
+    "recruit",
+    {
+     "code": "RECRUIT_COMMANDER_POINTS",
+     "message": "Makedonian Scout costs 1 commander points; province 61 (Fortress: 2 a month, 0 stored, 3 queued ahead): it waits in the queue and arrives in about 2 months (points carry over)",
+     "hint": "leave it queued: removing it loses the points gathered so far; commanders queued behind it wait too",
+     "severity": "warning",
+     "evidence": "hypothesis",
+     "rule": "recruit.commander_points",
+     "data": {
+      "points_needed": 1,
+      "points_evidence": "confirmed",
+      "points_queued_ahead": 3,
+      "points_stored": 0,
+      "points_per_month": 2,
+      "per_month_evidence": "hypothesis",
+      "where": "Fortress: 2 a month",
+      "months": 2,
+      "lab": true
+     }
+    }
+   ]
+  ],
+  "modnat_226": []
+ }
+}

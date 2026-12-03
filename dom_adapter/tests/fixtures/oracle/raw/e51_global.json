@@ -1,0 +1,965 @@
+{
+ "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\ulm60",
+ "start": {
+  "turn": 76,
+  "mage": {
+   "magic": {
+    "astral": 3,
+    "death": 4,
+    "nature": 4,
+    "glamour": 1
+   },
+   "order": {
+    "code": 0,
+    "name": "defend",
+    "parameter": 52,
+    "param2": 0,
+    "param3": 0
+   },
+   "ritual": null,
+   "location": null
+  },
+  "gems": {
+   "fire": 12,
+   "air": 72,
+   "water": 34,
+   "earth": 31,
+   "astral": 44,
+   "death": 118,
+   "nature": 130,
+   "glamour": 110,
+   "blood": 0
+  },
+  "enchantments": [
+   {
+    "spell": {
+     "id": 937,
+     "name": "Tapestry of Dreams"
+    },
+    "nation": {
+     "id": 57,
+     "name": "Man"
+    },
+    "province": {
+     "id": 15,
+     "name": "Old Land"
+    },
+    "_unconfirmed": {
+     "months": 1,
+     "argument": 138
+    }
+   },
+   {
+    "spell": {
+     "id": 1277,
+     "name": "Scrying Pool"
+    },
+    "nation": {
+     "id": 57,
+     "name": "Man"
+    },
+    "province": {
+     "id": 7,
+     "name": "Black Gorge"
+    },
+    "_unconfirmed": {
+     "months": 1,
+     "argument": 36
+    }
+   }
+  ],
+  "enchantments_raw": [
+   {
+    "index": 0,
+    "sentinel": 12546,
+    "unk_2": 4961,
+    "unk_4": 0,
+    "argument": 138,
+    "spell": 937,
+    "nation": 57,
+    "province": 15,
+    "months": 1,
+    "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+   },
+   {
+    "index": 1,
+    "sentinel": 12546,
+    "unk_2": 933,
+    "unk_4": 0,
+    "argument": 36,
+    "spell": 1277,
+    "nation": 57,
+    "province": 7,
+    "months": 1,
+    "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+   }
+  ],
+  "messages": [
+   "Research in Evocation is completed\n\nEvocation has been researched to level 8.\nNext to be researched is Construction level 9.",
+   "Gravesoul was the victim of an assassination attempt.\nThe attack occured while Gravesoul was alone in one of the mansion's bedrooms.",
+   "Alaric was the victim of an assassination attempt.\nThe attack occured when Alaric went outside during the night.",
+   "There was a battle in Debrithia.\n\nMan attacked R'lyeh and won.\n",
+   "There was a battle in Tesifon.\n\nOur patrolling forces have been beaten by the enemy, but we still have our fortress.\n",
+   "An unexpected event has occured in Sofekte.\n\nA local sect has flourished. Their leader preaches that labor is for the wicked.##EFFDominion +-2\nSloth +3\nProvince resource +-5\n",
+   "A very deadly disease is spreading in Ulm. 2580 people have died and 11 military units have been affected.",
+   "Rodoald was discovered and attacked in Man",
+   "A sneaking enemy was discovered by the local militia and shortly after we attacked with our forces in Greendale.",
+   "We are under siege in C'tis, but the enemy cannot harm our walls.",
+   "We are under siege in Debrithia and our walls are damaged.",
+   "We are under siege in Tesifon and our walls are damaged."
+  ]
+ },
+ "months": [
+  {
+   "step": "empower",
+   "orders": [
+    {
+     "kind": "empower",
+     "cnr": 173,
+     "path": "nature"
+    }
+   ],
+   "write": "debited",
+   "findings": [
+    [
+     "empower",
+     {
+      "code": "EMPOWER_COST",
+      "message": "empower nature 4 -> 5: 75 nature gems leave the pool now (130 in it)",
+      "hint": "another order for this commander gives them back",
+      "severity": "warning",
+      "evidence": "hypothesis",
+      "rule": "special.empower_cost",
+      "data": {
+       "path": "nature",
+       "from": 4,
+       "to": 5,
+       "gems": 75,
+       "pool": 130,
+       "price": {
+        "amount": 75,
+        "currency": "nature",
+        "evidence": "hypothesis",
+        "source": "empower 4 -> 5: 15 x 5 (manual; game screen for a first level, 1 -> 2 and 2 -> 3)"
+       }
+      }
+     }
+    ]
+   ],
+   "warnings": [],
+   "patches": [
+    "{'kind': 'empower', 'target': 'commander 173 Odin', 'changes': {'order': [0, 5], 'parameter': [52, 6], 'nature': [130, 55]}}"
+   ],
+   "written_order": {
+    "parameter": 6,
+    "param2": 0,
+    "param3": 0,
+    "param4": 0,
+    "param5": 0,
+    "order": 5
+   },
+   "gems_in_2h": {
+    "fire": 12,
+    "air": 72,
+    "water": 34,
+    "earth": 31,
+    "astral": 44,
+    "death": 118,
+    "nature": 55,
+    "glamour": 110,
+    "blood": 0
+   },
+   "before": {
+    "turn": 76,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 4,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 52,
+      "param2": 0,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 12,
+     "air": 72,
+     "water": 34,
+     "earth": 31,
+     "astral": 44,
+     "death": 118,
+     "nature": 130,
+     "glamour": 110,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      "nation": {
+       "id": 57,
+       "name": "Man"
+      },
+      "province": {
+       "id": 15,
+       "name": "Old Land"
+      },
+      "_unconfirmed": {
+       "months": 1,
+       "argument": 138
+      }
+     },
+     {
+      "spell": {
+       "id": 1277,
+       "name": "Scrying Pool"
+      },
+      "nation": {
+       "id": 57,
+       "name": "Man"
+      },
+      "province": {
+       "id": 7,
+       "name": "Black Gorge"
+      },
+      "_unconfirmed": {
+       "months": 1,
+       "argument": 36
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 0,
+      "sentinel": 12546,
+      "unk_2": 4961,
+      "unk_4": 0,
+      "argument": 138,
+      "spell": 937,
+      "nation": 57,
+      "province": 15,
+      "months": 1,
+      "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+     },
+     {
+      "index": 1,
+      "sentinel": 12546,
+      "unk_2": 933,
+      "unk_4": 0,
+      "argument": 36,
+      "spell": 1277,
+      "nation": 57,
+      "province": 7,
+      "months": 1,
+      "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Research in Evocation is completed\n\nEvocation has been researched to level 8.\nNext to be researched is Construction level 9.",
+     "Gravesoul was the victim of an assassination attempt.\nThe attack occured while Gravesoul was alone in one of the mansion's bedrooms.",
+     "Alaric was the victim of an assassination attempt.\nThe attack occured when Alaric went outside during the night.",
+     "There was a battle in Debrithia.\n\nMan attacked R'lyeh and won.\n",
+     "There was a battle in Tesifon.\n\nOur patrolling forces have been beaten by the enemy, but we still have our fortress.\n",
+     "An unexpected event has occured in Sofekte.\n\nA local sect has flourished. Their leader preaches that labor is for the wicked.##EFFDominion +-2\nSloth +3\nProvince resource +-5\n",
+     "A very deadly disease is spreading in Ulm. 2580 people have died and 11 military units have been affected.",
+     "Rodoald was discovered and attacked in Man",
+     "A sneaking enemy was discovered by the local militia and shortly after we attacked with our forces in Greendale.",
+     "We are under siege in C'tis, but the enemy cannot harm our walls.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "GetModInfo",
+    "ParseModInfo 0 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6.dm'",
+    "ParseModInfo 1 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_0.dm'",
+    "ParseModInfo 3 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_1.dm'",
+    "ParseModInfo 4 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_10.dm'",
+    "ParseModInfo 5 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_11.dm'",
+    "ParseModInfo 6 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_12.dm'",
+    "ParseModInfo 7 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_13.dm'",
+    "ParseModInfo 8 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_14.dm'",
+    "ParseModInfo 9 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_15.dm'",
+    "ParseModInfo 10 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_16.dm'",
+    "ParseModInfo 11 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17.dm'",
+    "ParseModInfo 12 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17_1.dm'",
+    "ParseModInfo 13 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_2.dm'",
+    "ParseModInfo 14 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_3.dm'",
+    "ParseModInfo 15 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_4.dm'",
+    "ParseModInfo 16 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_5.dm'",
+    "ParseModInfo 17 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_6.dm'",
+    "ParseModInfo 18 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_7.dm'",
+    "ParseModInfo 19 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_8.dm'",
+    "ParseModInfo 20 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_9.dm'",
+    "  ritual boost items",
+    "airit: Branwem final cast spl Summon Gryphons (good 118  vis 9)",
+    "airit: Brangwen final cast spl Tapestry of Dreams (good 89  vis 4)",
+    "airit: Mamor final cast spl Call of the Winds (good 27  vis 8)",
+    "airit: Fuamnach final cast spl Scrying Pool (good 11  vis 2)",
+    "airit: Gunhild final cast spl Scrying Pool (good 24  vis 2)",
+    "  ritual boost items",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Vonones final cast spl Spirit Mastery (good 108  vis 4)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Taharka final cast spl Summon Sea Serpent (good 84  vis 4)",
+    "airit: Specado final cast spl Awaken Vine Men (good 86  vis 1)",
+    "airit: Graveschreech final cast spl Summon Ghosts (good 62  vis 10)",
+    "msg to 89: 'Research in Enchantment is completed",
+    "msg to 89: 'Enchantment has been researched to level 4.",
+    "msg to 89: 'Next to be researched is Enchantment level 5.'",
+    "msg to 60: 'Odin successfully empowered himself in Nature. '",
+    "msg to 89: 'Specado has cast Awaken Vine Men.",
+    "msg to 57: 'Brangwen has cast Tapestry of Dreams.",
+    "newench 138 by Brangwen the Blind One (unr 4961, hp 7, lnr 14)",
+    "created land ench 2 Tapestry of Dreams (might 0) (turnsleft 2)",
+    "msg to 89: 'Taharka has cast Summon Sea Serpent.",
+    "msg to 89: 'Graveschreech has cast Summon Ghosts.",
+    "rebirth: p60 (rebirth 0, prison 0) has god Odin the Allfather (unr 4659, hp 118, lnr 49)",
+    "===== Oltarnees the Star Child cast spell (spellscast 0, ideal 1)",
+    " Oltarnees the Star Child cast spell (favspell Body Ethereal) (mayusegems 1, choices 11)",
+    "castspell: cnr70 spl796 (Body Ethereal) vis0 x1 y1 spldmg134217728",
+    "castspell: aoe 1, prec 10, hit 1,1",
+    "===== Oltarnees the Star Child cast spell (spellscast 0, ideal 1)",
+    " Oltarnees the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 11)",
+    "castspell: cnr70 spl781 (Gift of Cheated Fate) vis0 x1 y1 spldmg1",
+    "castspell: aoe 1, prec 10, hit 1,1",
+    "===== Oltarnees the Star Child cast spell (spellscast 0, ideal 1)",
+    " Oltarnees the Star Child cast spell (favspell Mind Burn) (mayusegems 1, choices 11)",
+    "castspell: cnr70 spl1279 (Mind Burn) vis1 x7 y1 spldmg1010"
+   ],
+   "after": {
+    "turn": 77,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 5,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 6,
+      "param2": 0,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 15,
+     "air": 80,
+     "water": 38,
+     "earth": 44,
+     "astral": 49,
+     "death": 122,
+     "nature": 60,
+     "glamour": 115,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      "nation": {
+       "id": 57,
+       "name": "Man"
+      },
+      "province": {
+       "id": 22,
+       "name": "The Silver Wall"
+      },
+      "_unconfirmed": {
+       "months": 1,
+       "argument": 138
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 2,
+      "sentinel": 12546,
+      "unk_2": 4961,
+      "unk_4": 0,
+      "argument": 138,
+      "spell": 937,
+      "nation": 57,
+      "province": 22,
+      "months": 1,
+      "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Odin successfully empowered himself in Nature. ",
+     "Theoderik was the victim of an assassination attempt.\nThe attack occured while Theoderik was outside, far away from prying ears.",
+     "There was a battle in Feral Woods.\n\nOur military force has been beaten by a stronger force from R'lyeh. The enemy now controls our province.\n",
+     "There was a battle in Windsong Forest.\n\nOur forces defeated the attacking force from R'lyeh.\n",
+     "An unexpected event has occured in Titansbreath Peaks.\n\nRaiders from the sea are harrying coastal settlements.##EFFUnrest +30\n",
+     "An unexpected event has occured in Halbathria.\n\nA magnificent statue was raised in the honor of Odin, God of the Wildlife, the Carpenter of the Insides.##EFFDominion +4\nOrder +1\n",
+     "There was a battle in C'tis.\n\nIndependents attacked R'lyeh but was defeated.\n",
+     "A very deadly disease is spreading in C'tis. 1980 people have died.",
+     "We are under siege in C'tis, but the enemy cannot harm our walls.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged."
+    ]
+   }
+  },
+  {
+   "step": "cast",
+   "orders": [
+    {
+     "kind": "cast_ritual",
+     "cnr": 173,
+     "spell": 846
+    }
+   ],
+   "write": "debited",
+   "findings": [],
+   "warnings": [],
+   "patches": [
+    "{'kind': 'cast_ritual', 'target': 'commander 173 Odin', 'changes': {'order': [0, 9], 'parameter': [6, 846], 'param2': [0, 50], 'param4': [0, -1], 'param5': [0, -1], 'nature': [60, 10]}}"
+   ],
+   "written_order": {
+    "parameter": 846,
+    "param2": 50,
+    "param3": 0,
+    "param4": -1,
+    "param5": -1,
+    "order": 9
+   },
+   "gems_in_2h": {
+    "fire": 15,
+    "air": 80,
+    "water": 38,
+    "earth": 44,
+    "astral": 49,
+    "death": 122,
+    "nature": 10,
+    "glamour": 115,
+    "blood": 0
+   },
+   "before": {
+    "turn": 77,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 5,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 6,
+      "param2": 0,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 15,
+     "air": 80,
+     "water": 38,
+     "earth": 44,
+     "astral": 49,
+     "death": 122,
+     "nature": 60,
+     "glamour": 115,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 937,
+       "name": "Tapestry of Dreams"
+      },
+      "nation": {
+       "id": 57,
+       "name": "Man"
+      },
+      "province": {
+       "id": 22,
+       "name": "The Silver Wall"
+      },
+      "_unconfirmed": {
+       "months": 1,
+       "argument": 138
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 2,
+      "sentinel": 12546,
+      "unk_2": 4961,
+      "unk_4": 0,
+      "argument": 138,
+      "spell": 937,
+      "nation": 57,
+      "province": 22,
+      "months": 1,
+      "unk_16": "00000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Odin successfully empowered himself in Nature. ",
+     "Theoderik was the victim of an assassination attempt.\nThe attack occured while Theoderik was outside, far away from prying ears.",
+     "There was a battle in Feral Woods.\n\nOur military force has been beaten by a stronger force from R'lyeh. The enemy now controls our province.\n",
+     "There was a battle in Windsong Forest.\n\nOur forces defeated the attacking force from R'lyeh.\n",
+     "An unexpected event has occured in Titansbreath Peaks.\n\nRaiders from the sea are harrying coastal settlements.##EFFUnrest +30\n",
+     "An unexpected event has occured in Halbathria.\n\nA magnificent statue was raised in the honor of Odin, God of the Wildlife, the Carpenter of the Insides.##EFFDominion +4\nOrder +1\n",
+     "There was a battle in C'tis.\n\nIndependents attacked R'lyeh but was defeated.\n",
+     "A very deadly disease is spreading in C'tis. 1980 people have died.",
+     "We are under siege in C'tis, but the enemy cannot harm our walls.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "GetModInfo",
+    "ParseModInfo 0 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6.dm'",
+    "ParseModInfo 1 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_0.dm'",
+    "ParseModInfo 3 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_1.dm'",
+    "ParseModInfo 4 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_10.dm'",
+    "ParseModInfo 5 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_11.dm'",
+    "ParseModInfo 6 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_12.dm'",
+    "ParseModInfo 7 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_13.dm'",
+    "ParseModInfo 8 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_14.dm'",
+    "ParseModInfo 9 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_15.dm'",
+    "ParseModInfo 10 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_16.dm'",
+    "ParseModInfo 11 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17.dm'",
+    "ParseModInfo 12 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17_1.dm'",
+    "ParseModInfo 13 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_2.dm'",
+    "ParseModInfo 14 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_3.dm'",
+    "ParseModInfo 15 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_4.dm'",
+    "ParseModInfo 16 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_5.dm'",
+    "ParseModInfo 17 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_6.dm'",
+    "ParseModInfo 18 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_7.dm'",
+    "ParseModInfo 19 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_8.dm'",
+    "ParseModInfo 20 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_9.dm'",
+    "  ritual boost items",
+    "ritualtarget spl986 (At the End of the Rainbow)",
+    "airit: Branwem final cast spl At the End of the Rainbow (good 66  vis 3)",
+    "airit: Mamor final cast spl Contact Draconians (good 120  vis 20)",
+    "airit: Danu final cast spl Summon Ogres (good 4  vis 7)",
+    "airit: Igraine final cast spl Clockwork Soldiers (good 65  vis 4)",
+    "  ritual boost items",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Kubrat final cast spl Summon Sea Dogs (good 47  vis 2)",
+    "airit: Naric final cast spl Awaken Vine Men (good 9  vis 1)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl952 (Dark Knowledge)",
+    "airit: Graveschreech final cast spl Dark Knowledge (good 116  vis 4)",
+    "msg to 89: 'Research in Enchantment is completed",
+    "msg to 89: 'Enchantment has been researched to level 5.",
+    "msg to 89: 'Kubrat has cast Summon Sea Dogs.",
+    "  com173(Odin) is casting spell Mother Oak (846) (a2=50, a3=0)",
+    "Labspell: Odin casts Mother Oak (loops 1)",
+    "msg to 60: 'Odin has cast Mother Oak.",
+    "newench 46 by Odin the Allfather (unr 4659, hp 118, lnr 49)",
+    "  created global ench 0 Mother Oak (might 1)",
+    "msg to bad msgnbr -1: 'Odin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.'",
+    "The possession of this oak is surely a sign that Odin,  the Carpenter of the Insides is the rightful ruler of this world, thus the oak must burn.'",
+    "msg to bad msgnbr -1: 'Odin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.'",
+    "The possession of this oak is surely a sign that Odin, God of the Wildlife is the rightful ruler of this world, thus the oak must burn.'",
+    "msg to bad msgnbr -1: 'Odin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.'",
+    "The possession of this oak is surely a sign that Odin, God of the Wildlife is the rightful ruler of this world, thus the oak must burn.'",
+    "msg to bad msgnbr -1: 'Odin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.'",
+    "The possession of this oak is surely a sign that Odin, God of the Wildlife is the rightful ruler of this world, thus the oak must burn.'",
+    "msg to bad msgnbr -1: 'Odin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.'"
+   ],
+   "after": {
+    "turn": 78,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 5,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 846,
+      "param2": 50,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 18,
+     "air": 88,
+     "water": 42,
+     "earth": 57,
+     "astral": 54,
+     "death": 126,
+     "nature": 25,
+     "glamour": 120,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 846,
+       "name": "Mother Oak"
+      },
+      "nation": {
+       "id": 60,
+       "name": "Ulm"
+      },
+      "province": {
+       "id": 49,
+       "name": "Ulm"
+      },
+      "_unconfirmed": {
+       "months": 999,
+       "argument": 46
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 0,
+      "sentinel": 12546,
+      "unk_2": 4659,
+      "unk_4": 0,
+      "argument": 46,
+      "spell": 846,
+      "nation": 60,
+      "province": 49,
+      "months": 999,
+      "unk_16": "01000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Odin has cast Mother Oak.\n\nA global enchantment for Odin.\n\nOdin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.",
+     "Ruprecht was the victim of an assassination attempt.\nThe attack occured while Ruprecht was sleeping in one of the mansion's bedrooms.",
+     "There was a battle in Windsong Forest.\n\nOur forces defeated the attacking force from R'lyeh.\n",
+     "An unexpected event has occured in Ulm.\n\nAn unknown benefactor donated a gold statue crafted in the honor of Odin, God of the Wildlife to the local temple. It was swiftly melted and stamped into gold coins.##EFFGold +1403\n",
+     "An unexpected event has occured in Carrion Mire.\n\nSomething has gone quite wrong in the arcane laboratory. Magical energies were released, shrinking one of your mages!##EFFKonrad the Master Smith was wounded\n",
+     "A very deadly disease is spreading in Bright Woods. 950 people have died.",
+     "We are under siege in C'tis and our walls are damaged.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged.",
+     "A new famous Hero!\n\nStories of Gravesoul's brave deeds and his heroic quickness are now told by bards and storytellers all over the world."
+    ]
+   }
+  },
+  {
+   "step": "recast",
+   "orders": [
+    {
+     "kind": "cast_ritual",
+     "cnr": 173,
+     "spell": 846
+    }
+   ],
+   "write": "debited",
+   "findings": [
+    [
+     "cast_ritual",
+     {
+      "code": "NOT_ENOUGH_GEMS",
+      "message": "Mother Oak needs 50 nature gems, lab has 25",
+      "hint": "",
+      "severity": "error",
+      "evidence": "confirmed",
+      "rule": "rituals.gems",
+      "data": {
+       "gems": {
+        "amount": 50,
+        "currency": "nature",
+        "evidence": "confirmed",
+        "source": "spells.csv gemcost (minimum; user 2026-11-08)"
+       },
+       "pool": 25
+      }
+     }
+    ]
+   ],
+   "warnings": [],
+   "patches": [
+    "{'kind': 'cast_ritual', 'target': 'commander 173 Odin', 'changes': {'order': [0, 9], 'nature': [25, -25]}}"
+   ],
+   "written_order": {
+    "parameter": 846,
+    "param2": 50,
+    "param3": 0,
+    "param4": -1,
+    "param5": -1,
+    "order": 9
+   },
+   "gems_in_2h": {
+    "fire": 18,
+    "air": 88,
+    "water": 42,
+    "earth": 57,
+    "astral": 54,
+    "death": 126,
+    "nature": -25,
+    "glamour": 120,
+    "blood": 0
+   },
+   "before": {
+    "turn": 78,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 5,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 846,
+      "param2": 50,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 18,
+     "air": 88,
+     "water": 42,
+     "earth": 57,
+     "astral": 54,
+     "death": 126,
+     "nature": 25,
+     "glamour": 120,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 846,
+       "name": "Mother Oak"
+      },
+      "nation": {
+       "id": 60,
+       "name": "Ulm"
+      },
+      "province": {
+       "id": 49,
+       "name": "Ulm"
+      },
+      "_unconfirmed": {
+       "months": 999,
+       "argument": 46
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 0,
+      "sentinel": 12546,
+      "unk_2": 4659,
+      "unk_4": 0,
+      "argument": 46,
+      "spell": 846,
+      "nation": 60,
+      "province": 49,
+      "months": 999,
+      "unk_16": "01000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Odin has cast Mother Oak.\n\nA global enchantment for Odin.\n\nOdin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.",
+     "Ruprecht was the victim of an assassination attempt.\nThe attack occured while Ruprecht was sleeping in one of the mansion's bedrooms.",
+     "There was a battle in Windsong Forest.\n\nOur forces defeated the attacking force from R'lyeh.\n",
+     "An unexpected event has occured in Ulm.\n\nAn unknown benefactor donated a gold statue crafted in the honor of Odin, God of the Wildlife to the local temple. It was swiftly melted and stamped into gold coins.##EFFGold +1403\n",
+     "An unexpected event has occured in Carrion Mire.\n\nSomething has gone quite wrong in the arcane laboratory. Magical energies were released, shrinking one of your mages!##EFFKonrad the Master Smith was wounded\n",
+     "A very deadly disease is spreading in Bright Woods. 950 people have died.",
+     "We are under siege in C'tis and our walls are damaged.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged.",
+     "A new famous Hero!\n\nStories of Gravesoul's brave deeds and his heroic quickness are now told by bards and storytellers all over the world."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Ulm",
+     "gold": 0,
+     "gems": 13,
+     "items": 0
+    }
+   ],
+   "log": [
+    "GetModInfo",
+    "ParseModInfo 0 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6.dm'",
+    "ParseModInfo 1 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_0.dm'",
+    "ParseModInfo 3 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_1.dm'",
+    "ParseModInfo 4 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_10.dm'",
+    "ParseModInfo 5 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_11.dm'",
+    "ParseModInfo 6 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_12.dm'",
+    "ParseModInfo 7 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_13.dm'",
+    "ParseModInfo 8 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_14.dm'",
+    "ParseModInfo 9 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_15.dm'",
+    "ParseModInfo 10 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_16.dm'",
+    "ParseModInfo 11 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17.dm'",
+    "ParseModInfo 12 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_17_1.dm'",
+    "ParseModInfo 13 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_2.dm'",
+    "ParseModInfo 14 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_3.dm'",
+    "ParseModInfo 15 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_4.dm'",
+    "ParseModInfo 16 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_5.dm'",
+    "ParseModInfo 17 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_6.dm'",
+    "ParseModInfo 18 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_7.dm'",
+    "ParseModInfo 19 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_8.dm'",
+    "ParseModInfo 20 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3539874770' '3539874770' 'DomEnhanced2_9.dm'",
+    "Ulm had an unexplainable increase of wealth (gold 0, gems 13, items 0) this turn. This could be caused by cheating.",
+    "  ritual boost items",
+    "airit: Cama final cast spl Scrying Pool (good 21  vis 2)",
+    "airit: Fuamnach final cast spl Scrying Pool (good 1  vis 2)",
+    "airit: Judith final cast spl Scrying Pool (good 18  vis 2)",
+    "airit: Igraine final cast spl Clockwork Soldiers (good 32  vis 4)",
+    "airit: Airmid final cast spl Summon Cave Drake (good 117  vis 4)",
+    "airit: Morgana final cast spl Scrying Pool (good 15  vis 2)",
+    "  ritual boost items",
+    "airit: Vonones final cast spl Summon Ghosts (good 158  vis 10)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl999 (Voice of Tiamat)",
+    "airit: Ululu final cast spl Summon Sea Serpent (good 96  vis 4)",
+    "airit: Zenig Aphorat final cast spl Ritual of Returning (good 745  vis 3)",
+    "airit: Pulu final cast spl Ritual of Returning (good 90  vis 3)",
+    "airit: Mamor final cast spl Ritual of Returning (good 116  vis 3)",
+    "ritualtarget spl999 (Voice of Tiamat)",
+    "airit: Shaddai final cast spl Ritual of Returning (good 124  vis 3)",
+    "airit: Hintal final cast spl Awaken Vine Men (good 66  vis 1)",
+    "airit: Hatheg Klah final cast spl Claymen (good 52  vis 7)",
+    "airit: Quahilutu final cast spl Summon Asp Turtle (good 169  vis 10)",
+    "airit: Shamem final cast spl Summon Sea Dogs (good 59  vis 2)",
+    "airit: Taharka final cast spl Call Krakens (good 52  vis 4)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Utr'taku final cast spl Ritual of Returning (good 70  vis 3)",
+    "airit: Soggoth final cast spl Ritual of Returning (good 124  vis 3)",
+    "airit: Yaqub final cast spl Ritual of Returning (good 124  vis 3)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Cyy Coth final cast spl Ritual of Returning (good 70  vis 3)",
+    "ritualtarget spl971 (Voice of Apsu)",
+    "airit: Graveschreech final cast spl Spirit Mastery (good 72  vis 4)",
+    "msg to 57: 'Next to be researched is Enchantment level 7.'",
+    "msg to 89: 'Shamem has cast Summon Sea Dogs.",
+    "msg to 89: 'Quahilutu has cast Summon Asp Turtle.",
+    "  com60(Shaddai) is casting spell Ritual of Returning (1179) (a2=3, a3=0)"
+   ],
+   "after": {
+    "turn": 79,
+    "mage": {
+     "magic": {
+      "astral": 3,
+      "death": 4,
+      "nature": 5,
+      "glamour": 1
+     },
+     "order": {
+      "code": 0,
+      "name": "defend",
+      "parameter": 846,
+      "param2": 50,
+      "param3": 0
+     },
+     "ritual": null,
+     "location": null
+    },
+    "gems": {
+     "fire": 20,
+     "air": 95,
+     "water": 43,
+     "earth": 70,
+     "astral": 58,
+     "death": 125,
+     "nature": 0,
+     "glamour": 123,
+     "blood": 0
+    },
+    "enchantments": [
+     {
+      "spell": {
+       "id": 846,
+       "name": "Mother Oak"
+      },
+      "nation": {
+       "id": 60,
+       "name": "Ulm"
+      },
+      "province": {
+       "id": 49,
+       "name": "Ulm"
+      },
+      "_unconfirmed": {
+       "months": 999,
+       "argument": 46
+      }
+     }
+    ],
+    "enchantments_raw": [
+     {
+      "index": 0,
+      "sentinel": 12546,
+      "unk_2": 4659,
+      "unk_4": 0,
+      "argument": 46,
+      "spell": 846,
+      "nation": 60,
+      "province": 49,
+      "months": 999,
+      "unk_16": "01000000000000000000000000000000000000000000ffff0000"
+     }
+    ],
+    "messages": [
+     "Message from Host\n\nUlm had an unexplainable increase of wealth (gold 0, gems 13, items 0) this turn. This could be caused by cheating.\n",
+     "Odin has cast Mother Oak.\n\nThe global enchantment overpowered the previously existing Mother Oak and took its place.\n\nA global enchantment for Odin.\n\nOdin, God of the Wildlife, the Carpenter of the Insides has proclaimed that the oak growing in his sacred grove is the Mother Oak, the oak that stands at the heart of the world.",
+     "Your global enchantment was dispelled when another global enchantment was created. ",
+     "Hermann was the victim of an assassination attempt.\nThe attack occured while Hermann was eating at the local tavern.",
+     "Konrad was the victim of an assassination attempt.\nThe attack occured while Konrad was outside, far away from prying ears.",
+     "There was a battle in Windsong Forest.\n\nOur forces defeated the attacking force from R'lyeh.\n",
+     "A very deadly disease is spreading in C'tis. 1840 people have died.",
+     "A sneaking enemy was discovered by the local militia and shortly after we attacked with our forces in Nashen.",
+     "We are under siege in C'tis and our walls are damaged.",
+     "We are under siege in Debrithia and our walls are damaged.",
+     "We are under siege in Tesifon and our walls are damaged.",
+     "Henric the Master Smith died from a disease.\n\nHenric was located in Ulm during the incident."
+    ]
+   }
+  }
+ ]
+}

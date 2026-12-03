@@ -1,0 +1,643 @@
+{
+ "d73": {
+  "written": {
+   "11": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "40": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "120": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "22": [
+    73,
+    0,
+    0,
+    0
+   ]
+  },
+  "in_fort": 6,
+  "no_fort": 22,
+  "before": {
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "walls_arco": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "log": [
+    "fortsiege: lnr 12, ss 61, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "cd_key": []
+  }
+ },
+ "d0": {
+  "written": {
+   "11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "40": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "120": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "22": [
+    73,
+    0,
+    0,
+    0
+   ]
+  },
+  "in_fort": 6,
+  "no_fort": 22,
+  "before": {
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "walls_arco": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "log": [
+    "fortsiege: lnr 12, ss 61, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "cd_key": []
+  }
+ },
+ "dres": {
+  "written": {
+   "11": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "40": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "120": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "22": [
+    73,
+    0,
+    0,
+    0
+   ]
+  },
+  "in_fort": 6,
+  "no_fort": 22,
+  "before": {
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "walls_arco": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "log": [
+    "*** Zanantes the Commander has an invalid host_order 4 (lnr 12, myland 0, myfort 1, lab 1, sneaking 0)",
+    "fortsiege: lnr 12, ss 61, ds 52 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "cd_key": []
+  }
+ },
+ "stay": {
+  "written": {
+   "11": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "40": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "120": [
+    73,
+    0,
+    0,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "22": [
+    73,
+    0,
+    0,
+    0
+   ]
+  },
+  "in_fort": 6,
+  "no_fort": 22,
+  "before": {
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      4,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  "after": {
+   "hosted": true,
+   "walls": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "walls_arco": {
+    "wall_integrity": 0,
+    "siege_defense": 0,
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "commanders": {
+    "11": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "40": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "120": {
+     "province": 12,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    },
+    "6": {
+     "province": 3,
+     "order": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "22": {
+     "province": 8,
+     "order": [
+      73,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "log": [
+    "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+    "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+    "msg to 5: 'The besieged enemy army is about 13 units large. '",
+    "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+   ],
+   "cd_key": []
+  }
+ }
+}

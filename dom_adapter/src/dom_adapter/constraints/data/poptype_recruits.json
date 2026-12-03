@@ -1,0 +1,959 @@
+{
+ "_doc": "What each population type offers for recruitment (independent troops and commanders) and its province defence. Source: torybash/Dom6Browser (GPLv3), src/data/poptypes/vanilla.dm, generated from Dominions6.exe (sha256 d77cd364fe447e85e564cdd9460fcb5591f7e0b2089d6e58e9d2f2d907ee294c, recruit table at 0x3093850); names from the modding manual's poptype table. Transcribed 2026-11-12 (tools/poptype_table_source.txt). Host check: RE_LOG E33, measured/poptypes.json.",
+ "types": {
+  "25": {
+   "name": "Barbarians",
+   "troops": [
+    139,
+    140
+   ],
+   "commanders": [
+    141
+   ],
+   "pd": "141:139x10,140x10"
+  },
+  "26": {
+   "name": "Horse Tribe",
+   "troops": [
+    137
+   ],
+   "commanders": [
+    136
+   ],
+   "pd": "136:137x15"
+  },
+  "27": {
+   "name": "Militia, Archers, Hvy Inf",
+   "troops": [
+    30,
+    17,
+    38
+   ],
+   "commanders": [
+    34,
+    240
+   ],
+   "pd": "34:30x10,17x10,38x5"
+  },
+  "28": {
+   "name": "Militia, Archers, Hvy Inf",
+   "troops": [
+    18,
+    33,
+    39
+   ],
+   "commanders": [
+    35,
+    240
+   ],
+   "pd": "35:33x10,18x10,39x5"
+  },
+  "29": {
+   "name": "Militia, Archers, Hvy Inf",
+   "troops": [
+    31,
+    32,
+    40
+   ],
+   "commanders": [
+    426,
+    36,
+    240
+   ],
+   "pd": "36:32x10,31x10,40x5"
+  },
+  "30": {
+   "name": "Militia, Longbow, Knight",
+   "troops": [
+    30,
+    55,
+    22
+   ],
+   "commanders": [
+    23,
+    240
+   ],
+   "pd": "23:30x20,55x10"
+  },
+  "31": {
+   "name": "Tritons",
+   "troops": [
+    176
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:176x20"
+  },
+  "32": {
+   "name": "Lt Inf, Hvy Inf, X-Bow",
+   "troops": [
+    29,
+    39,
+    47
+   ],
+   "commanders": [
+    35,
+    240
+   ],
+   "pd": "36:29x10,47x10,39x5"
+  },
+  "33": {
+   "name": "Lt Inf, Hvy Inf, X-Bow",
+   "troops": [
+    29,
+    40,
+    48
+   ],
+   "commanders": [
+    36,
+    240
+   ],
+   "pd": "36:29x10,48x10,40x5"
+  },
+  "34": {
+   "name": "Raptors",
+   "troops": [
+    205
+   ],
+   "commanders": [
+    252
+   ],
+   "pd": "252:205x15"
+  },
+  "35": {
+   "name": "Slingers",
+   "troops": [
+    50
+   ],
+   "commanders": [
+    34
+   ],
+   "pd": "34:50x20"
+  },
+  "36": {
+   "name": "Lizards",
+   "troops": [
+    423
+   ],
+   "commanders": [
+    1514
+   ],
+   "pd": "1514:423x15"
+  },
+  "37": {
+   "name": "Woodsmen",
+   "troops": [
+    125,
+    126
+   ],
+   "commanders": [
+    105
+   ],
+   "pd": "105:125x10,126x10"
+  },
+  "38": {
+   "name": "Hoburg",
+   "troops": [
+    483,
+    271,
+    273
+   ],
+   "commanders": [
+    272
+   ],
+   "pd": "272:483x10,273x10"
+  },
+  "39": {
+   "name": "Militia, Archers, Lt Inf",
+   "troops": [
+    18,
+    33,
+    29
+   ],
+   "commanders": [
+    426,
+    34,
+    240
+   ],
+   "pd": "34:18x10,33x10"
+  },
+  "40": {
+   "name": "Amazon, Crystal",
+   "troops": [
+    348,
+    367
+   ],
+   "commanders": [
+    347,
+    346
+   ],
+   "pd": "347:348x15,367x3"
+  },
+  "41": {
+   "name": "Amazon, Garnet",
+   "troops": [
+    351,
+    612
+   ],
+   "commanders": [
+    350,
+    349
+   ],
+   "pd": "350:351x15,612x2"
+  },
+  "42": {
+   "name": "Amazon, Jade",
+   "troops": [
+    354,
+    370
+   ],
+   "commanders": [
+    353,
+    352
+   ],
+   "pd": "353:354x15,370x3"
+  },
+  "43": {
+   "name": "Amazon, Onyx",
+   "troops": [
+    357,
+    369
+   ],
+   "commanders": [
+    356,
+    355
+   ],
+   "pd": "356:357x15,369x3"
+  },
+  "44": {
+   "name": "Troglodytes",
+   "troops": [
+    447
+   ],
+   "commanders": [],
+   "pd": "1616:1615x5"
+  },
+  "45": {
+   "name": "Tritons, Shark Knights",
+   "troops": [
+    175,
+    577,
+    545
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:175x10,577x5"
+  },
+  "46": {
+   "name": "Amber Clan Tritons",
+   "troops": [
+    574,
+    573
+   ],
+   "commanders": [
+    576,
+    575
+   ],
+   "pd": "576:574x10,573x5"
+  },
+  "47": {
+   "name": "X-Bow, Hvy Cavalry",
+   "troops": [
+    49,
+    21
+   ],
+   "commanders": [
+    426,
+    44,
+    240
+   ],
+   "pd": "44:49x10,21x3"
+  },
+  "48": {
+   "name": "Militia, Lt Inf, Hvy Inf",
+   "troops": [
+    30,
+    28,
+    38
+   ],
+   "commanders": [
+    34,
+    240
+   ],
+   "pd": "34:30x10,28x10,38x5"
+  },
+  "49": {
+   "name": "Militia, Lt Inf, Hvy Inf",
+   "troops": [
+    18,
+    28,
+    39
+   ],
+   "commanders": [
+    35,
+    240
+   ],
+   "pd": "35:18x10,28x10,39x5"
+  },
+  "50": {
+   "name": "Militia, Lt Inf, Hvy Inf",
+   "troops": [
+    31,
+    29,
+    40
+   ],
+   "commanders": [
+    426,
+    36,
+    240
+   ],
+   "pd": "36:31x10,29x10,40x5"
+  },
+  "51": {
+   "name": "Militia, Lt Cav, Hvy Cav",
+   "troops": [
+    30,
+    24,
+    20
+   ],
+   "commanders": [
+    46,
+    240
+   ],
+   "pd": "46:30x10,24x10,20x3"
+  },
+  "52": {
+   "name": "Militia, Lt Cav, Hvy Cav",
+   "troops": [
+    18,
+    25,
+    19
+   ],
+   "commanders": [
+    45,
+    240
+   ],
+   "pd": "45:18x10,25x10,19x3"
+  },
+  "53": {
+   "name": "Militia, Lt Cav, Hvy Cav",
+   "troops": [
+    31,
+    26,
+    21
+   ],
+   "commanders": [
+    426,
+    44,
+    240
+   ],
+   "pd": "44:31x10,26x10,21x3"
+  },
+  "54": {
+   "name": "Hvy Inf, Hvy Cavalry",
+   "troops": [
+    38,
+    20
+   ],
+   "commanders": [
+    46,
+    240
+   ],
+   "pd": "46:38x10,20x3"
+  },
+  "55": {
+   "name": "Hvy Inf, Hvy Cavalry",
+   "troops": [
+    39,
+    19
+   ],
+   "commanders": [
+    45,
+    240
+   ],
+   "pd": "45:39x10,19x3"
+  },
+  "56": {
+   "name": "Hvy Inf, Hvy Cavalry",
+   "troops": [
+    40,
+    21
+   ],
+   "commanders": [
+    426,
+    44,
+    240
+   ],
+   "pd": "44:40x10,21x3"
+  },
+  "57": {
+   "name": "Shamblers",
+   "troops": [
+    110,
+    206
+   ],
+   "commanders": [
+    207
+   ],
+   "pd": "207:110x10,206x3"
+  },
+  "58": {
+   "name": "Lt Inf, Hvy Inf, X-Bow",
+   "troops": [
+    29,
+    40,
+    49
+   ],
+   "commanders": [
+    36,
+    240
+   ],
+   "pd": "36:29x10,40x5"
+  },
+  "59": {
+   "name": "Militia, Lt Inf, Archers",
+   "troops": [
+    30,
+    28,
+    17
+   ],
+   "commanders": [
+    34,
+    240
+   ],
+   "pd": "34:30x10,28x10,17x5"
+  },
+  "60": {
+   "name": "Militia, Lt Inf, Archers",
+   "troops": [
+    18,
+    29,
+    33
+   ],
+   "commanders": [
+    35,
+    240
+   ],
+   "pd": "35:18x10,29x10,33x5"
+  },
+  "61": {
+   "name": "Vaettir, Trolls",
+   "troops": [
+    541,
+    282,
+    518
+   ],
+   "commanders": [
+    283
+   ],
+   "pd": "283:541x10,282x5,518x1"
+  },
+  "62": {
+   "name": "Tribals, Deer",
+   "troops": [
+    1595,
+    1594
+   ],
+   "commanders": [
+    1598
+   ],
+   "pd": "1598:1595x10,1594x10"
+  },
+  "63": {
+   "name": "Tritons",
+   "troops": [
+    176,
+    174,
+    175
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:176x10,174x10,175x3"
+  },
+  "64": {
+   "name": "Tritons",
+   "troops": [
+    175,
+    577
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:175x10,577x5"
+  },
+  "65": {
+   "name": "Ichtyids",
+   "troops": [
+    974,
+    975
+   ],
+   "commanders": [
+    976
+   ],
+   "pd": "976:974x10,975x10"
+  },
+  "66": {
+   "name": "Vaettir",
+   "troops": [
+    541,
+    282,
+    1085
+   ],
+   "commanders": [
+    283
+   ],
+   "pd": "283:541x10,282x5"
+  },
+  "67": {
+   "name": "Vaettir, Dwarven Smith",
+   "troops": [
+    541,
+    282,
+    1085
+   ],
+   "commanders": [
+    283,
+    913,
+    323
+   ],
+   "pd": ""
+  },
+  "68": {
+   "name": "Slingers, Hvy Inf, Elephants",
+   "troops": [
+    50,
+    38,
+    150
+   ],
+   "commanders": [
+    34,
+    240
+   ],
+   "pd": "34:50x10,38x10,150x1"
+  },
+  "69": {
+   "name": "Asmeg",
+   "troops": [
+    1001
+   ],
+   "commanders": [
+    1002
+   ],
+   "pd": ""
+  },
+  "70": {
+   "name": "Vaettir, Svartalf",
+   "troops": [
+    541,
+    282,
+    1085
+   ],
+   "commanders": [
+    283,
+    913,
+    1010
+   ],
+   "pd": ""
+  },
+  "71": {
+   "name": "Trolls",
+   "troops": [
+    518,
+    1037,
+    1086
+   ],
+   "commanders": [
+    519
+   ],
+   "pd": "519:518x1,1037x1"
+  },
+  "72": {
+   "name": "Mermen",
+   "troops": [
+    1065
+   ],
+   "commanders": [
+    1067
+   ],
+   "pd": "1067:1065x20"
+  },
+  "73": {
+   "name": "Tritons, Triton Knights",
+   "troops": [
+    175,
+    577,
+    1060
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:175x10,577x5"
+  },
+  "74": {
+   "name": "Lt Inf, Lt Cav, Cataphracts",
+   "troops": [
+    29,
+    26,
+    1187
+   ],
+   "commanders": [
+    46,
+    240
+   ],
+   "pd": "46:29x10,26x10,1187x3"
+  },
+  "75": {
+   "name": "Hoburg, LA",
+   "troops": [
+    483,
+    271,
+    273,
+    1196
+   ],
+   "commanders": [
+    272,
+    1196,
+    1195,
+    1198
+   ],
+   "pd": "1196:483x10,273x10"
+  },
+  "76": {
+   "name": "Hoburg, EA",
+   "troops": [
+    483
+   ],
+   "commanders": [
+    1195,
+    1198
+   ],
+   "pd": "1195:483x10"
+  },
+  "77": {
+   "name": "Atavi Apes",
+   "troops": [
+    1118,
+    1121,
+    1122
+   ],
+   "commanders": [
+    1127
+   ],
+   "pd": "1127:1118x10,1121x10,1122x10"
+  },
+  "78": {
+   "name": "Tribals, Wolf",
+   "troops": [
+    123,
+    124
+   ],
+   "commanders": [
+    1596
+   ],
+   "pd": "1596:123x10,124x10"
+  },
+  "79": {
+   "name": "Tribals, Bear",
+   "troops": [
+    1592,
+    1593
+   ],
+   "commanders": [
+    1597
+   ],
+   "pd": "1597:1592x10,1593x10"
+  },
+  "80": {
+   "name": "Tribals, Lion",
+   "troops": [
+    1601,
+    1600
+   ],
+   "commanders": [
+    1602
+   ],
+   "pd": "1602:1601x10,1600x10"
+  },
+  "81": {
+   "name": "Pale Ones",
+   "troops": [
+    1465
+   ],
+   "commanders": [
+    1463
+   ],
+   "pd": "1463:1465x15"
+  },
+  "82": {
+   "name": "Tribals, Jaguar",
+   "troops": [
+    1610,
+    1611
+   ],
+   "commanders": [
+    1612
+   ],
+   "pd": "1612:1610x10,1611x10"
+  },
+  "83": {
+   "name": "Tribals, Toad",
+   "troops": [
+    1613
+   ],
+   "commanders": [
+    1614
+   ],
+   "pd": "1614:1613x20"
+  },
+  "84": {
+   "name": "Cavemen",
+   "troops": [
+    1615
+   ],
+   "commanders": [
+    1616
+   ],
+   "pd": "1616:1615x4"
+  },
+  "85": {
+   "name": "Kappa",
+   "troops": [
+    1550
+   ],
+   "commanders": [
+    1531
+   ],
+   "pd": "1531:1550x5"
+  },
+  "86": {
+   "name": "Bakemono",
+   "troops": [
+    1394
+   ],
+   "commanders": [
+    1845
+   ],
+   "pd": "1845:1394x15"
+  },
+  "87": {
+   "name": "Bakemono",
+   "troops": [
+    1394,
+    1395
+   ],
+   "commanders": [
+    1845
+   ],
+   "pd": "1845:1394x10,1395x10"
+  },
+  "88": {
+   "name": "Ko-Oni",
+   "troops": [
+    1836
+   ],
+   "commanders": [
+    1609
+   ],
+   "pd": ":1836x10"
+  },
+  "89": {
+   "name": "Fir Bolg",
+   "troops": [
+    1749,
+    1758,
+    1756
+   ],
+   "commanders": [
+    1750
+   ],
+   "pd": "1750:1749x10,1758x10"
+  },
+  "90": {
+   "name": "Turtle Tribe Tritons",
+   "troops": [
+    2382
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:2382x15"
+  },
+  "91": {
+   "name": "Shark Tribe Tritons",
+   "troops": [
+    2383
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:2383x20"
+  },
+  "92": {
+   "name": "Shark Tribe, Shark Riders",
+   "troops": [
+    2383,
+    545
+   ],
+   "commanders": [
+    406
+   ],
+   "pd": "406:2383x10,545x2"
+  },
+  "93": {
+   "name": "Zotz",
+   "troops": [
+    2504
+   ],
+   "commanders": [
+    2505
+   ],
+   "pd": "2505:2504x10"
+  },
+  "94": {
+   "name": "Lava-born",
+   "troops": [
+    2510
+   ],
+   "commanders": [
+    2511
+   ],
+   "pd": "2511:2510x4"
+  },
+  "95": {
+   "name": "Ichtyids with Shaman",
+   "troops": [
+    974
+   ],
+   "commanders": [
+    2804
+   ],
+   "pd": "2804:974x10,974x10"
+  },
+  "96": {
+   "name": "Bone Tribe",
+   "troops": [
+    2817,
+    2818
+   ],
+   "commanders": [
+    2819,
+    2820
+   ],
+   "pd": "2819:2817x10,2818x5"
+  },
+  "97": {
+   "name": "Merrow",
+   "troops": [
+    2902,
+    2903,
+    2904
+   ],
+   "commanders": [
+    2905,
+    2906
+   ],
+   "pd": "2905:2903x10,2904x10"
+  },
+  "98": {
+   "name": "Kulullu",
+   "troops": [
+    3089
+   ],
+   "commanders": [
+    3093
+   ],
+   "pd": "3093:3089x10"
+  },
+  "99": {
+   "name": "Bronze Hoplites",
+   "troops": [
+    3183,
+    3184,
+    50
+   ],
+   "commanders": [
+    3182
+   ],
+   "pd": "3182:3184x10,50x10,3183x5"
+  },
+  "100": {
+   "name": "Bronze Hvy Inf",
+   "troops": [
+    3185,
+    50
+   ],
+   "commanders": [
+    3186
+   ],
+   "pd": "3186:3185x10,50x10"
+  },
+  "101": {
+   "name": "Bronze Hvy Cav, Hvy Inf",
+   "troops": [
+    3187,
+    3185,
+    17
+   ],
+   "commanders": [
+    3186
+   ],
+   "pd": "3186:3185x10,17x10,3187x5"
+  },
+  "102": {
+   "name": "Bronze Hvy Spear",
+   "troops": [
+    3188,
+    50
+   ],
+   "commanders": [
+    3186
+   ],
+   "pd": "3186:3188x10,50x10"
+  },
+  "103": {
+   "name": "Cynocephalians",
+   "troops": [
+    3276,
+    3277
+   ],
+   "commanders": [
+    3278,
+    3279
+   ],
+   "pd": "3278:3276x6,3277x6"
+  },
+  "104": {
+   "name": "Bekrydes",
+   "troops": [
+    3689,
+    3836,
+    3837,
+    3838
+   ],
+   "commanders": [
+    3839
+   ],
+   "pd": "3839:3836x10,3838x10"
+  },
+  "105": {
+   "name": "Wet Ones",
+   "troops": [
+    1489,
+    1472
+   ],
+   "commanders": [
+    1638
+   ],
+   "pd": "1638:1489x10,1472x5"
+  },
+  "106": {
+   "name": "Nexus",
+   "troops": [],
+   "commanders": [],
+   "pd": "391:390x2"
+  }
+ }
+}

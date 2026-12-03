@@ -1,0 +1,226 @@
+{
+  "turn": 22,
+  "orders": [
+    {
+      "kind": "change_shape",
+      "cnr": 103,
+      "created": "2026-11-16T05:02:56+00:00"
+    },
+    {
+      "kind": "transfer",
+      "to": 71,
+      "squad": 0,
+      "units": [
+        1153,
+        1179,
+        1180,
+        1181,
+        1154,
+        1156,
+        1158,
+        1155,
+        1157
+      ],
+      "created": "2026-11-16T05:02:57+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 71,
+      "province": 3,
+      "created": "2026-11-16T05:02:59+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 15,
+      "province": 3,
+      "created": "2026-11-16T05:02:59+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 51,
+      "province": 3,
+      "created": "2026-11-16T05:02:59+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 79,
+      "province": 3,
+      "created": "2026-11-16T05:02:59+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 91,
+      "province": 3,
+      "created": "2026-11-16T05:02:59+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 35,
+      "province": 13,
+      "created": "2026-11-16T05:03:11+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 42,
+      "province": 13,
+      "created": "2026-11-16T05:03:11+00:00"
+    },
+    {
+      "kind": "transfer",
+      "to": 66,
+      "squad": 0,
+      "units": [
+        1104,
+        1107,
+        1108,
+        1109,
+        1112,
+        1166,
+        1167
+      ],
+      "created": "2026-11-16T05:03:11+00:00"
+    },
+    {
+      "kind": "defend",
+      "cnr": 66,
+      "created": "2026-11-16T05:03:12+00:00"
+    },
+    {
+      "kind": "transfer",
+      "to": 121,
+      "squad": 0,
+      "units": [
+        629,
+        1159,
+        1160,
+        1161,
+        1162,
+        1163,
+        1164,
+        1165
+      ],
+      "created": "2026-11-16T05:03:13+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 121,
+      "province": 8,
+      "created": "2026-11-16T05:03:16+00:00"
+    },
+    {
+      "kind": "move",
+      "cnr": 113,
+      "province": 8,
+      "created": "2026-11-16T05:03:16+00:00"
+    },
+    {
+      "kind": "script",
+      "cnr": 66,
+      "slots": [
+        200,
+        431,
+        431
+      ],
+      "own_order": "cast_spells",
+      "created": "2026-11-16T05:03:17+00:00"
+    },
+    {
+      "kind": "script",
+      "cnr": 113,
+      "slots": [
+        200,
+        431,
+        431
+      ],
+      "own_order": "cast_spells",
+      "created": "2026-11-16T05:03:17+00:00"
+    },
+    {
+      "kind": "placement",
+      "cnr": 66,
+      "x": -10,
+      "y": 0,
+      "created": "2026-11-16T05:03:17+00:00"
+    },
+    {
+      "kind": "placement",
+      "cnr": 113,
+      "x": -10,
+      "y": 0,
+      "created": "2026-11-16T05:03:17+00:00"
+    },
+    {
+      "kind": "research",
+      "cnr": 27,
+      "created": "2026-11-16T05:03:22+00:00"
+    },
+    {
+      "kind": "research",
+      "cnr": 114,
+      "created": "2026-11-16T05:03:22+00:00"
+    },
+    {
+      "kind": "sneak",
+      "cnr": 76,
+      "province": 25,
+      "via": 12,
+      "created": "2026-11-16T05:03:23+00:00"
+    },
+    {
+      "kind": "transfer",
+      "to": 36,
+      "squad": 0,
+      "units": [
+        1170,
+        1171,
+        1172,
+        1173,
+        1174,
+        1175,
+        1176,
+        1177,
+        1178
+      ],
+      "created": "2026-11-16T05:03:24+00:00"
+    },
+    {
+      "kind": "transfer",
+      "to": 58,
+      "squad": 0,
+      "units": [
+        1113,
+        1114,
+        1168,
+        1169
+      ],
+      "created": "2026-11-16T05:03:24+00:00"
+    },
+    {
+      "kind": "recruit",
+      "province": 1,
+      "unit": 901,
+      "count": 1,
+      "created": "2026-11-16T05:03:27+00:00"
+    },
+    {
+      "kind": "recruit",
+      "province": 10,
+      "unit": 901,
+      "count": 1,
+      "created": "2026-11-16T05:03:27+00:00"
+    },
+    {
+      "kind": "recruit",
+      "province": 1,
+      "unit": 4026,
+      "count": 1,
+      "created": "2026-11-16T05:03:34+00:00"
+    },
+    {
+      "kind": "end_turn",
+      "created": "2026-11-16T05:03:46+00:00"
+    }
+  ],
+  "trn_turn": 22,
+  "stale": false
+}

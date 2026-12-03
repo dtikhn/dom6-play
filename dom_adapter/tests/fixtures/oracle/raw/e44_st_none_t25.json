@@ -1,0 +1,423 @@
+{
+ "part": "st_none",
+ "base": "t25_base",
+ "date": {
+  "month": "Spring",
+  "season": "spring",
+  "year": 2,
+  "cold_shift": 0,
+  "evidence": "confirmed"
+ },
+ "months": [
+  {
+   "hosted": true,
+   "turn_after": 26,
+   "rejected": [],
+   "cd_key": [],
+   "log": [],
+   "commanders": {
+    "early_arcoscephale": {},
+    "early_muspelheim": {}
+   },
+   "scouting": {
+    "early_arcoscephale": [
+     {
+      "province": 5,
+      "about": 9,
+      "unc": -1,
+      "main": [
+       [
+        "Gygja",
+        7
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 9 enemy units. The army consists of mainly Gygjas. The army appears to be commanded by Yngvar the Muspel Herse who radiates power. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. "
+     },
+     {
+      "province": 6,
+      "about": 0,
+      "unc": -1,
+      "main": [],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province is free from enemy military units. The local defence of this province only consists of one officer and a few loyal henchmen. "
+     },
+     {
+      "province": 12,
+      "about": 13,
+      "unc": -1,
+      "main": [
+       [
+        "Jotun Hirdman",
+        10
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 13 enemy units. The army consists of mainly Jotun Hirdmen. The army appears to be commanded by GunnlÃ¶d the Muspeldottir. The local defence of this province only consists of one officer and a few loyal henchmen. There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. There is much construction going on in Vertlyn and the Giant Palisades is being upgraded."
+     },
+     {
+      "province": 13,
+      "about": 0,
+      "unc": -1,
+      "main": [],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province is free from enemy military units. The local defence of this province only consists of one officer and a few loyal henchmen. "
+     },
+     {
+      "province": 25,
+      "about": 716,
+      "unc": -1,
+      "main": [
+       [
+        "Shadow",
+        230
+       ],
+       [
+        "Shade",
+        209
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 716 enemy units. The army consists of mainly Shadows, Shades, Shade Beasts, Militias and Light Cavalries. A huge Annunaki of the Underworld was seen towering over the army. The army appears to be commanded by Allatu the Annunaki of the Underworld who radiates power. "
+     },
+     {
+      "province": 26,
+      "about": 0,
+      "unc": -1,
+      "main": [],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province is free from enemy military units. The local defence of this province only consists of one officer and a few loyal henchmen. "
+     },
+     {
+      "province": 28,
+      "about": 49,
+      "unc": -1,
+      "main": [
+       [
+        "Wolf",
+        41
+       ],
+       [
+        "Dire Wolf",
+        8
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 49 enemy units. The army consists of mainly Wolves and Dire Wolves. The army appears to be commanded by Fjollvitner the Dire Wolf. "
+     },
+     {
+      "province": 37,
+      "about": 52,
+      "unc": -1,
+      "main": [
+       [
+        "Archer",
+        22
+       ],
+       [
+        "Militia",
+        17
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 52 enemy units. The army consists of mainly Archers, Militias and Heavy Infantries. The army appears to be commanded by Sigebert the Priest. "
+     },
+     {
+      "province": 40,
+      "about": 41,
+      "unc": -1,
+      "main": [
+       [
+        "Atlantian Militia",
+        24
+       ],
+       [
+        "Shambler",
+        16
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 41 enemy units. The army consists of mainly Atlantian Militias and Shamblers. The army appears to be commanded by Azatoth the Shambler Chief. "
+     },
+     {
+      "province": 43,
+      "about": 93,
+      "unc": -1,
+      "main": [
+       [
+        "Ghoul",
+        72
+       ],
+       [
+        "Soulless",
+        21
+       ]
+      ],
+      "text": "The priestesses have scryed upon our enemies.\n\nThe province contains about 93 enemy units. The army consists of mainly Ghouls and Soulless. The army appears to be commanded by Gevudrah the Ghoul. "
+     },
+     {
+      "province": 10,
+      "about": 1,
+      "unc": 50,
+      "main": [
+       [
+        "Gygja",
+        1
+       ]
+      ],
+      "text": "The province seems to contain only one enemy unit. The enemy force appears to consist of only Gefjun the Gygja. But Gefjun appears to be very powerful none the less. "
+     },
+     {
+      "province": 14,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 22,
+      "about": 1,
+      "unc": 50,
+      "main": [
+       [
+        "Muspelgygja",
+        1
+       ]
+      ],
+      "text": "The province seems to contain only one enemy unit. The enemy force appears to consist of only Embla the Muspelgygja. But Embla appears to be very powerful none the less. "
+     },
+     {
+      "province": 32,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 34,
+      "about": 20,
+      "unc": 50,
+      "main": [
+       [
+        "Triton",
+        23
+       ]
+      ],
+      "text": "The province contains about 20 enemy units. The army consists of mainly Tritons. "
+     },
+     {
+      "province": 29,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     }
+    ],
+    "early_muspelheim": [
+     {
+      "province": 27,
+      "about": 1,
+      "unc": 30,
+      "main": [
+       [
+        "Ettin",
+        1
+       ]
+      ],
+      "text": "The province seems to contain only one enemy unit. The enemy force appears to consist of a single Ettin. The local defence of this province only consists of one officer and a few loyal henchmen. "
+     },
+     {
+      "province": 1,
+      "about": 190,
+      "unc": 50,
+      "main": [
+       [
+        "Shadow",
+        54
+       ],
+       [
+        "Dust Walker",
+        38
+       ]
+      ],
+      "text": "The province contains about 190 enemy units. The army consists of mainly Shadows, Dust Walkers, Kithaironic Lions, Fire Snakes and Heavy Infantries. A huge Sphinx was seen towering over the army. The army appears to be commanded by Ushum'galkalamma the Sphinx who radiates power. "
+     },
+     {
+      "province": 16,
+      "about": 140,
+      "unc": 50,
+      "main": [
+       [
+        "Myrmidon",
+        57
+       ],
+       [
+        "Cardaces",
+        40
+       ]
+      ],
+      "text": "The province contains about 140 enemy units. The army consists of mainly Myrmidons, Cardaces and Charioteers. A huge Mother of Monsters was seen towering over the army. The army appears to be commanded by Gorgona the Mother of Monsters who radiates power. "
+     },
+     {
+      "province": 15,
+      "about": 340,
+      "unc": 50,
+      "main": [
+       [
+        "Enkidu Soldier",
+        78
+       ],
+       [
+        "Spring Hawk",
+        70
+       ]
+      ],
+      "text": "The province contains about 340 enemy units. The army consists of mainly Enkidu Soldiers, Spring Hawks, Enkidu Archers, Horse Tribe Cavalries and Living Statues. A huge Hill Giant was seen towering over the army. A Umu-apkallu was also seen in the army, it radiated power. "
+     },
+     {
+      "province": 19,
+      "about": 1,
+      "unc": 50,
+      "main": [
+       [
+        "Melissa",
+        1
+       ]
+      ],
+      "text": "The province seems to contain only one enemy unit. The enemy force appears to consist of a single Melissa. "
+     },
+     {
+      "province": 25,
+      "about": 880,
+      "unc": 50,
+      "main": [
+       [
+        "Shadow",
+        230
+       ],
+       [
+        "Shade",
+        209
+       ]
+      ],
+      "text": "The province contains about 880 enemy units. The army consists of mainly Shadows, Shades, Shade Beasts, Militias and Light Cavalries. A huge Annunaki of the Underworld was seen towering over the army. The army appears to be commanded by Allatu the Annunaki of the Underworld who radiates power. "
+     },
+     {
+      "province": 20,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 24,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 21,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 34,
+      "about": 30,
+      "unc": 50,
+      "main": [
+       [
+        "Triton",
+        23
+       ]
+      ],
+      "text": "The province contains about 30 enemy units. The army consists of mainly Tritons. "
+     },
+     {
+      "province": 68,
+      "about": 80,
+      "unc": 50,
+      "main": [
+       [
+        "Bekryde",
+        40
+       ],
+       [
+        "Bekryde Warrior",
+        16
+       ]
+      ],
+      "text": "The province contains about 80 enemy units. The army consists of mainly Bekrydes, Bekryde Warriors and Bekryde Hunters. "
+     },
+     {
+      "province": 33,
+      "about": 0,
+      "unc": 50,
+      "main": [],
+      "text": "The province is free from enemy military units. "
+     },
+     {
+      "province": 38,
+      "about": 120,
+      "unc": 50,
+      "main": [
+       [
+        "Cardaces",
+        100
+       ],
+       [
+        "Mystic",
+        8
+       ]
+      ],
+      "text": "The province contains about 120 enemy units. The army consists of mainly Cardaces and Mystics. There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. "
+     },
+     {
+      "province": 39,
+      "about": 1,
+      "unc": 50,
+      "main": [
+       [
+        "Mystic",
+        1
+       ]
+      ],
+      "text": "The province seems to contain only one enemy unit. The enemy force appears to consist of a single Mystic. "
+     },
+     {
+      "province": 28,
+      "about": 40,
+      "unc": 50,
+      "main": [
+       [
+        "Wolf",
+        41
+       ],
+       [
+        "Dire Wolf",
+        8
+       ]
+      ],
+      "text": "The province contains about 40 enemy units. The army consists of mainly Wolves and Dire Wolves. "
+     },
+     {
+      "province": 37,
+      "about": 50,
+      "unc": 50,
+      "main": [
+       [
+        "Archer",
+        22
+       ],
+       [
+        "Militia",
+        17
+       ]
+      ],
+      "text": "The province contains about 50 enemy units. The army consists of mainly Archers, Militias and Heavy Infantries. "
+     }
+    ]
+   }
+  }
+ ],
+ "written": {
+  "early_arcoscephale": {}
+ },
+ "before": {
+  "early_arcoscephale": {},
+  "early_muspelheim": {}
+ }
+}

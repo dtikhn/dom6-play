@@ -1,0 +1,2667 @@
+{
+ "hold": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 16,
+      "order": [
+       85,
+       16,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 23: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "randomevent: lnr 12, rarity 13, mode 0, 'The Throne of War ha'",
+     " The Throne of War has been claimed, bringing a time of strife! '",
+     "eventlog turn 23: (The Throne of War has been cla) rare 13, lnr 12, code 0->0, uniq 0",
+     "  0 vs 34 in lnr 29 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr29 speclnr29 castlemode2 fort0 landowner34 highfarkillrit -1 (check=54776)",
+     "initbg squaresize: 220, batcastle 0, speclnr 29",
+     "  4 vs 5 in lnr 33 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr33 speclnr33 castlemode2 fort0 landowner5 highfarkillrit -1 (check=5101633)",
+     "initbg squaresize: 195, batcastle 0, speclnr 33",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'The besieged enemy army is about 13 units large. '",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "  0 vs 34 in lnr 22 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr22 speclnr22 castlemode2 fort0 landowner34 highfarkillrit -1 (check=1061381)",
+     "initbg squaresize: 377, batcastle 0, speclnr 22",
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'The besieged enemy army is about 13 units large. '",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m3",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 26,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 26
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=167477)",
+     "initbg squaresize: 59, batcastle 0, speclnr 20",
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ },
+ "claim": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1 move",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       1,
+       12,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim'",
+     "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__under_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__randommap_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+     "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 23: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "randomevent: lnr 12, rarity 13, mode 0, 'The Throne of War ha'",
+     " The Throne of War has been claimed, bringing a time of strife! '",
+     "eventlog turn 23: (The Throne of War has been cla) rare 13, lnr 12, code 0->0, uniq 0",
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 5: 'The besieged enemy army is about 13 units large. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2 claim",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       69,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       69,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim'",
+     "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__under_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__randommap_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+     "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "*** nothing to be claimed here",
+     "randomevent: lnr 14, rarity 0, mode 0, 'A hailstorm has deva'",
+     "A hailstorm has devastated the countryside, killing cattle and shepherds.'",
+     "eventlog turn 24: (A hailstorm has devastated the) rare 0, lnr 14, code -7->0, uniq 1",
+     "  4 vs 34 in lnr 23 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr23 speclnr23 castlemode2 fort15 landowner34 highfarkillrit -1 (check=6508852)",
+     "initbg squaresize: 234, batcastle 0, speclnr 23",
+     "Our patrolling forces have been beaten by the enemy, but we still have our fortress.",
+     "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=97498)",
+     "initbg squaresize: 37, batcastle 0, speclnr 20",
+     "  0 vs 5 in lnr 41 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr41 speclnr41 castlemode2 fort0 landowner5 highfarkillrit -1 (check=1427643)",
+     "initbg squaresize: 380, batcastle 0, speclnr 41",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "fortsiege: lnr 23, ss 107, ds 44 (fds 28), fortdef 200, maxfortdef 200, res 0",
+     "msg to 34: 'We are under siege in Phalicia and our walls are damaged.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m3",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 26,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 26
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       69,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim'",
+     "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__under_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all' '__randommap_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+     "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_claim/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "*** nothing to be claimed here",
+     "  4 vs 34 in lnr 9 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr9 speclnr9 castlemode2 fort0 landowner34 highfarkillrit -1 (check=6455685)",
+     "initbg squaresize: 228, batcastle 0, speclnr 9",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "fortsiege: lnr 23, ss 0, ds 44 (fds 28), fortdef 137, maxfortdef 200, res 0",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ },
+ "storm": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1 move+storm",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       31,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       31,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       1,
+       12,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 200,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 200,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 200,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm'",
+     "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all' '__under_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all' '__randommap_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+     "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 23: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "randomevent: lnr 12, rarity 13, mode 0, 'The Throne of War ha'",
+     " The Throne of War has been claimed, bringing a time of strife! '",
+     "eventlog turn 23: (The Throne of War has been cla) rare 13, lnr 12, code 0->0, uniq 0",
+     "  throne in 12 declaimed",
+     "msg to 34: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2 claim",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       69,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 5,
+       "walls": 200,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 5,
+       "walls": 200,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 5,
+       "throne": 1,
+       "claimed_by": 5,
+       "walls": 200,
+       "sites": [
+        1333
+       ]
+      }
+     },
+     "early_arcoscephale.points": 1,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm'",
+     "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all' '__under_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all' '__randommap_ea_diff_game.map'",
+     "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__randommap_ea_diff_game.map), len 3711 [__randommap_ea_diff_game.d6m]",
+     "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e84_storm/t23_08_live_all/__under_ea_diff_game.map), len 4058 [__under_ea_diff_game.d6m]",
+     "Gorgona the Mother of Monsters claiming a throne",
+     "msg to -2: 'Gorgona, Guide of Souls, the Watcher of the Gallows has claimed The Throne of War.'",
+     "msg to 34: 'There is a Giant Palisades located here. The Giant Palisades must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ },
+ "h3": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 0,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1 claim (H3)",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "109": [
+       69,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 16,
+      "order": [
+       85,
+       16,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "Demetria the Melissa claiming a throne",
+     "msg to -2: 'Demetria the Melissa has claimed The Throne of War in the name of Gorgona, Guide of Souls, the Watcher of the Gallows.'",
+     "  throne in 12 declaimed",
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 23: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ },
+ "h3walls": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1 claim (H3)",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "109": [
+       69,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 10,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 10,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 10,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 16,
+      "order": [
+       85,
+       16,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "Demetria the Melissa claiming a throne",
+     "msg to -2: 'Demetria the Melissa has claimed The Throne of War in the name of Gorgona, Guide of Souls, the Watcher of the Gallows.'",
+     "  throne in 12 declaimed",
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 23: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 200, maxfortdef 200, res 0",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 0,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 1,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 10, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ },
+ "walls": {
+  "start": {
+   "ftherlnd": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334,
+      1102
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      511,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_muspelheim.trn": {
+    "5": {
+     "owner": 34,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 1000,
+     "sites": [
+      1334
+     ]
+    },
+    "12": {
+     "owner": 5,
+     "fort_owner": 34,
+     "throne": 1,
+     "claimed_by": 34,
+     "walls": 200,
+     "sites": [
+      1333,
+      1036,
+      950
+     ]
+    }
+   },
+   "early_arcoscephale.points": 0,
+   "early_arcoscephale.turn": 23,
+   "early_muspelheim.points": 0,
+   "early_muspelheim.turn": 23
+  },
+  "months": [
+   {
+    "month": "m1 move",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       1,
+       12,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 5,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 5,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 5,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 24,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 24
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "randomevent: lnr 12, rarity 13, mode 0, 'The Throne of War ha'",
+     " The Throne of War has been claimed, bringing a time of strife! '",
+     "eventlog turn 23: (The Throne of War has been cla) rare 13, lnr 12, code 0->0, uniq 0",
+     "fortsiege: lnr 12, ss 249, ds 54 (fds 28), fortdef 200, maxfortdef 200, res 0",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m2 claim",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "121": [
+       69,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 25,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 25
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       69,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "*** nothing to be claimed here",
+     "The power of The Throne of Night has been invoked! The days will grow dimmer until, in eight months time, the night overtakes the day! '",
+     "eventlog turn 24: (The power of The Throne of Nig) rare 0, lnr 5, code 0->-6, uniq 1",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 5, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   },
+   {
+    "month": "m3",
+    "hosted": true,
+    "orders": {
+     "early_arcoscephale": {
+      "37": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "60": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "early_muspelheim": {
+      "11": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "40": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "120": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "lands": {
+     "ftherlnd": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334,
+        1102
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        511,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_muspelheim.trn": {
+      "5": {
+       "owner": 34,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 1000,
+       "sites": [
+        1334
+       ]
+      },
+      "12": {
+       "owner": 5,
+       "fort_owner": 34,
+       "throne": 1,
+       "claimed_by": 34,
+       "walls": 0,
+       "sites": [
+        1333,
+        1036,
+        950
+       ]
+      }
+     },
+     "early_arcoscephale.points": 0,
+     "early_arcoscephale.turn": 26,
+     "early_muspelheim.points": 2,
+     "early_muspelheim.turn": 26
+    },
+    "pretender": {
+     "121": {
+      "province": 12,
+      "order": [
+       69,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "log": [
+     "*** nothing to be claimed here",
+     " The Time of Strife that was brought upon the world by The Throne of War has ended!'",
+     "fortsiege: lnr 12, ss 244, ds 54 (fds 28), fortdef 0, maxfortdef 200, res 0",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '"
+    ]
+   }
+  ]
+ }
+}

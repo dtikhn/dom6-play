@@ -1,0 +1,36 @@
+{
+  "_source": "fort numbers: Dominions 6 Modding Manual 6.36 p48-49 (#homefort table); tiers: game manual 3.4.3.1 Fortress types and the table under 3.4.3.4 (p25); ladders and era caps: manual 3.4.3.1 prose (EA fortress, MA castle, LA citadel; masons one higher; grand citadel needs citadel + mason). Non-standard families are placed on the same tiers by name order: hypothesis.",
+  "types": {
+    "1": "Palisades", "2": "Fortress", "3": "Castle", "4": "Citadel", "5": "Rock Walls",
+    "6": "Fortress (underwater)", "7": "Castle (underwater)", "8": "Castle of Bronze and Crystal",
+    "9": "Fort of Kelp and Coral", "10": "Bramble Fort", "11": "City Palisades", "12": "Walled City",
+    "13": "Fortified City", "14": "Great Walled City", "15": "Giant Palisades", "16": "Giant Fortress",
+    "17": "Giant Castle", "18": "Giant Citadel", "19": "Grand Citadel", "20": "Ice Walls", "21": "Ice Fortress",
+    "22": "Ice Castle", "23": "Ice Citadel", "24": "Wizard's Tower", "25": "Citadel of Power",
+    "26": "Half Melted Fort", "27": "Fortified village", "28": "Wooden Fort", "29": "Crystal Citadel", "30": "Kelp Fort"
+  },
+  "tiers": [
+    {"name": "palisades", "gold": 1000, "months": 5, "admin": 15, "com_points": 0, "rec_pct": 50, "supply": 150, "wall": 200},
+    {"name": "fortress", "gold": 600, "months": 3, "admin": 30, "com_points": 1, "rec_pct": 75, "supply": 750, "wall": 500},
+    {"name": "castle", "gold": 600, "months": 3, "admin": 45, "com_points": 1, "rec_pct": 100, "supply": 2500, "wall": 1000},
+    {"name": "citadel", "gold": 600, "months": 3, "admin": 60, "com_points": 2, "rec_pct": 125, "supply": 7500, "wall": 1500},
+    {"name": "grand_citadel", "gold": 1000, "months": 5, "admin": 70, "com_points": 2, "rec_pct": 150, "supply": 10000, "wall": 2000}
+  ],
+  "ladders": {
+    "standard": [1, 2, 3, 4, 19],
+    "city": [11, 12, 13, 14],
+    "giant": [15, 16, 17, 18],
+    "ice": [20, 21, 22, 23],
+    "underwater": [null, 6, 7],
+    "primitive": [27, 28]
+  },
+  "_type_com_points": "commander point bonus of one-off forts (no ladder), measured. Bramble Fort 10: asph1 T2-T22, the capital and two forts made by Carrion Fortress gave 2 points a month (a 4-point Panic Apostate in 2 months, a 2-point Black Dryad every month), a gold-built Palisades in the same game 1",
+  "type_com_points": {"10": 1},
+  "_type_wall": "full wall points per fort type, measured: the wall_integrity of forts that are not besieged in every vanilla turn file on disk (2026-11-28, E70; counts in parentheses). They override the tier's wall, which holds for the standard ladder only. Giant Castle 17 is not seen: 1500 between the Giant Fortress and Giant Citadel is a guess, and so are the Ice forts (tier values).",
+  "type_wall": {"1": 200, "2": 500, "3": 1000, "4": 1500, "5": 200, "6": 500, "7": 1000, "8": 1500, "10": 300,
+                "11": 200, "12": 400, "13": 600, "14": 1000, "15": 200, "16": 1000, "18": 2000, "19": 2000,
+                "24": 2000, "25": 1500, "27": 200, "28": 300, "29": 2000},
+  "type_wall_guess": {"17": 1500},
+  "era_max_tier": {"1": 1, "2": 2, "3": 3},
+  "fortera_max_tier": {"0": 0, "1": 1, "2": 2, "3": 3, "4": 4}
+}

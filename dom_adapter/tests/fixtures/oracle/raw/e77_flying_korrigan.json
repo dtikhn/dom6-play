@@ -1,0 +1,70 @@
+{
+ "flying": {
+  "turn": "t014",
+  "hosted": true,
+  "turn_after": 15,
+  "rejected": [],
+  "cheat": [],
+  "cd_key": [],
+  "patches": {
+   "modnat_181": [
+    "move"
+   ]
+  },
+  "before": {
+   "lord": {
+    "cnr": 107,
+    "province": 77,
+    "name": "Mithridates"
+   }
+  },
+  "after": {
+   "lord": {
+    "cnr": 107,
+    "province": 61,
+    "name": "Mithridates"
+   }
+  }
+ },
+ "korrigan": {
+  "turn": "t017",
+  "hosted": true,
+  "turn_after": 18,
+  "rejected": [],
+  "cheat": [],
+  "cd_key": [],
+  "patches": {
+   "modnat_226": [
+    "cast_ritual"
+   ]
+  },
+  "before": {
+   "treasury": {
+    "gold": 2090,
+    "glamour": 6
+   },
+   "god": {
+    "cnr": 285,
+    "province": 79,
+    "name": "Breaker of the Seal"
+   },
+   "messages": [
+    "Alchad has cast Gold of the Korrigan.\n\n"
+   ]
+  },
+  "after": {
+   "treasury": {
+    "gold": 3017,
+    "glamour": 7
+   },
+   "god": {
+    "cnr": 285,
+    "province": 79,
+    "name": "Breaker of the Seal"
+   },
+   "messages": [
+    "Breaker of the Seal has cast Gold of the Korrigan.\n\n"
+   ]
+  }
+ }
+}

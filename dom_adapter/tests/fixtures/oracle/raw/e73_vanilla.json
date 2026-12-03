@@ -1,0 +1,516 @@
+{
+ "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\ea_diff_game",
+ "capital": 36,
+ "queue": [
+  1070,
+  431,
+  1072
+ ],
+ "months": [
+  {
+   "month": 1,
+   "orders": [
+    {
+     "kind": "defend",
+     "cnr": 25
+    },
+    {
+     "kind": "defend",
+     "cnr": 26
+    },
+    {
+     "kind": "defend",
+     "cnr": 29
+    },
+    {
+     "kind": "defend",
+     "cnr": 45
+    },
+    {
+     "kind": "defend",
+     "cnr": 52
+    },
+    {
+     "kind": "defend",
+     "cnr": 59
+    },
+    {
+     "kind": "defend",
+     "cnr": 61
+    },
+    {
+     "kind": "defend",
+     "cnr": 94
+    },
+    {
+     "kind": "defend",
+     "cnr": 95
+    },
+    {
+     "kind": "defend",
+     "cnr": 96
+    },
+    {
+     "kind": "defend",
+     "cnr": 112
+    },
+    {
+     "kind": "defend",
+     "cnr": 126
+    },
+    {
+     "kind": "defend",
+     "cnr": 127
+    },
+    {
+     "kind": "defend",
+     "cnr": 131
+    },
+    {
+     "kind": "defend",
+     "cnr": 132
+    },
+    {
+     "kind": "defend",
+     "cnr": 133
+    }
+   ],
+   "findings": [],
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Arcoscephale",
+     "gold": 12110,
+     "gems": 0,
+     "items": 0
+    }
+   ],
+   "illegal": [],
+   "after": {
+    "turn": 26,
+    "queue": [
+     "Scout",
+     "Engineer"
+    ],
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    },
+    "fort_type": 3,
+    "commanders_here": [
+     [
+      52,
+      "Mystic",
+      "defend"
+     ],
+     [
+      59,
+      "Melissa",
+      "defend"
+     ],
+     [
+      66,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      69,
+      "Mystic",
+      "defend"
+     ],
+     [
+      83,
+      "Mystic",
+      "defend"
+     ],
+     [
+      95,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      112,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      126,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      132,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      139,
+      "Philosopher",
+      "defend"
+     ]
+    ],
+    "research_total": 2307,
+    "research_estimate": 0
+   }
+  },
+  {
+   "month": 2,
+   "orders": [
+    {
+     "kind": "research",
+     "cnr": 139
+    }
+   ],
+   "findings": [
+    [
+     "research",
+     {
+      "code": "RESEARCH_NON_MAGE",
+      "message": "commander 139 has no magic path but researches by its ability (Fixed Research 10, Sloth Research 2)",
+      "hint": "Divine Insight researchers count only up to the province's dominion strength per lab (manual 8.8)",
+      "severity": "warning",
+      "evidence": "confirmed",
+      "rule": "research.research"
+     }
+    ]
+   ],
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "illegal": [],
+   "after": {
+    "turn": 27,
+    "queue": [],
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    },
+    "fort_type": 3,
+    "commanders_here": [
+     [
+      52,
+      "Mystic",
+      "defend"
+     ],
+     [
+      59,
+      "Melissa",
+      "defend"
+     ],
+     [
+      66,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      69,
+      "Mystic",
+      "defend"
+     ],
+     [
+      83,
+      "Mystic",
+      "defend"
+     ],
+     [
+      95,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      112,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      126,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      132,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      139,
+      "Philosopher",
+      "research"
+     ],
+     [
+      143,
+      "Scout",
+      "defend"
+     ],
+     [
+      144,
+      "Engineer",
+      "defend"
+     ]
+    ],
+    "research_total": 2315,
+    "research_estimate": 10
+   }
+  },
+  {
+   "month": 3,
+   "orders": [
+    {
+     "kind": "research",
+     "cnr": 139
+    }
+   ],
+   "findings": [
+    [
+     "research",
+     {
+      "code": "RESEARCH_NON_MAGE",
+      "message": "commander 139 has no magic path but researches by its ability (Fixed Research 10, Sloth Research 2)",
+      "hint": "Divine Insight researchers count only up to the province's dominion strength per lab (manual 8.8)",
+      "severity": "warning",
+      "evidence": "confirmed",
+      "rule": "research.research"
+     }
+    ]
+   ],
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "illegal": [],
+   "after": {
+    "turn": 28,
+    "queue": [],
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    },
+    "fort_type": 3,
+    "commanders_here": [
+     [
+      52,
+      "Mystic",
+      "defend"
+     ],
+     [
+      59,
+      "Melissa",
+      "defend"
+     ],
+     [
+      66,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      69,
+      "Mystic",
+      "defend"
+     ],
+     [
+      83,
+      "Mystic",
+      "defend"
+     ],
+     [
+      95,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      112,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      126,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      132,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      139,
+      "Philosopher",
+      "research"
+     ],
+     [
+      143,
+      "Scout",
+      "defend"
+     ],
+     [
+      144,
+      "Engineer",
+      "defend"
+     ]
+    ],
+    "research_total": 2323,
+    "research_estimate": 10
+   }
+  },
+  {
+   "month": 4,
+   "orders": [
+    {
+     "kind": "research",
+     "cnr": 139
+    }
+   ],
+   "findings": [
+    [
+     "research",
+     {
+      "code": "RESEARCH_NON_MAGE",
+      "message": "commander 139 has no magic path but researches by its ability (Fixed Research 10, Sloth Research 2)",
+      "hint": "Divine Insight researchers count only up to the province's dominion strength per lab (manual 8.8)",
+      "severity": "warning",
+      "evidence": "confirmed",
+      "rule": "research.research"
+     }
+    ]
+   ],
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "illegal": [],
+   "after": {
+    "turn": 29,
+    "queue": [],
+    "commander_points": {
+     "stored": 0,
+     "waiting": false
+    },
+    "fort_type": 3,
+    "commanders_here": [
+     [
+      52,
+      "Mystic",
+      "defend"
+     ],
+     [
+      59,
+      "Melissa",
+      "defend"
+     ],
+     [
+      66,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      69,
+      "Mystic",
+      "defend"
+     ],
+     [
+      83,
+      "Mystic",
+      "defend"
+     ],
+     [
+      95,
+      "Oreiad",
+      "defend"
+     ],
+     [
+      112,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      126,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      132,
+      "Mage Engineer",
+      "defend"
+     ],
+     [
+      139,
+      "Philosopher",
+      "research"
+     ],
+     [
+      143,
+      "Scout",
+      "defend"
+     ],
+     [
+      144,
+      "Engineer",
+      "defend"
+     ]
+    ],
+    "research_total": 2331,
+    "research_estimate": 10
+   }
+  }
+ ],
+ "findings": [],
+ "start": {
+  "turn": 25,
+  "queue": [
+   "Oreiad"
+  ],
+  "commander_points": {
+   "stored": 2,
+   "waiting": true
+  },
+  "fort_type": 3,
+  "commanders_here": [
+   [
+    52,
+    "Mystic",
+    "research"
+   ],
+   [
+    59,
+    "Melissa",
+    "research"
+   ],
+   [
+    66,
+    "Oreiad",
+    "defend"
+   ],
+   [
+    69,
+    "Mystic",
+    "defend"
+   ],
+   [
+    83,
+    "Mystic",
+    "defend"
+   ],
+   [
+    95,
+    "Oreiad",
+    "research"
+   ],
+   [
+    112,
+    "Mage Engineer",
+    "research"
+   ],
+   [
+    126,
+    "Mage Engineer",
+    "research"
+   ],
+   [
+    132,
+    "Mage Engineer",
+    "research"
+   ]
+  ],
+  "research_total": 2307,
+  "research_estimate": 223
+ }
+}

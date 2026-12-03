@@ -1,0 +1,1 @@
+"""dom_adapter package."""

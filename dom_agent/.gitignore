@@ -1,0 +1,10 @@
+.venv/
+runs/
+designs/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+games/*.local.toml
+data/*.pdf
+data/manual/
+secrets/

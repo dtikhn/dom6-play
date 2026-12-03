@@ -1,0 +1,201 @@
+{
+ "control": {
+  "province": 39,
+  "unit": 38,
+  "name": "Heavy Infantry",
+  "debited": 10,
+  "cli_price": 10,
+  "cheat": [],
+  "arrived": 1,
+  "illegal": []
+ },
+ "cases": {
+  "39:34": {
+   "province": 39,
+   "unit": 34,
+   "name": "Commander",
+   "debited": 0,
+   "cli_price": 55,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "24:46": {
+   "province": 24,
+   "unit": 46,
+   "name": "Mounted Commander",
+   "debited": 0,
+   "cli_price": 55,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "42:3186": {
+   "province": 42,
+   "unit": 3186,
+   "name": "Commander",
+   "debited": 0,
+   "cli_price": 55,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "39:38": {
+   "province": 39,
+   "unit": 38,
+   "name": "Heavy Infantry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "39:28": {
+   "province": 39,
+   "unit": 28,
+   "name": "Light Infantry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "39:30": {
+   "province": 39,
+   "unit": 30,
+   "name": "Militia",
+   "debited": 0,
+   "cli_price": 7,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "24:20": {
+   "province": 24,
+   "unit": 20,
+   "name": "Heavy Cavalry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 0,
+   "illegal": [],
+   "host_price": null
+  },
+  "24:24": {
+   "province": 24,
+   "unit": 24,
+   "name": "Light Cavalry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "16:137": {
+   "province": 16,
+   "unit": 137,
+   "name": "Horse Tribe Cavalry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "42:3188": {
+   "province": 42,
+   "unit": 3188,
+   "name": "Heavy Infantry",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "33:1592": {
+   "province": 33,
+   "unit": 1592,
+   "name": "Bear Tribe Warrior",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "35:124": {
+   "province": 35,
+   "unit": 124,
+   "name": "Wolf Tribe Warrior",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "41:423": {
+   "province": 41,
+   "unit": 423,
+   "name": "Lizard Warrior",
+   "debited": 0,
+   "cli_price": 14,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "20:126": {
+   "province": 20,
+   "unit": 126,
+   "name": "Woodsman",
+   "debited": 0,
+   "cli_price": 10,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "31:240": {
+   "province": 31,
+   "unit": 240,
+   "name": "Priest",
+   "debited": 0,
+   "cli_price": 85,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  },
+  "31:426": {
+   "province": 31,
+   "unit": 426,
+   "name": "Scout",
+   "debited": 0,
+   "cli_price": 35,
+   "cheat": [],
+   "arrived": 2,
+   "illegal": [],
+   "host_price": null
+  },
+  "16:136": {
+   "province": 16,
+   "unit": 136,
+   "name": "Horse Tribe Chief",
+   "debited": 0,
+   "cli_price": 55,
+   "cheat": [],
+   "arrived": 1,
+   "illegal": [],
+   "host_price": null
+  }
+ }
+}

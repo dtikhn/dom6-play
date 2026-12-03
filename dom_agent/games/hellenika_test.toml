@@ -1,0 +1,45 @@
+# hellenika_test (dom_adapter plan 21): the hellenika setup with U played by the game's AI, to find CLI problems in a
+# modded game unattended. Two LLM seats play Makedon and Karanaac; the game's AI plays Knoss (180), Subartu (23),
+# Nephelococcygia (222) and U (229). Same pretenders as hellenika (designs makedon_h1 and karanaac_h1), a fresh
+# random map with the same settings.
+#
+# Create (the AI flags take the nation ids; no human pretender for U):
+#   dom game new hellenika_test --mod Hellenika_v3_00.dm --era 1 --randmap 15 --pretender designs/makedon_h1/modnat_181.2h --pretender designs/karanaac_h1/modnat_226.2h --ai 180 --ai 23 --ai 222 --ai 229 --thrones 0 3 2 --required-ap 10
+# Run (15 turns, every turn hosted headless):
+#   domplay run --game hellenika_test --host headless --until-turn 15 --wait-on-limit
+[game]
+name = "hellenika_test"
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+mods = ["Hellenika_v3_00.dm"]   # dom reads the mod's data; the seats get docs/MODS.md + prompts/mods/hellenika/rules.md
+roster = true                   # every seat is told who plays which nation (the other LLM agent, the game's AI)
+horizon = "no fixed turn limit: the game is won with 10 of the 12 throne points (three level-2 and two level-3 thrones)"   # told to each seat every turn
+
+[[seats]]
+nation_file = "modnat_181"      # Makedon
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "hellenika"
+design = "designs/makedon_h1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+message_screen = "off"           # no screening of messages: no person plays in this game
+
+[[seats]]
+nation_file = "modnat_226"      # Karanaac
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "hellenika"
+design = "designs/karanaac_h1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+message_screen = "off"           # no screening of messages: no person plays in this game

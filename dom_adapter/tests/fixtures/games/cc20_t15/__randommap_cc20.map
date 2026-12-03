@@ -1,0 +1,124 @@
+--
+-- Random map file for Dominions 6
+--
+-- Illwinter Game Design
+-- www.illwinter.com
+--
+
+#dom2title __randommap_cc20
+#imagefile __randommap_cc20.d6m
+#mapsize 3584 2784
+#domversion 575
+#hwraparound
+-- defaultmapzoom is not used in Dominions 6, 5 or 4, but it is here if you want the map for Dominions 3
+#defaultmapzoom 0.178232
+
+#description "This is a randomly created map. It has 24 provinces and is 3584 x 2784 pixels large."
+
+#neighbour 1 2
+#neighbourspec 1 2 36
+#neighbour 1 5
+#neighbour 1 6
+#neighbour 1 7
+#neighbour 2 3
+#neighbourspec 2 3 2
+#neighbour 2 7
+#neighbourspec 2 7 36
+#neighbour 2 8
+#neighbour 3 4
+#neighbour 3 8
+#neighbourspec 3 8 2
+#neighbour 3 9
+#neighbour 4 5
+#neighbour 4 9
+#neighbour 4 10
+#neighbourspec 4 10 2
+#neighbour 5 6
+#neighbour 5 10
+#neighbour 5 11
+#neighbour 5 14
+#neighbour 6 7
+#neighbour 6 11
+#neighbour 6 13
+#neighbour 7 8
+#neighbourspec 7 8 36
+#neighbour 7 13
+#neighbourspec 7 13 36
+#neighbour 8 9
+#neighbourspec 8 9 2
+#neighbour 8 12
+#neighbour 8 13
+#neighbour 9 10
+#neighbourspec 9 10 2
+#neighbour 9 12
+#neighbourspec 9 12 2
+#neighbour 9 15
+#neighbour 9 16
+#neighbour 10 14
+#neighbour 10 16
+#neighbour 10 18
+#neighbour 11 13
+#neighbour 11 14
+#neighbourspec 11 14 2
+#neighbour 11 17
+#neighbour 11 19
+#neighbourspec 11 19 2
+#neighbour 12 13
+#neighbour 12 15
+#neighbourspec 12 15 2
+#neighbour 12 20
+#neighbour 13 19
+#neighbour 13 20
+#neighbourspec 13 20 2
+#neighbour 14 17
+#neighbour 14 18
+#neighbour 14 22
+#neighbour 15 16
+#neighbour 15 20
+#neighbourspec 15 20 2
+#neighbour 15 21
+#neighbourspec 15 21 2
+#neighbour 16 18
+#neighbour 16 21
+#neighbour 16 24
+#neighbour 17 19
+#neighbourspec 17 19 2
+#neighbour 17 22
+#neighbour 17 23
+#neighbour 18 22
+#neighbourspec 18 22 2
+#neighbour 18 24
+#neighbour 19 20
+#neighbour 19 23
+#neighbour 20 21
+#neighbour 20 23
+#neighbour 21 24
+#neighbour 22 23
+#neighbour 22 24
+
+#terrain 1 8388608
+#terrain 2 8388616
+#terrain 3 8
+#terrain 4 8
+#terrain 5 2054
+#terrain 6 1
+#terrain 7 8388609
+#terrain 8 8388617
+#terrain 9 8
+#terrain 10 10
+#terrain 11 8
+#terrain 12 9
+#terrain 13 8388616
+#terrain 14 8
+#terrain 15 8
+#terrain 16 5
+#terrain 17 8
+#terrain 18 8
+#terrain 19 8
+#terrain 20 10
+#terrain 21 8
+#terrain 22 10
+#terrain 23 4
+#terrain 24 5
+
+

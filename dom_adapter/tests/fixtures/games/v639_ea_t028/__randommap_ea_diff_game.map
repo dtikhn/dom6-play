@@ -1,0 +1,219 @@
+--
+-- Random map file for Dominions 6
+--
+-- Illwinter Game Design
+-- www.illwinter.com
+--
+
+#dom2title __randommap_ea_diff_game
+#imagefile __randommap_ea_diff_game.d6m
+#mapsize 3584 2784
+#domversion 575
+#hwraparound
+-- defaultmapzoom is not used in Dominions 6, 5 or 4, but it is here if you want the map for Dominions 3
+#defaultmapzoom 0.245817
+
+#description "This is a randomly created map. It has 45 provinces and is 3584 x 2784 pixels large."
+
+#neighbour 1 3
+#neighbour 1 4
+#neighbourspec 1 4 36
+#neighbour 1 8
+#neighbour 1 9
+#neighbour 2 5
+#neighbour 2 7
+#neighbour 2 10
+#neighbourspec 2 10 2
+#neighbour 2 13
+#neighbour 3 7
+#neighbour 3 9
+#neighbour 3 11
+#neighbour 4 6
+#neighbourspec 4 6 36
+#neighbour 4 8
+#neighbour 4 12
+#neighbour 5 6
+#neighbour 5 13
+#neighbour 5 16
+#neighbour 6 12
+#neighbour 6 16
+#neighbour 7 10
+#neighbourspec 7 10 2
+#neighbour 7 11
+#neighbour 7 14
+#neighbourspec 7 14 16
+#neighbour 8 9
+#neighbour 8 12
+#neighbour 8 15
+#neighbourspec 8 15 36
+#neighbour 8 17
+#neighbour 8 18
+#neighbourspec 8 18 36
+#neighbour 9 11
+#neighbour 9 15
+#neighbour 9 23
+#neighbour 10 13
+#neighbour 10 14
+#neighbour 10 19
+#neighbour 10 21
+#neighbourspec 10 21 36
+#neighbour 11 14
+#neighbourspec 11 14 2
+#neighbour 11 22
+#neighbourspec 11 22 2
+#neighbour 11 23
+#neighbour 12 16
+#neighbour 12 18
+#neighbour 12 25
+#neighbour 13 16
+#neighbour 13 19
+#neighbour 13 20
+#neighbour 13 24
+#neighbour 14 21
+#neighbour 14 22
+#neighbour 15 17
+#neighbour 15 23
+#neighbour 15 26
+#neighbour 16 24
+#neighbourspec 16 24 2
+#neighbour 16 25
+#neighbour 16 27
+#neighbour 17 18
+#neighbour 17 26
+#neighbour 18 25
+#neighbourspec 18 25 36
+#neighbour 18 26
+#neighbour 19 20
+#neighbour 19 21
+#neighbour 19 28
+#neighbour 19 30
+#neighbour 20 24
+#neighbour 20 30
+#neighbour 21 22
+#neighbour 21 28
+#neighbour 21 32
+#neighbourspec 21 32 2
+#neighbour 22 23
+#neighbourspec 22 23 2
+#neighbour 22 29
+#neighbour 22 32
+#neighbour 23 26
+#neighbour 23 29
+#neighbourspec 23 29 2
+#neighbour 23 34
+#neighbour 24 27
+#neighbourspec 24 27 2
+#neighbour 24 30
+#neighbour 24 31
+#neighbour 25 26
+#neighbour 25 27
+#neighbour 25 33
+#neighbourspec 25 33 2
+#neighbour 25 35
+#neighbourspec 25 35 16
+#neighbour 26 33
+#neighbourspec 26 33 2
+#neighbour 26 34
+#neighbour 26 38
+#neighbourspec 26 38 2
+#neighbour 27 31
+#neighbourspec 27 31 2
+#neighbour 27 35
+#neighbour 27 36
+#neighbour 28 30
+#neighbour 28 32
+#neighbourspec 28 32 2
+#neighbour 28 37
+#neighbourspec 28 37 2
+#neighbour 29 32
+#neighbour 29 34
+#neighbour 29 39
+#neighbourspec 29 39 16
+#neighbour 30 31
+#neighbour 30 37
+#neighbourspec 30 37 16
+#neighbour 30 40
+#neighbour 31 36
+#neighbourspec 31 36 2
+#neighbour 31 40
+#neighbour 32 37
+#neighbour 32 39
+#neighbour 33 35
+#neighbour 33 38
+#neighbour 33 41
+#neighbour 34 38
+#neighbour 34 39
+#neighbour 34 42
+#neighbour 35 36
+#neighbour 35 41
+#neighbour 35 45
+#neighbour 36 40
+#neighbour 36 45
+#neighbour 37 39
+#neighbour 37 40
+#neighbour 37 44
+#neighbour 38 41
+#neighbour 38 42
+#neighbourspec 38 42 16
+#neighbour 39 42
+#neighbourspec 39 42 2
+#neighbour 39 44
+#neighbour 40 43
+#neighbour 40 44
+#neighbour 40 45
+#neighbour 41 42
+#neighbour 41 45
+#neighbour 42 44
+#neighbourspec 42 44 2
+#neighbour 43 44
+#neighbourspec 43 44 2
+#neighbour 43 45
+#neighbourspec 43 45 2
+
+#terrain 1 8388608
+#terrain 2 8
+#terrain 3 0
+#terrain 4 8388608
+#terrain 5 0
+#terrain 6 8388608
+#terrain 7 8
+#terrain 8 8388608
+#terrain 9 0
+#terrain 10 8388617
+#terrain 11 8
+#terrain 12 0
+#terrain 13 4
+#terrain 14 9
+#terrain 15 8388608
+#terrain 16 8
+#terrain 17 1
+#terrain 18 8388609
+#terrain 19 1
+#terrain 20 1
+#terrain 21 8388617
+#terrain 22 8
+#terrain 23 8
+#terrain 24 9
+#terrain 25 8388616
+#terrain 26 8
+#terrain 27 8
+#terrain 28 8
+#terrain 29 8
+#terrain 30 8
+#terrain 31 8
+#terrain 32 8
+#terrain 33 8
+#terrain 34 5
+#terrain 35 8
+#terrain 36 8
+#terrain 37 8
+#terrain 38 10
+#terrain 39 10
+#terrain 40 2054
+#terrain 41 2
+#terrain 42 10
+#terrain 43 9
+#terrain 44 10
+#terrain 45 10
+
+

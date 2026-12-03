@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dom_agent"
+version = "0.0.1"
+description = "LLM seats for Dominions 6 games, driven through the dom_adapter CLI"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+# dom_adapter comes from this repo: pip install -r requirements.txt at the repo root
+dependencies = ["anthropic>=2.6", "dom_adapter"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+domplay = "dom_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

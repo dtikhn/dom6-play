@@ -1,0 +1,3620 @@
+{
+ "control": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score357)",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score112)",
+   " Cyy Coth the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 9)",
+   "best spell so far: Gift of Cheated Fate at 26,8 (score1000124)",
+   "castspell: cnr52 spl781 (Gift of Cheated Fate) vis0 x26 y8 spldmg1"
+  ],
+  "lab_items": []
+ },
+ "ms_smasher": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 7,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 2
+   },
+   "province": 39,
+   "items": []
+  },
+  "item": 25,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 9,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "odin_pike": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 173,
+   "type": {
+    "id": 501,
+    "name": "Allfather"
+   },
+   "magic": {
+    "astral": 3,
+    "death": 4,
+    "nature": 4,
+    "glamour": 1
+   },
+   "province": 39,
+   "items": []
+  },
+  "item": 7,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 37,
+   "astral": 8,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Enchanted Pike"
+  ]
+ },
+ "ms_sword": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 7,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 2
+   },
+   "province": 39,
+   "items": []
+  },
+  "item": 4,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "msh_smasher": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 159,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 3
+   },
+   "province": 39,
+   "items": [
+    "Dwarven Hammer"
+   ]
+  },
+  "item": 25,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 41,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score348)"
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "msh_sword": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 159,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 3
+   },
+   "province": 39,
+   "items": [
+    "Dwarven Hammer"
+   ]
+  },
+  "item": 4,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 39,
+   "astral": 10,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score350)",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score200)",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score51)"
+  ],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "ps_smasher": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 215,
+   "type": {
+    "id": 1982,
+    "name": "Priest Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 2,
+    "holy": 1
+   },
+   "province": 49,
+   "items": []
+  },
+  "item": 25,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 11,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "msh_dual": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 46,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "air": 1,
+    "earth": 3
+   },
+   "province": 49,
+   "items": [
+    "Dwarven Hammer"
+   ]
+  },
+  "item": 333,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 11,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Stone Birds"
+  ]
+ },
+ "msh_hammer": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 159,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 3
+   },
+   "province": 39,
+   "items": [
+    "Dwarven Hammer"
+   ]
+  },
+  "item": 29,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 7,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 38,
+   "astral": 9,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 7, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Dwarven Hammer"
+  ]
+ },
+ "paid": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "forger": {
+   "cnr": 7,
+   "type": {
+    "id": 325,
+    "name": "Master Smith"
+   },
+   "magic": {
+    "fire": 1,
+    "earth": 2
+   },
+   "province": 39,
+   "items": []
+  },
+  "item": 25,
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 19,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 30,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "free:earth:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 37,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 48,
+   "astral": 9,
+   "death": 8,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score621)"
+  ],
+  "lab_items": []
+ },
+ "free:astral:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 19,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 10,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 20,
+   "death": 7,
+   "nature": 3,
+   "glamour": 20,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 10, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": []
+ },
+ "free:air:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 21,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 22,
+   "water": 15,
+   "earth": 38,
+   "astral": 11,
+   "death": 8,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": []
+ },
+ "free:earth:1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 28,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 39,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": []
+ },
+ "x:7:25:earth:4": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 4
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 23,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 34,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:7:25:earth:3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 3
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 24,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 35,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:7:25:earth:2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 2
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 25,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Enchanted Pike",
+   "Smasher"
+  ]
+ },
+ "x:159:25:earth:1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 1
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 26,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [
+   {
+    "who": "Wallin the Master Smith",
+    "order": 4,
+    "lnr": 40,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 0,
+    "sneaking": 0
+   }
+  ],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating.",
+   "*** Wallin the Master Smith has an invalid host_order 4 (lnr 40, myland 1, myfort 1, lab 0, sneaking 0)"
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:159:25:earth:2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 2
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 25,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 14,
+   "water": 16,
+   "earth": 38,
+   "astral": 12,
+   "death": 11,
+   "nature": 2,
+   "glamour": 24,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:159:25:earth:3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 3
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 24,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 35,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score336)",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score130)",
+   " Cyy Coth the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 9)",
+   "best spell so far: Gift of Cheated Fate at 25,8 (score1000145)",
+   "castspell: cnr52 spl781 (Gift of Cheated Fate) vis0 x25 y8 spldmg1"
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:173:8:nature:0": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 8,
+  "debit": {
+   "nature": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 37,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Hardwood Club"
+  ]
+ },
+ "x:173:40:nature:0": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 40,
+  "debit": {
+   "nature": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Vine Whip"
+  ]
+ },
+ "x:173:341:nature:0": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 341,
+  "debit": {
+   "nature": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 7,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 11,
+   "water": 14,
+   "earth": 38,
+   "astral": 11,
+   "death": 8,
+   "nature": 0,
+   "glamour": 21,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 7, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Enormous Cauldron of Broth"
+  ]
+ },
+ "x:173:314:death:0": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 314,
+  "debit": {
+   "death": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 3,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 20,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 10,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 3, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Skull Talisman"
+  ]
+ },
+ "x:159:224:earth:0": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 224,
+  "debit": {
+   "earth": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [
+   {
+    "who": "Alarik the Master Smith",
+    "order": 11,
+    "lnr": 39,
+    "myland": 1,
+    "myfort": 1,
+    "lab": 1,
+    "sneaking": 0
+   }
+  ],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 7,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 9,
+   "water": 17,
+   "earth": 37,
+   "astral": 11,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 7, items 0) this turn. This could be caused by cheating.",
+   "*** Alarik the Master Smith has an invalid host_order 11 (lnr 39, myland 1, myfort 1, lab 1, sneaking 0)"
+  ],
+  "lab_items": []
+ },
+ "x:215:25:earth:3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 3
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 24,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 35,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:215:25:earth:4": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 25,
+  "debit": {
+   "earth": 4
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 23,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 34,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Smasher"
+  ]
+ },
+ "x:7:4:earth:1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 4,
+  "debit": {
+   "earth": 1
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 26,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 37,
+   "astral": 10,
+   "death": 14,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "x:7:4:earth:2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 4,
+  "debit": {
+   "earth": 2
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 25,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "x:7:4:earth:3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 4,
+  "debit": {
+   "earth": 3
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 24,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 35,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "x:159:29:earth:12": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 29,
+  "debit": {
+   "earth": 12
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 15,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 25,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Dwarven Hammer"
+  ]
+ },
+ "x:159:29:earth:13": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 29,
+  "debit": {
+   "earth": 13
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 14,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 25,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Dwarven Hammer"
+  ]
+ },
+ "x:159:29:earth:14": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "item": 29,
+  "debit": {
+   "earth": 14
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 13,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 19,
+   "water": 16,
+   "earth": 24,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Dwarven Hammer"
+  ]
+ },
+ "odin_hammer_whip": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "give_item",
+    "cnr": 159,
+    "slot": "hand1",
+    "to": 173
+   },
+   {
+    "kind": "forge",
+    "cnr": 173,
+    "item": 40
+   }
+  ],
+  "debit": {
+   "nature": 0
+  },
+  "findings": [
+   [
+    "NOT_ENOUGH_GEMS",
+    "warning",
+    "Vine Whip needs 10 nature gems, lab has 0"
+   ]
+  ],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 23,
+   "air": 12,
+   "water": 17,
+   "earth": 40,
+   "astral": 12,
+   "death": 7,
+   "nature": 0,
+   "glamour": 25,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Vine Whip"
+  ]
+ },
+ "odin_hammer_club": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "give_item",
+    "cnr": 159,
+    "slot": "hand1",
+    "to": 173
+   },
+   {
+    "kind": "forge",
+    "cnr": 173,
+    "item": 8
+   }
+  ],
+  "debit": {
+   "nature": 0
+  },
+  "findings": [
+   [
+    "NOT_ENOUGH_GEMS",
+    "warning",
+    "Hardwood Club needs 5 nature gems, lab has 0"
+   ]
+  ],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 37,
+   "astral": 10,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Hardwood Club"
+  ]
+ },
+ "odin_hammer_cauldron": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "give_item",
+    "cnr": 159,
+    "slot": "hand1",
+    "to": 173
+   },
+   {
+    "kind": "forge",
+    "cnr": 173,
+    "item": 341
+   }
+  ],
+  "debit": {
+   "nature": 0
+  },
+  "findings": [
+   [
+    "NOT_ENOUGH_GEMS",
+    "warning",
+    "Enormous Cauldron of Broth needs 15 nature gems, lab has 0"
+   ]
+  ],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 7,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 11,
+   "water": 14,
+   "earth": 37,
+   "astral": 9,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 7, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Enormous Cauldron of Broth"
+  ]
+ },
+ "ms_nohammer_smasher": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "unequip",
+    "cnr": 159,
+    "slot": "hand1"
+   },
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 25
+   }
+  ],
+  "debit": {
+   "earth": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 10,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Dwarven Hammer",
+   "Smasher"
+  ]
+ },
+ "ms_nohammer_hammer": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "unequip",
+    "cnr": 159,
+    "slot": "hand1"
+   },
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 29
+   }
+  ],
+  "debit": {
+   "earth": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 7,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 11,
+   "water": 16,
+   "earth": 37,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 7, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Dwarven Hammer",
+   "Dwarven Hammer"
+  ]
+ },
+ "ps_sword": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 215,
+    "item": 4
+   }
+  ],
+  "debit": {
+   "earth": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "ps_sword@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 215,
+    "item": 4
+   }
+  ],
+  "debit": {
+   "earth": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 26,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 37,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "ps_sword@2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 215,
+    "item": 4
+   }
+  ],
+  "debit": {
+   "earth": 2
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 25,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 5,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "ps_sword@3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 215,
+    "item": 4
+   }
+  ],
+  "debit": {
+   "earth": 3
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 24,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 35,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Blacksteel Sword"
+  ]
+ },
+ "ms_plate": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 231
+   }
+  ],
+  "debit": {
+   "earth": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 14,
+   "earth": 38,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Blacksteel Full Plate"
+  ]
+ },
+ "ms_firesword": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 3,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 10,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 3, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "free:fire:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 29,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 31,
+   "air": 14,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 21,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": []
+ },
+ "free:nature:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 10,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 19,
+   "air": 12,
+   "water": 34,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 9,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": []
+ },
+ "free:death:10": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 19,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 5,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 20,
+   "air": 9,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 20,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 5, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 60 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score1102)",
+   "spellpoint check 60 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score340)",
+   "spellpoint check 60 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score25)",
+   " Rothari the Master Smith cast spell (favspell Gift of Cheated Fate) (mayusegems 0, choices 25)",
+   "best spell so far: Gift of Cheated Fate at 76,25 (score1000025)",
+   "castspell: cnr92 spl781 (Gift of Cheated Fate) vis0 x76 y25 spldmg1"
+  ],
+  "lab_items": []
+ },
+ "ms_firesword@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 18,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 9,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword@2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 2
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 17,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 20,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 21,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword@3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 3
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 16,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 18,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score243)",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score145)",
+   " Cyy Coth the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 9)",
+   "best spell so far: Gift of Cheated Fate at 26,8 (score1000174)",
+   "castspell: cnr52 spl781 (Gift of Cheated Fate) vis0 x26 y8 spldmg1"
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword@4": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 4
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 15,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 18,
+   "air": 11,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating.",
+   "spellpoint check 89 Gift of Cheated Fate",
+   "best spell so far  Gift of Cheated Fate (score218)"
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword@5": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 5
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 14,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 17,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "msh_firesword": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 3,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 15,
+   "earth": 38,
+   "astral": 11,
+   "death": 9,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 3, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "msh_firesword@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 18,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 21,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "msh_firesword@2": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 2
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 17,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 20,
+   "air": 12,
+   "water": 16,
+   "earth": 36,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 28,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "msh_firesword@3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 1
+   }
+  ],
+  "debit": {
+   "fire": 3
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 16,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 1,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 19,
+   "air": 12,
+   "water": 16,
+   "earth": 37,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 1, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "odin_pike_g1@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 173,
+    "item": 7,
+    "gems": 1
+   }
+  ],
+  "debit": {
+   "astral": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 8,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 22,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 10,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Enchanted Pike"
+  ]
+ },
+ "ms_firesword_g3@3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1,
+    "gems": 3
+   }
+  ],
+  "debit": {
+   "fire": 3
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 16,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 19,
+   "air": 13,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword_g1@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1,
+    "gems": 1
+   }
+  ],
+  "debit": {
+   "fire": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 18,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "msh_firesword_g1@1": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 159,
+    "item": 1,
+    "gems": 1
+   }
+  ],
+  "debit": {
+   "fire": 1
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 18,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 0,
+   "glamour": 23,
+   "blood": 0
+  },
+  "log": [],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ },
+ "ms_firesword_g3": {
+  "gems_before": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "orders": [
+   {
+    "kind": "forge",
+    "cnr": 7,
+    "item": 1,
+    "gems": 3
+   }
+  ],
+  "debit": {
+   "fire": 0
+  },
+  "findings": [],
+  "gems_written": {
+   "fire": 19,
+   "air": 11,
+   "water": 15,
+   "earth": 27,
+   "astral": 9,
+   "death": 9,
+   "nature": 0,
+   "glamour": 22,
+   "blood": 0
+  },
+  "hosted": true,
+  "turn_after": 24,
+  "rejected": [],
+  "cheat": [
+   {
+    "who": "Ulm",
+    "gold": 0,
+    "gems": 2,
+    "items": 0
+   }
+  ],
+  "gems_after": {
+   "fire": 21,
+   "air": 12,
+   "water": 16,
+   "earth": 38,
+   "astral": 11,
+   "death": 10,
+   "nature": 5,
+   "glamour": 22,
+   "blood": 0
+  },
+  "log": [
+   "Ulm had an unexplainable increase of wealth (gold 0, gems 2, items 0) this turn. This could be caused by cheating."
+  ],
+  "lab_items": [
+   "Fire Sword"
+  ]
+ }
+}

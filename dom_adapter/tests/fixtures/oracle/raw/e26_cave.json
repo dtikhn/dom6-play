@@ -1,0 +1,254 @@
+{
+ "orders": [
+  {
+   "kind": "move",
+   "cnr": 101,
+   "province": 93
+  },
+  {
+   "kind": "move",
+   "cnr": 117,
+   "province": 83,
+   "via": 93
+  },
+  {
+   "kind": "move",
+   "cnr": 72,
+   "province": 94
+  }
+ ],
+ "findings": [
+  [
+   "move",
+   {
+    "code": "NOT_ADJACENT",
+    "message": "the destination 94 is not adjacent to 35",
+    "hint": "neighbours of 35: [20, 24, 33, 45, 46, 93] (cave entrances to other planes included; `dom show connections`)",
+    "severity": "warning",
+    "evidence": "confirmed",
+    "rule": "movement.adjacent",
+    "data": {
+     "route": [
+      35,
+      94
+     ],
+     "from": 35,
+     "to": 94,
+     "neighbours": [
+      20,
+      24,
+      33,
+      45,
+      46,
+      93
+     ]
+    }
+   }
+  ]
+ ],
+ "warnings": [],
+ "before": {
+  "72": {
+   "prov": 35,
+   "order": "research",
+   "param": 0
+  },
+  "101": {
+   "prov": 35,
+   "order": "defend",
+   "param": 143
+  },
+  "117": {
+   "prov": 35,
+   "order": "defend",
+   "param": 319
+  }
+ },
+ "hosted": true,
+ "turn_after": 22,
+ "rejected": [
+  {
+   "who": "Abhimanyusuta the Abbot Magus Supreme",
+   "order": 1,
+   "lnr": 35,
+   "myland": 1,
+   "myfort": 1,
+   "lab": 1,
+   "sneaking": 0
+  }
+ ],
+ "cheat": [],
+ "after": {
+  "72": {
+   "prov": 35,
+   "order": "defend",
+   "param": 0
+  }
+ },
+ "battles": [
+  {
+   "province": {
+    "id": 93,
+    "name": "Crystal Fields"
+   },
+   "attacker": {
+    "nation": {
+     "id": 67,
+     "name": "Ind"
+    },
+    "start": 2,
+    "survived": 0,
+    "units": [
+     {
+      "id": 3286,
+      "name": "Abbot Magus Supreme"
+     },
+     {
+      "id": 0,
+      "name": null
+     },
+     {
+      "id": 2,
+      "name": "Standard"
+     }
+    ]
+   },
+   "defender": {
+    "nation": {
+     "id": 0,
+     "name": "Independents"
+    },
+    "start": 287,
+    "survived": 157
+   }
+  }
+ ],
+ "messages": [
+  {
+   "kind": "battle",
+   "text": "There was a battle in Crystal Fields.\n\nOur forces were beaten by the defending forces of Independents.\n"
+  }
+ ],
+ "log_lines": [
+  "lnr 93, pot 103",
+  "ai_move2thrones",
+  "  multimove start 8, dest 8",
+  "  multimove: findpath 8->8 = 0, ok 0",
+  "  multimove: mapmove to 0 failed",
+  "  multimove: no move 0",
+  "ai_move2thrones",
+  "  multimove start 28, dest 54",
+  "  multimove: findpath 28->54 = 39, ok 0",
+  "  multimove: findpath 39->54 = 43, ok 0",
+  "  multimove: mapmove to 43 failed",
+  "  multimove: to 39 and 54",
+  "  multimove start 28, dest 54",
+  "  multimove: findpath 28->54 = 39, ok 0",
+  "  multimove: findpath 39->54 = 43, ok 0",
+  "  multimove: mapmove to 43 failed",
+  "  multimove: to 39 and 54",
+  "  multimove start 27, dest 54",
+  "  multimove: findpath 27->54 = 39, ok 0",
+  "  multimove: findpath 39->54 = 43, ok 0",
+  "  multimove: mapmove to 43 failed",
+  "  multimove: to 39 and 54",
+  "  multimove start 27, dest 54",
+  "  multimove: findpath 27->54 = 39, ok 0",
+  "  multimove: findpath 39->54 = 43, ok 0",
+  "  multimove: mapmove to 43 failed",
+  "  multimove: to 39 and 54",
+  "  multimove start 39, dest 54",
+  "  multimove: findpath 39->54 = 43, ok 0",
+  "  multimove: findpath 43->54 = 54, ok 1",
+  "  multimove: mapmove to 54 failed",
+  "  multimove: to 43 and 54",
+  "  multimove start 22, dest 54",
+  "  multimove: findpath 22->54 = 28, ok 0",
+  "  multimove: findpath 28->54 = 39, ok 0",
+  "  multimove: mapmove to 39 failed",
+  "  multimove: to 28 and 54",
+  "ai_move2thrones",
+  "*** Abhimanyusuta the Abbot Magus Supreme has an invalid host_order 1 (lnr 35, myland 1, myfort 1, lab 1, sneaking 0)",
+  "initbattle lnr0 speclnr48 castlemode0 fort0 landowner0 highfarkillrit -1 (check=33833)",
+  "initbattle scales: 0 1 2 -1 0 0",
+  "mid initbattle",
+  "afterdef initbattle",
+  "battlecount Fadius the Assassin, kills 0",
+  "battlecount Eilophys the Commander, kills 0",
+  "initbattle END lnr0 (check=39791) size 9x3",
+  "Random battle map lnr0, 512x512, island 0, rand 31, rug 0.08",
+  "host status: Init battle (tcpserver 0)",
+  "before battle deployment",
+  "battle setup completed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "removeobsoleteorders p61, 0 removed",
+  "removeobsoleteorders p0, 0 removed",
+  "expirebattleenches Eilophys the Commander (unr 1530, hp -2, lnr 0 [-1,-1])",
+  "battle winner 61, afterbatticks 150000",
+  "- Battle Aftermath (check=58080) -",
+  "Remove all temp units",
+  "battlecount Fadius the Assassin, kills 1",
+  "battlecount Eilophys the Commander, kills 0",
+  "Remove all temp units",
+  "Remove all temp units",
+  "cleanupbattle",
+  "bc, after battle",
+  "host: validatemoves",
+  "host: move",
+  "  friendly move: Astrimunes the Inquisitor (unr 221, hp 9, lnr 12) moving from 12 to 14",
+  "moveunitmount Royal Guard (unr 3, hp 12, lnr 14) -> 14 (-1)",
+  "moveunitmount Royal Guard (unr 5, hp 12, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 11, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 13, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 15, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Royal Guard (unr 22, hp 12, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 46, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 219, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 242, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 256, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Royal Guard (unr 287, hp 12, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 301, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 303, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 307, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 327, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 376, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 378, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 394, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 456, hp 14, lnr 14) -> 14 (-1)",
+  "moveunitmount Knight of the Chalice (unr 605, hp 14, lnr 14) -> 14 (-1)"
+ ]
+}

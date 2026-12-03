@@ -1,0 +1,41 @@
+# Middle Age, one LLM seat against four built-in AI nations (normal).
+# Asphodel (53) is played by Claude Code (Opus 5.5, high effort) with the pretender built by `domplay design`
+# (designs/asphodel_d1: an awake Carrion Dragon, D5 N5); Ulm (60), Agartha (59), Ys (85) and Shinuyama (70) are AI
+# nations played by the host.
+# Created 2026-11-15 with:
+#   dom game new asph1 --save-dir C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames
+#     --pretender c:/Dima/Pets/dom_agent/designs/asphodel_d1/mid_asphodel.2h --era 2 --randmap 15
+#     --ai 60=normal --ai 59=normal --ai 85=normal --ai 70=normal
+#     --flag=--thrones --flag=0 --flag=5 --flag=0 --flag=--requiredap --flag=8
+#     --flag=--cavepart --flag=32 --flag=--seapart --flag=47 --flag=--seasize --flag=350
+# Thrones: 5 of level 2 (10 points on the map), 8 points to win: four of the five.
+# Map: random, 15 provinces per player, rerolled until all land was one continent with the three land capitals on
+# it, Ys's sea had 10-12 provinces, Agartha's cave 8-20 and Asphodel's capital at least 3 land neighbours (earlier
+# maps: Asphodel on a small island; then 10 thrones by mistake). Surface 1-79: 65 land provinces in one piece; one
+# sea of 12 (1 4 5 6 7 8 9 12 17 21 32 38) where Ys starts (9), and two single lakes (55, 71). The Realm Beneath
+# 80-128: one cave of 14 provinces, Agartha starts in it (121). Entrances 3<->83, 18<->111, 23<->125, 29<->123.
+# Asphodel starts in 13 (a small forest province): neighbours 15 16 22 25 (land) and 8 (sea), 10 land provinces
+# within two steps. Ulm is in 36 (5 land steps away), Shinuyama in 74 (7 steps). One throne is known on turn 1:
+# the Throne of Law in 32, a province of Ys's sea.
+# Terrain: the adapter shows the real terrain (forest, swamp, waste, farm, highlands) of provinces the seat has
+# seen; the others read `Land type not seen` until a scout or a neighbouring army sees them (dom_adapter E54).
+# The .map files never have the land types on a random map.
+# Run: domplay run --game asph1 --host headless --until-turn <N> --wait-on-limit
+[game]
+name = "asph1"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "mid_asphodel"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "default"
+design = "designs/asphodel_d1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 300
+turn_timeout = 7200

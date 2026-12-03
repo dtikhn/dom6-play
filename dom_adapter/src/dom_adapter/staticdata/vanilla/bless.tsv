@@ -1,0 +1,94 @@
+id	name	path0	level0	path1	level1	cost	scales	stackable	passive	incarnate	buffs1	buffs2	attrs	text
+0	Increased Morale	F	0			0		0	0	0			308=1	
+1	Superior Morale	F	1			1		1	0	0			308=1	Sacred units will receive more morale than usual when blessed (+1 morale).
+2	Wasteland Survival	F	1	D	1	2		0	1	0			423=1	All sacred units will have the Wasteland Survival trait. This makes it 4 map movement points cheaper to travel through a full wasteland province and also reduces the amount of supplies they require while in those provinces.
+3	Fire Resistance	F	2			2		1	0	0			198=5	Blessed units will gain fire resistance (5 protection).
+4	Attack Skill	F	2			2		1	0	0			1057=1	Blessed units will get increased attack skill (+1 attack skill), making it easier to both hit enemy units and repel attacks.
+5	Inspirational Presence	F	3			3		1	1	0			368=1;160=50	Sacred commanders will be able to command more units and also grant a morale bonus to their squads (+1 Inspirational, +50 Leadership). Sacred commanders that normally cannot lead units will not gain any extra leadership.
+6	Righteous Wrath	F	4			4		0	0	0			1030=3	Blessed units will become filled with righteous fury if another sacred unit is killed in its vicinity (range 2). The furious one will get increased strength attack skill and morale for a short while (Att +3, Str +3, Morale +6).
+7	Death Explosion	F	5			5		0	0	1			297=6	Blessed units will explode in huge fireballs when they die (10 AP dmg, AoE 4+size).
+8	Heat Aura	F	5			5		0	0	1			316=3;198=10	Blessed units with Heat Aura will spread extreme heat around them that will fatigue or put on fire everyone nearby. The heat is more intense in hot climates. This blessing will also grant some heat resistance (10 protection).
+9	Fire Shield	F	6			6		0	0	1			652=7	Blessed units will gain a shield of fire around them. Anyone trying to strike them will take damage from the fire, though less if they have long weapons (up to 7 AP dmg).
+10	Flaming Weapons	F	7			7		0	0	1			545=8	Attacks from blessed units will be imbued with an additional fire damage effect (8 AP dmg). This will affect all weapons except ice weapons and natural ranged attacks such as mind blasts and breath weapons.
+11	Unbearable Splendour	F	8	S	4	12		0	0	1			244=1	Blessed units are surrounded by an aura of Unbearable Splendour. Anyone trying to strike them must pass a MR check or be permanently blinded.
+12	Precision	A	1			1		1	0	0			181=1	Blessed units will have their Precision increased (+1 precision).
+13	Shock Resistance	A	2			2		1	0	0			199=5	Blessed units will gain shock resistance (5 protection).
+14	Farshot	A	2			2		1	0	0			548=30	Blessed units will have their missile weapon range increased by 30%. Natural weapons and spells are not affected by this blessing.
+15	Swiftness	A	4			4		1	0	0			595=30;377=1	Blessed units will run with the speed of the wind. This increases movement speed and defence (+30% movement rate, +1 defence skill). The units are also more likely to strike first in combat, though the speed of their attacks is not increased.
+16	Storm Flight	A	4			4		0	0	0			175=1	Blessed flying units can fly unhindered by storms.
+17	Wind Walker	A	5			5		0	1	1			426=6	All sacred units will be able to march about one province further per month (Map Move +6).
+18	Weightlessness	A	5	E	1	6		0	0	1	4503599627370496		1027=50	Blessed units and their equipment becomes almost weightless. They ignore most of the weight of heavy armors as well as gains the 'floating' trait. Encumbrance from armors is halved, but spellcasting is still difficult. Mounts with weightless riders will not receive the encumbrance penalty for having a rider.
+19	Air Shield	A	6			6		0	0	1			208=80	Blessed units are protected from incoming missiles. Missiles that can be blocked by shields have a 80% chance of being negated.
+20	Thunder Weapons	A	7			7		0	0	1			546=1	Attacks from blessed units will be imbued with an additional shock damage effect (1 AN capped dmg + 3 AN fatigue dmg). This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+21	Charged Bodies	A	8			8		0	0	1			547=1;199=5	Blessed units will get a charge body effect. When a charged unit is struck his attacker will be struck by an electrical attack (20 AN shock dmg) and the blessed unit will be struck by a small discharge (5 AN shock damage). This blessing also provides some protection against shock damage, but maybe not enough to avoid harm altogether (5 protection).
+22	Flight	A	9			9		0	0	1	131072			Blessed units are granted the ability to fly for the remainder of the battle.
+23	Winter's Gift	W	1			1	cold 1	0	1	0			576=1	All sacred units will disregard movement penalties from cold climate.
+24	Swamp Survival	W	1	N	1	2		0	1	0			424=1	All sacred units will have the Swamp Survival trait. This makes it 4 map movement points cheaper to travel through a full swamp province and also reduces the amount of supplies they require while in those provinces.
+25	Cold Resistance	W	2			2		1	0	0			201=5	Blessed units will gain cold resistance (5 protection).
+26	Swimming	W	2			2		0	1	0			571=1	All sacred units will be able to cross rivers and move almost unhindered if fighting underwater (-1 Def, +1 Enc). The blessing does not grant water breathing however.
+27	Defence Skill	W	2			2		1	0	0			377=1	Blessed units will be more difficult to hit in combat (+1 defence skill).
+28	Chill Aura	W	5			5		0	0	1			220=3;201=10	Blessed units will be surrounded by an aura of numbing cold that will fatigue or freeze everyone nearby. The aura is more intense in cold climates. This blessing will also grant some cold resistance (10 protection).
+29	Slowing Weapons	W	5			5		0	0	1			1035=5	Attacks from blessed units will make those hit apathetic and slow unless they resist the effect (Slow 50%, Att -2, Def -2).
+30	Vitriol Weapons	W	6	F	2	8		0	0	1			1034=7	The weapons of blessed units are coated in vitriol. Those hit will suffer from acidic burns and their armors might become damaged (7 AP acid damage).
+31	Water Breathing	W	6			6		0	1	1			110=1	All sacred units will be able to breathe water, cross rivers and enter the sea.
+32	Frost Mist Weapons	W	7			7	cold 1	0	0	1			1028=1	Attacks from blessed units will project a cloud of cold intense enough to harm those in the area (area 1 cold cloud 3).
+33	Quickness	W	9			9	magic 1	0	0	1	262144			Blessed units are quickened. Quickened units move and attack twice as fast and get +2 to their attack and defence skill.
+34	Mountain Survival	E	1			1		0	1	0			421=1	All sacred units will have the Mountain Survival trait. This makes it 4 map movement points cheaper to travel through mountain and highland provinces and also reduces the amount of supplies they require in those terrains.
+35	Reinvigoration	E	2			2		1	0	0			117=1	Blessed units will recover from fatigue at a much higher rate (+1 reinvigoration).
+36	Reconstruction	E	5			5		0	0	1			1069=5	Blessed inanimate units, such as sacred statues or telestic animates, will reform their bodies and recover from damage. The ability works like regeneration and damaged units will heal a percentage of their max HP each combat turn.
+37	Strength of the Earth	E	2			2		1	0	0			1058=1	Blessed units will receive increased strength (+1 str)
+38	Unbreakable	E	4			4		0	0	0			406=3	Blessed units will be very resistant to getting permanent battle afflictions (75% protection from afflictions).
+39	Resilience of the Earth	E	6			6		0	0	1			198=10;199=10	Blessed units will gain resistance to fire and shock damage (10 protection).
+40	Larger	E	4	N	3	7		0	1	1	2147483648			All sacred units of size 9 or less will be larger, stronger and able to withstand more damage (+1 size, +30% HP, +3 strength, -1 defence skill, +2 map move). This effect is always active and does not require the sacred unit to be blessed.
+41	Hard Skin	E	6			6		0	0	1	70368744177664			Blessed units will receive increased protection (+5 natural protection).
+42	Fortitude	E	7			7		0	0	1	481036337152			Blessed units will be more resistant to all physical damage (half damage from pierce/slash/blunt weapons).
+43	Arcane Command	S	1			1		1	1	0			158=25	All sacred commanders will be able to lead up to ten magic beings. Sacred commanders already able to lead magic beings will have their magic leadership increased by 25.
+44	Magic Resistance	S	2			2		1	0	0			161=1	Blessed units will be less vulnerable to magic that can be resisted (+1 Magic Resistance).
+45	Spirit Sight	S	3	D	1	4		0	1	0			607=1	All sacred units will be able to see invisible units and fight in the dark without penalties. They also ignore certain glamour effects such as Blur, Displacement and Invisibility.
+46	Solar Weapons	S	3	F	1	4		0	0	0			543=4	Attack from blessed units will be imbued with an additional solar strike damage effect (4 AP dmg) that deals triple damage against undead and demons after protection. This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+47	Far Caster	S	4			4		0	0	0			556=50	Blessed mages and priests will be able to cast their combat spells at a much greater range than usual (+50% combat spell range).
+48	Arcane Finesse	S	4			4		0	0	0			162=1	Blessed mages, priests and some units with magic natural attack will be more likely to penetrate enemy magic resistance (+1 penetration).
+49	Magic Weapons	S	5			5		0	0	1			542=1	Attack from blessed units will count as magical. They will be able to hit and damage ethereal and invulnerable units without any penalties. This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+50	Twist Fate	S	6			6		0	0	1			541=1	The first successful attack against blessed units will be negated by the twist fate effect.
+51	Fateweaving	S	7			7	misfortune 1	0	0	1			601=5	Blessed units will be observed by the Fates. Anyone striking the unit will have their fate rewritten and suffer from misfortunes for the next few rounds of battle.
+52	Etherealness	S	8			8	magic 2	0	0	1	134217728			Blessed units will be very difficult to harm with non-magical damage, such as from mundane weapons or from spells such as Bladewind (75% chance to negate damage). Ethereal units are also able to pass through solid objects such as castle walls.
+53	Undying	D	1			1		1	0	0			415=2	Blessed units will fight on even after they have been killed (undying 2 HP). Living units that have died will die for real after the combat, but undead units will survive the ordeal.
+54	Undead Command	D	1			1		1	1	0			159=50	All sacred commanders will be able to lead more undead units (+50 undead leadership). This also works for commanders that would not normally be able to lead undead units.
+55	Half Dead	D	2			2	death 2	0	1	0			537=1;513=80	All sacred units will be in a semi-undead state. They will not require anything to eat and they are seldom affected by diseases. This effect is always active and does not require the sacred unit to be blessed. (need not eat, disease res +80).
+56	Mending Bones	D	3			3		0	1	0			569=1	All sacred undead units will heal battle afflictions over time outside of battle. Mending Bones does not work on those who suffer from old age.
+57	Withering Weapons	D	4			4		0	0	0			539=3	Blessed units will get withering weapons. Anyone wounded by a withering weapon will get decayed if they fail a Magic Resistance roll. This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+58	Stygian Flesh	D	5			5		0	0	1			382=10	Blessed units will become resistant to non-magical damage (10 invulnerability).
+59	Reforming Flesh	D	6			6		0	0	1			1068=10	Blessed undead units will recover from damage at an extremely high rate (regeneration +10%). Units that have regeneration naturally will get an increased rate of regeneration after being blessed with this effect. Reforming Flesh has no effect on non-undead units.
+60	Reanimators	D	7			7		0	1	1			514=50;159=5	Any living enemy killed by a blessed unit has a chance to rise as a soulless being and fight for its killer until the end of the battle or until it is felled once more. Priests also get the ability to command a limited number of undead beings. (reanimation chance 50%, +5 undead leadership).
+61	Death Weapons	D	8			8		0	0	1			540=2	Attacks from blessed units will be imbued with an additional death damage effect (2 AN dmg) that can also disease the target. Both effects of the death attack can be individually negated by Magic Resistance. This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+62	Fear	D	9			9	turmoil 1	0	0	1			183=5	Blessed units become extremely frightening and nearby enemies risk fleeing (Fear 5).
+63	Resilient	N	1			1		1	0	0			305=1	Blessed units will be able to withstand more damage before they die (+1 HP).
+64	Low Light Vision	N	1			1		0	0	0			281=50	Blessed units will be able to see in the dark, just as well as a cat (darkvision 50).
+65	Poison Resistance	N	2			2		1	0	0			200=5	Blessed units will gain poison resistance (5 protection).
+66	Forest Survival	N	2			2		0	1	0			422=1	All sacred units will have the Forest Survival trait. This makes it as easy to travel through forests as if they were plains, and also reduces the amount of supplies they require in forest provinces.
+67	Unaging	N	3			3	magic 1	0	1	0			479=75	All sacred units are granted long lives by their God and only age one year every four years.
+68	Poison Weapons	N	4			4	death 1	0	0	0			538=5	Blessed units will have all their weapons coated in poison that will affect anyone that gets struck and wounded (5 poison dmg). This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+69	Recuperation	N	5			5		0	1	1			568=1	All sacred units will heal battle afflictions over time outside of battle. Recuperation does not work on undead, lifeless, spiritform beings and those who suffer from old age.
+70	Berserker	N	5			5		0	1	1			190=2	All sacred units will be able to go berserk when they are wounded in battle (berserker +2).
+71	Barkskin	N	6			6		0	0	1	16			Blessed units will receive a barklike skin that is very difficult to damage (+7 (max 10) natural protection). Barkskin has no effect on spiritform creatures.
+72	Regeneration	N	7			7		0	0	1			1065=10	Blessed units will recover from damage at an extremely high rate (regeneration +10%). Units that have regeneration naturally will get an increased rate of regeneration after being blessed. Inanimate units are not affected by this blessing.
+73	Undreaming	G	1			1		0	1	0			1088=4	All sacred units will be more resistant versus sleep effects (+4 MR vs sleep). The chance of waking up each combat round is also doubled.
+74	Quiet Stride	G	2			2		0	1	0			390=20	All stealthy sacred units move with exceptional stealth. The stealth value of sneaking sacreds is increased by +20.
+75	True Sight	G	3			3		0	1	0			1011=1	All sacred units can see through illusions and glamour. They also ignore certain glamour effects such as Blur, Displacement and Invisibility. They are still affected by darkness.
+76	Blur	G	3			3		0	0	0		4398046511104		Blessed units will become blurred and difficult to see and attack in melee. Attacking units have their attack skill reduced by 2. Attackers with true sight or spirit sight ignore the Blurred condition as do blind ones. Blur has no effects on units that are invisible or displaced.
+77	Obfuscate	G	6			6		0	1	1			108=40	All sacred units are stealthy. Already stealthy sacreds will become even more difficult to find (stealth +40).
+78	Awe	G	6	F	2	8		0	0	1			105=3	Blessed units will have Awe (+3). Anyone trying to strike them must pass a morale check first.
+79	Displacement	G	7			7		0	0	1		8796093022208		Blessed units appear beside their actual location and are very difficult to hit in melee. Attacking units have their attack skill reduced by 5. Attackers with true sight or spirit sight ignore the Displaced condition as do blind ones. Displacement has no effect on invisible units.
+80	Dread	G	8			8	magic 1	0	0	1			1089=5	Blessed units are shrouded in nightmares. Nearby enemies will see these nightmares as if they were real and likely flee from battle. Units that can see invisible can see through the illusions and are not affected. (Fear +5, true sight negates).
+81	Luck	G	8			8	luck 2	0	0	1	2			Blessed units will be very lucky when it comes to avoiding that last fatal blow (75% chance to negate).
+82	Strong Vitae	B	1			1		1	0	0			305=1	Blessed units will be able to withstand more damage before they die (+1 HP).
+83	Strength of the Flesh	B	2			2		1	0	0			1058=1	Blessed units will receive increased strength (+1 str)
+84	Strong Blood	B	3			3		0	1	0			200=5;513=80	All sacred units have +5 poison resistance and +80 disease resistance at all times.
+85	Enchanted Blood	B	4			4		0	0	0			1037=1	Blessed units regenerates 0.5 HP each round and gets +1 magic resistance. Also profuse bleeding will stop almost at once.
+86	Blood Surge	B	4			4		0	0	0			554=3	Blessed units will receive a blood surge as soon as they kill someone. The blood surge effect will last a few rounds and greatly increase the combat abilities of the unit (+3 Att, +3 Str, +1 Def, +1 Reinvigoration). Blood Surge will not take effect when killing an inanimate unit.
+87	Blood Bond	B	5			5		0	0	1			555=5	Blessed units will transfer half of all incoming damage to other blessed friendly units that are nearby (range 5).
+88	Unholy Weapons	B	6			6		0	0	1			544=15	Attack from blessed units will strike with an additional unholy damage (15 AP dmg) that can only damage false pretenders and their sacred troops. This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+89	Blood Vengeance	B	7			7		0	0	1			414=1	Blessed units will get the Blood Vengeance trait. If the blessed unit is wounded the attacker must roll MR or get an equal amount of damage.
+90	Vampiric Weapons	B	8	D	4	12		0	0	1			1032=3	Attacks from blessed units will drain the life force from living enemies. Those wounded will take an additional damage that is added to the blessed ones hit points (3 AN drain damage). This will affect all weapons except natural ranged attacks such as mind blasts and breath weapons.
+91	Awareness	A	3			3		0	0	0			573=2	Blessed units have an uncanny awareness of their surroundings and can almost feel the air move around them (unsurroundable +2).
+92	Heroism	G	1			1		1	1	0			1137=35	All sacred units will gain +35% more experience.

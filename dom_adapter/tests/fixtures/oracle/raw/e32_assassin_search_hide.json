@@ -1,0 +1,1316 @@
+{
+ "assassin56": {
+  "target": 56,
+  "plain": 138,
+  "before": {
+   "turn": 16,
+   "commanders": {
+    "139": {
+     "name": "The Lost One",
+     "type": "Star Child",
+     "province": 47,
+     "owner": 67,
+     "hp": 14,
+     "order": [
+      0,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    },
+    "138": {
+     "name": "Saisonie",
+     "type": "Cannibal Warlord",
+     "province": 47,
+     "owner": 67,
+     "hp": 15,
+     "order": [
+      3,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    }
+   },
+   "battles": [
+    {
+     "kind": "field",
+     "province": 18,
+     "attacker": "Ind",
+     "defender": "Independents"
+    },
+    {
+     "kind": "field",
+     "province": 53,
+     "attacker": "Ind",
+     "defender": "Independents"
+    }
+   ],
+   "messages": [
+    "Peitevins the Cannibal Shaman Chief has searched Latien for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+   ]
+  },
+  "month1": {
+   "hosted": true,
+   "turn_after": 17,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56'",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end' '__under_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end' '__randommap_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__randommap_van3.map), len 5002 [__randommap_van3.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "  Fadius trying to assassinate Shazidi in land Corbion",
+    "msg to bad msgnbr -1: 'Shazidi was the victim of an assassination attempt.",
+    "msg to 61: 'Fadius tried to assassinate Shazidi the Lion Tribe Warrior.",
+    "battlecount Fadius the Assassin, kills 0",
+    "Get an order for Fadius the Assassin, ord 0, (oldord 0)",
+    "ord: single Fadius the Assassin, q=0, spnr=-1",
+    "shoot: Lion Tribe Warrior at Assassin, fired 1",
+    "Get an order for Fadius the Assassin, ord 0, (oldord 17)",
+    "giveselford: Fadius the Assassin, preord 10, bebrave 0",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 10, evals 1",
+    "shootforreal2: Lion Tribe Warrior at Assassin, fired 1, delaypart 95",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 9, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 7, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 6, evals 1",
+    "realbatmelee Assassin strikes Commoner with Short Sword (reach 1)",
+    "realbatmelee Assassin strikes Commoner with Poison Dagger (reach 1)",
+    "ma: Assassin nextw 'Strong Poison', aoe 0, hittype 3, q 15",
+    "Squad -1 (Fadius the Assassin) has 1 morale problems (ss 1/1, limit 0, sm 14) round 1",
+    "morale: squad -1 (Fadius the Assassin) check:___ goodmrl 19+9 badmrl 14+12",
+    "shoot: Lion Tribe Warrior at Assassin, fired 1",
+    "shootforreal2: Lion Tribe Warrior at Assassin, fired 1, delaypart 95",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 4, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 5, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Lion Tribe Warrior, dist 2, evals 1",
+    "realbatmelee Assassin strikes Lion Tribe Warrior with Short Sword (reach 1)",
+    "realbatmelee Assassin strikes Lion Tribe Warrior with Poison Dagger (reach 1)",
+    "ma: Assassin nextw 'Strong Poison', aoe 0, hittype 3, q 18"
+   ],
+   "mid_ind": {
+    "turn": 17,
+    "commanders": {
+     "139": {
+      "name": "The Lost One",
+      "type": "Star Child",
+      "province": 56,
+      "owner": 0,
+      "hp": 14,
+      "order": [
+       2,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     },
+     "138": {
+      "name": "Saisonie",
+      "type": "Cannibal Warlord",
+      "province": 47,
+      "owner": 67,
+      "hp": 15,
+      "order": [
+       3,
+       0
+      ],
+      "searched": {
+       "fire": 1,
+       "air": 0,
+       "water": 2,
+       "earth": 1,
+       "astral": 3,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 2
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 24,
+      "attacker": "Ind",
+      "defender": "Independents"
+     },
+     {
+      "kind": "field",
+      "province": 24,
+      "attacker": "Ermor",
+      "defender": "Ind"
+     }
+    ],
+    "messages": [
+     "Research in Construction is completed\n\nConstruction has been researched to level 3.\nNext to be researched is Conjuration level 2.",
+     "Tomaso the Abbot Magus Supreme has searched Giant's Rest for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Sevree the Abbot Magus Supreme has searched Silverham for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Patrolling troops in Silverham have killed 6 filthy brigands and trouble makers. There are still many unruly subjects in this land that have to be eliminated.",
+     "Patrolling troops in Agenor have killed 30 filthy brigands and trouble makers. This land is now safe and orderly."
+    ]
+   },
+   "mid_pythium": {
+    "turn": 17,
+    "commanders": {},
+    "battles": [],
+    "messages": [
+     "An unexpected event has occured in Pythium.\n\nMagical gems have been found in the split trunk of an oak.##EFFNature Gems +5\n"
+    ]
+   }
+  },
+  "arrived": true,
+  "month2": {
+   "hosted": true,
+   "turn_after": 18,
+   "rejected": [
+    {
+     "who": "Saisonie the Cannibal Warlord",
+     "order": 48,
+     "lnr": 47,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 1
+    },
+    {
+     "who": "Saisonie the Cannibal Warlord",
+     "order": 2,
+     "lnr": 47,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 1
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56'",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end' '__under_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end' '__randommap_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__randommap_van3.map), len 5002 [__randommap_van3.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin56/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "*** Saisonie the Cannibal Warlord has an invalid host_order 48 (lnr 47, myland 1, myfort 1, lab 0, sneaking 1)",
+    "  Flavius trying to assassinate Radan in land Black Alps",
+    "msg to bad msgnbr -1: 'Radan was the victim of an assassination attempt.",
+    "msg to 61: 'Flavius tried to assassinate Radan the Commander.",
+    "battlecount Flavius the Assassin, kills 0",
+    "Get an order for Flavius the Assassin, ord 0, (oldord 0)",
+    "ord: single Flavius the Assassin, q=0, spnr=-1",
+    "Get an order for Flavius the Assassin, ord 0, (oldord 17)",
+    "giveselford: Flavius the Assassin, preord 10, bebrave 0",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 19, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 17, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 18, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 17, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 16, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 14, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 13, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 13, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 10, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 10, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 9, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 8, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 6, evals 1"
+   ],
+   "mid_ind": {
+    "turn": 18,
+    "commanders": {
+     "139": null,
+     "138": {
+      "name": "Saisonie",
+      "type": "Cannibal Warlord",
+      "province": 47,
+      "owner": 67,
+      "hp": 15,
+      "order": [
+       0,
+       0
+      ],
+      "searched": {
+       "fire": 1,
+       "air": 0,
+       "water": 2,
+       "earth": 1,
+       "astral": 3,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 2
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "special",
+      "province": 0,
+      "attacker": "Ind",
+      "defender": "Independents"
+     }
+    ],
+    "messages": [
+     "Research in Conjuration is completed\n\nConjuration has been researched to level 2.\nNothing next in research queue.",
+     "Peitevins the Cannibal Shaman Chief has searched Greendale for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "The Lost One tried to assassinate Urigallu the Kulullu Commander.\nThe attempt occured while Urigallu was outside, far away from prying ears."
+    ]
+   },
+   "mid_pythium": {
+    "turn": 18,
+    "commanders": {},
+    "battles": [],
+    "messages": []
+   }
+  }
+ },
+ "assassin46": {
+  "target": 46,
+  "plain": 138,
+  "before": {
+   "turn": 16,
+   "commanders": {
+    "139": {
+     "name": "The Lost One",
+     "type": "Star Child",
+     "province": 47,
+     "owner": 67,
+     "hp": 14,
+     "order": [
+      0,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    },
+    "138": {
+     "name": "Saisonie",
+     "type": "Cannibal Warlord",
+     "province": 47,
+     "owner": 67,
+     "hp": 15,
+     "order": [
+      3,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    }
+   },
+   "battles": [
+    {
+     "kind": "field",
+     "province": 18,
+     "attacker": "Ind",
+     "defender": "Independents"
+    },
+    {
+     "kind": "field",
+     "province": 53,
+     "attacker": "Ind",
+     "defender": "Independents"
+    }
+   ],
+   "messages": [
+    "Peitevins the Cannibal Shaman Chief has searched Latien for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+   ]
+  },
+  "month1": {
+   "hosted": true,
+   "turn_after": 17,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46'",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end' '__under_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end' '__randommap_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__randommap_van3.map), len 5002 [__randommap_van3.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "  Silvanus trying to assassinate Lemric in land Forest of Long Nights",
+    "msg to bad msgnbr -1: 'Lemric was the victim of an assassination attempt.",
+    "msg to 61: 'Silvanus tried to assassinate Lemric the Commander.",
+    "battlecount Silvanus the Assassin, kills 0",
+    "Get an order for Silvanus the Assassin, ord 0, (oldord 0)",
+    "ord: single Silvanus the Assassin, q=0, spnr=-1",
+    "Get an order for Silvanus the Assassin, ord 0, (oldord 17)",
+    "giveselford: Silvanus the Assassin, preord 10, bebrave 0",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 7, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 7, evals 1",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 6, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 4, evals 1",
+    "ord_rear: target Assassin",
+    "ord_rear: Assassin sp0, v-1",
+    "Closest enemy (for Assassin, w 0) = Commander, dist 4, evals 1",
+    "Closest enemy (for Commander, w 0) = Assassin, dist 2, evals 1",
+    "ord_rear: target Assassin",
+    "realbatmelee Assassin strikes Commander with Short Sword (reach 1)",
+    "realbatmelee Assassin strikes Commander with Poison Dagger (reach 1)",
+    "realbatmelee Commander strikes Assassin with Broad Sword (reach 1)",
+    "realbatmelee Assassin strikes Commander with Short Sword (reach 1)",
+    "realbatmelee Assassin strikes Commander with Poison Dagger (reach 1)",
+    "ma: Assassin nextw 'Strong Poison', aoe 0, hittype 3, q 4",
+    "realbatmelee Commander strikes Assassin with Broad Sword (reach 1)",
+    "expirebattleenches Silvanus the Assassin (unr 434, hp -6, lnr 0 [-1,-1])",
+    "battlecount Silvanus the Assassin, kills 0",
+    "  attack move: Fadius the Assassin (unr 21, hp 10, lnr 38) moving from 38 to 42",
+    "  attack move: Flavius the Assassin (unr 876, hp 10, lnr 23) moving from 23 to 21"
+   ],
+   "mid_ind": {
+    "turn": 17,
+    "commanders": {
+     "139": {
+      "name": "The Lost One",
+      "type": "Star Child",
+      "province": 46,
+      "owner": 0,
+      "hp": 14,
+      "order": [
+       2,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     },
+     "138": {
+      "name": "Saisonie",
+      "type": "Cannibal Warlord",
+      "province": 47,
+      "owner": 67,
+      "hp": 15,
+      "order": [
+       3,
+       0
+      ],
+      "searched": {
+       "fire": 1,
+       "air": 0,
+       "water": 2,
+       "earth": 1,
+       "astral": 3,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 2
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 24,
+      "attacker": "Ind",
+      "defender": "Independents"
+     }
+    ],
+    "messages": [
+     "Research in Construction is completed\n\nConstruction has been researched to level 3.\nNext to be researched is Conjuration level 2.",
+     "Tomaso the Abbot Magus Supreme has searched Giant's Rest for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Sevree the Abbot Magus Supreme has searched Silverham for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+    ]
+   },
+   "mid_pythium": {
+    "turn": 17,
+    "commanders": {},
+    "battles": [],
+    "messages": []
+   }
+  },
+  "arrived": true,
+  "month2": {
+   "hosted": true,
+   "turn_after": 18,
+   "rejected": [
+    {
+     "who": "Saisonie the Cannibal Warlord",
+     "order": 48,
+     "lnr": 47,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 1
+    },
+    {
+     "who": "Saisonie the Cannibal Warlord",
+     "order": 2,
+     "lnr": 47,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 1
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "savepath='C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46'",
+    "found curgame map 0 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end' '__under_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "found curgame map 1 'C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end' '__randommap_van3.map'",
+    "map nr 0 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__randommap_van3.map), len 5002 [__randommap_van3.d6m]",
+    "map nr 1 (C:\\Dima\\Pets\\dom_adapter\\corpus\\scratch_save\\_e32_assassin46/t16_end/__under_van3.map), len 5666 [__under_van3.d6m]",
+    "*** Saisonie the Cannibal Warlord has an invalid host_order 48 (lnr 47, myland 1, myfort 1, lab 0, sneaking 1)",
+    "  The Lost One trying to assassinate Eilophys in land Two Spruce Forest",
+    "msg to bad msgnbr -1: 'Eilophys was the victim of an assassination attempt.",
+    "msg to 67: 'The Lost One tried to assassinate Eilophys the Sage.",
+    "  attack move: Fadius the Assassin (unr 21, hp 10, lnr 42) moving from 42 to 38",
+    "  attack move: Flavius the Assassin (unr 876, hp 10, lnr 21) moving from 21 to 20",
+    "*** Saisonie the Cannibal Warlord has an invalid host_order 2 (lnr 47, myland 1, myfort 1, lab 0, sneaking 1)"
+   ],
+   "mid_ind": {
+    "turn": 18,
+    "commanders": {
+     "139": {
+      "name": "The Lost One",
+      "type": "Star Child",
+      "province": 46,
+      "owner": 0,
+      "hp": 14,
+      "order": [
+       2,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     },
+     "138": {
+      "name": "Saisonie",
+      "type": "Cannibal Warlord",
+      "province": 47,
+      "owner": 67,
+      "hp": 15,
+      "order": [
+       0,
+       0
+      ],
+      "searched": {
+       "fire": 1,
+       "air": 0,
+       "water": 2,
+       "earth": 1,
+       "astral": 3,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 2
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "special",
+      "province": 0,
+      "attacker": "Ind",
+      "defender": "Independents"
+     }
+    ],
+    "messages": [
+     "Research in Conjuration is completed\n\nConjuration has been researched to level 2.\nNothing next in research queue.",
+     "Peitevins the Cannibal Shaman Chief has searched Giant's Rest for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "The Lost One tried to assassinate Eilophys the Sage.\nThe attempt occured while Eilophys was outside, far away from prying ears.",
+     "Patrolling troops in Agenor have killed 30 filthy brigands and trouble makers. This land is now safe and orderly."
+    ]
+   },
+   "mid_pythium": {
+    "turn": 18,
+    "commanders": {},
+    "battles": [],
+    "messages": []
+   }
+  }
+ },
+ "search": {
+  "before": {
+   "turn": 23,
+   "commanders": {
+    "25": {
+     "name": "Kleophon",
+     "type": "Mystic",
+     "province": 31,
+     "owner": 5,
+     "hp": 10,
+     "order": [
+      0,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 4,
+      "nature": 3,
+      "glamour": 0,
+      "blood": 4,
+      "holy": 1
+     }
+    },
+    "124": {
+     "name": "Plakos",
+     "type": "Mystic",
+     "province": 39,
+     "owner": 5,
+     "hp": 10,
+     "order": [
+      0,
+      39
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    },
+    "33": {
+     "name": "Elohar",
+     "type": "Commander",
+     "province": 38,
+     "owner": 5,
+     "hp": 11,
+     "order": [
+      73,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 1,
+      "earth": 2,
+      "astral": 2,
+      "death": 0,
+      "nature": 2,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 1
+     }
+    },
+    "121": {
+     "name": "Gorgona",
+     "type": "Mother of Monsters",
+     "province": 16,
+     "owner": 5,
+     "hp": 132,
+     "order": [
+      85,
+      16
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    }
+   },
+   "battles": [
+    {
+     "kind": "field",
+     "province": 44,
+     "attacker": "Arcoscephale",
+     "defender": "Independents"
+    },
+    {
+     "kind": "field",
+     "province": 28,
+     "attacker": "Independents",
+     "defender": "Arcoscephale"
+    }
+   ],
+   "messages": [
+    "An unexpected event has occured in Corbion.\n\nThe wolves are hungry this winter and locals are being attacked and killed by the score.##EFFPopulation -240\nUnrest +12\n"
+   ]
+  },
+  "month1": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [],
+   "early_arcoscephale": {
+    "turn": 24,
+    "commanders": {
+     "25": {
+      "name": "Kleophon",
+      "type": "Mystic",
+      "province": 31,
+      "owner": 5,
+      "hp": 10,
+      "order": [
+       85,
+       31
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 2,
+       "earth": 0,
+       "astral": 1,
+       "death": 4,
+       "nature": 3,
+       "glamour": 0,
+       "blood": 4,
+       "holy": 1
+      }
+     },
+     "124": {
+      "name": "Plakos",
+      "type": "Mystic",
+      "province": 39,
+      "owner": 5,
+      "hp": 10,
+      "order": [
+       85,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 2,
+       "astral": 1,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     },
+     "33": {
+      "name": "Elohar",
+      "type": "Commander",
+      "province": 38,
+      "owner": 5,
+      "hp": 11,
+      "order": [
+       0,
+       38
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 1,
+       "earth": 2,
+       "astral": 2,
+       "death": 0,
+       "nature": 2,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 1
+      }
+     },
+     "121": {
+      "name": "Gorgona",
+      "type": "Mother of Monsters",
+      "province": 16,
+      "owner": 5,
+      "hp": 143,
+      "order": [
+       85,
+       16
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 4,
+       "nature": 3,
+       "glamour": 0,
+       "blood": 4,
+       "holy": 0
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": "Independents",
+      "defender": "Arcoscephale"
+     }
+    ],
+    "messages": [
+     "Research in Construction is completed\n\nConstruction has been researched to level 5.\nNext to be researched is Alteration level 2.",
+     "Plakos the Mystic has found 2 magic sites in Kishia.\n\nThe sites found were:\nThe Imperial Quarry\nEnchanted Gate\n",
+     "Gorgona the Mother of Monsters has searched Takregus for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Kleophon the Mystic has searched Hubbarton for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "An unexpected event has occured in Morn Woods.\n\nA large group of people have started to worship a false pretender. The leaders of the group were swiftly killed, but faith has decreased and unrest is rising.##EFFDominion +-2\nUnrest +10\n"
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "commanders": {},
+    "battles": [
+     {
+      "kind": "field",
+      "province": 7,
+      "attacker": "Special Monsters",
+      "defender": "Muspelheim"
+     }
+    ],
+    "messages": [
+     "Research in Enchantment is completed\n\nEnchantment has been researched to level 5.\nNext to be researched is Enchantment level 6.",
+     "Gefjun the Gygja has searched Kolermegor for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+    ]
+   }
+  },
+  "month2": {
+   "hosted": true,
+   "turn_after": 25,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [],
+   "early_arcoscephale": {
+    "turn": 25,
+    "commanders": {
+     "25": {
+      "name": "Kleophon",
+      "type": "Mystic",
+      "province": 24,
+      "owner": 5,
+      "hp": 10,
+      "order": [
+       85,
+       24
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 4,
+       "nature": 3,
+       "glamour": 0,
+       "blood": 4,
+       "holy": 1
+      }
+     },
+     "124": {
+      "name": "Plakos",
+      "type": "Mystic",
+      "province": 44,
+      "owner": 5,
+      "hp": 10,
+      "order": [
+       0,
+       44
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     },
+     "33": {
+      "name": "Elohar",
+      "type": "Commander",
+      "province": 38,
+      "owner": 5,
+      "hp": 11,
+      "order": [
+       0,
+       38
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 1,
+       "earth": 2,
+       "astral": 2,
+       "death": 0,
+       "nature": 2,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 1
+      }
+     },
+     "121": {
+      "name": "Gorgona",
+      "type": "Mother of Monsters",
+      "province": 12,
+      "owner": 5,
+      "hp": 143,
+      "order": [
+       0,
+       12
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Research in Alteration is completed\n\nAlteration has been researched to level 2.\nNext to be researched is Alteration level 3.",
+     "An unexpected event has occured in Resting Heights.\n\nA handful of magic gems have been found in a deep ravine.##EFFEarth Gems +6\n"
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 25,
+    "commanders": {},
+    "battles": [
+     {
+      "kind": "field",
+      "province": 10,
+      "attacker": "Special Monsters",
+      "defender": "Muspelheim"
+     }
+    ],
+    "messages": [
+     "Sol the Gygja has searched Trencebor for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Gefjun the Muspeldottir has searched Ard for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Embla the Muspelgygja has searched Oak Halls for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+    ]
+   }
+  }
+ },
+ "hide": {
+  "before": {
+   "turn": 23,
+   "commanders": {
+    "42": {
+     "name": "Gyas",
+     "type": "Scout",
+     "province": 31,
+     "owner": 5,
+     "hp": 16,
+     "order": [
+      73,
+      24
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 4,
+      "nature": 3,
+      "glamour": 0,
+      "blood": 4,
+      "holy": 1
+     }
+    },
+    "46": {
+     "name": "Kaspar",
+     "type": "Commander",
+     "province": 38,
+     "owner": 5,
+     "hp": 11,
+     "order": [
+      73,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 1,
+      "earth": 2,
+      "astral": 2,
+      "death": 0,
+      "nature": 2,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 1
+     }
+    },
+    "51": {
+     "name": "Sulpicius",
+     "type": "Scout",
+     "province": 37,
+     "owner": 0,
+     "hp": 10,
+     "order": [
+      74,
+      0
+     ],
+     "searched": {
+      "fire": 0,
+      "air": 0,
+      "water": 0,
+      "earth": 0,
+      "astral": 0,
+      "death": 0,
+      "nature": 0,
+      "glamour": 0,
+      "blood": 0,
+      "holy": 0
+     }
+    }
+   },
+   "battles": [
+    {
+     "kind": "field",
+     "province": 44,
+     "attacker": "Arcoscephale",
+     "defender": "Independents"
+    },
+    {
+     "kind": "field",
+     "province": 28,
+     "attacker": "Independents",
+     "defender": "Arcoscephale"
+    }
+   ],
+   "messages": [
+    "An unexpected event has occured in Corbion.\n\nThe wolves are hungry this winter and locals are being attacked and killed by the score.##EFFPopulation -240\nUnrest +12\n"
+   ]
+  },
+  "month1": {
+   "hosted": true,
+   "turn_after": 24,
+   "rejected": [
+    {
+     "who": "Kaspar the Commander",
+     "order": 74,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 1
+    },
+    {
+     "who": "Kaspar the Commander",
+     "order": 2,
+     "lnr": 38,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 1
+    }
+   ],
+   "cheat": [],
+   "cd_key": [],
+   "log": [
+    "*** Kaspar the Commander has an invalid host_order 74 (lnr 38, myland 1, myfort 1, lab 1, sneaking 1)",
+    "*** Kaspar the Commander has an invalid host_order 2 (lnr 38, myland 1, myfort 1, lab 1, sneaking 1)"
+   ],
+   "early_arcoscephale": {
+    "turn": 24,
+    "commanders": {
+     "42": {
+      "name": "Gyas",
+      "type": "Scout",
+      "province": 31,
+      "owner": 5,
+      "hp": 16,
+      "order": [
+       74,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 4,
+       "nature": 3,
+       "glamour": 0,
+       "blood": 4,
+       "holy": 1
+      }
+     },
+     "46": {
+      "name": "Kaspar",
+      "type": "Commander",
+      "province": 38,
+      "owner": 5,
+      "hp": 11,
+      "order": [
+       0,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 1,
+       "earth": 2,
+       "astral": 2,
+       "death": 0,
+       "nature": 2,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 1
+      }
+     },
+     "51": {
+      "name": "Sulpicius",
+      "type": "Scout",
+      "province": 37,
+      "owner": 0,
+      "hp": 10,
+      "order": [
+       74,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     }
+    },
+    "battles": [
+     {
+      "kind": "field",
+      "province": 20,
+      "attacker": "Independents",
+      "defender": "Arcoscephale"
+     }
+    ],
+    "messages": [
+     "Research in Construction is completed\n\nConstruction has been researched to level 5.\nNext to be researched is Alteration level 2.",
+     "Gorgona the Mother of Monsters has searched Takregus for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "An unexpected event has occured in Kishia.\n\nA large group of non faithfuls have decided to emigrate. Part of the population has left their homes in search of a better place to live and faith has increased in the rightful god, Gorgona,  the Watcher of the Gallows.##EFF1530 people left\nDominion +1\n"
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 24,
+    "commanders": {},
+    "battles": [],
+    "messages": [
+     "Research in Enchantment is completed\n\nEnchantment has been researched to level 5.\nNext to be researched is Enchantment level 6.",
+     "Gefjun the Gygja has searched Kolermegor for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+    ]
+   }
+  },
+  "month2": {
+   "hosted": true,
+   "turn_after": 25,
+   "rejected": [],
+   "cheat": [],
+   "cd_key": [],
+   "log": [],
+   "early_arcoscephale": {
+    "turn": 25,
+    "commanders": {
+     "42": {
+      "name": "Gyas",
+      "type": "Scout",
+      "province": 31,
+      "owner": 5,
+      "hp": 16,
+      "order": [
+       74,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 4,
+       "nature": 3,
+       "glamour": 0,
+       "blood": 4,
+       "holy": 1
+      }
+     },
+     "46": {
+      "name": "Kaspar",
+      "type": "Commander",
+      "province": 38,
+      "owner": 5,
+      "hp": 11,
+      "order": [
+       0,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 1,
+       "earth": 2,
+       "astral": 2,
+       "death": 0,
+       "nature": 2,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 1
+      }
+     },
+     "51": {
+      "name": "Sulpicius",
+      "type": "Scout",
+      "province": 37,
+      "owner": 0,
+      "hp": 10,
+      "order": [
+       74,
+       0
+      ],
+      "searched": {
+       "fire": 0,
+       "air": 0,
+       "water": 0,
+       "earth": 0,
+       "astral": 0,
+       "death": 0,
+       "nature": 0,
+       "glamour": 0,
+       "blood": 0,
+       "holy": 0
+      }
+     }
+    },
+    "battles": [],
+    "messages": [
+     "Research in Alteration is completed\n\nAlteration has been researched to level 2.\nNext to be researched is Alteration level 3.",
+     "An unexpected event has occured in Genumia.\n\nA handful of gems have been found in a small stream.##EFFWater Gems +3\n"
+    ]
+   },
+   "early_muspelheim": {
+    "turn": 25,
+    "commanders": {},
+    "battles": [],
+    "messages": [
+     "Gefjun the Muspeldottir has found a magic site in Blackdale.\n\nThe site found was:\nPainted Cave\n",
+     "Sol the Gygja has searched Questria for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them.",
+     "Embla the Muspelgygja has searched Norville for magic sites, but none were found.\n\nEither there are no more magic sites here, or a more skilled mage is required to reveal them."
+    ]
+   }
+  }
+ }
+}

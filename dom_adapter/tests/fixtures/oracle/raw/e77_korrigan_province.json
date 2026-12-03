@@ -1,0 +1,34 @@
+{
+ "korrigan_79": {
+  "turn": "t017",
+  "hosted": true,
+  "turn_after": 18,
+  "rejected": [],
+  "cheat": [],
+  "cd_key": [],
+  "patches": {
+   "modnat_226": [
+    "cast_ritual"
+   ]
+  },
+  "before": {
+   "treasury": {
+    "gold": 2090,
+    "glamour": 6
+   },
+   "messages": [
+    "Alchad has cast Gold of the Korrigan.\n\n"
+   ]
+  },
+  "after": {
+   "treasury": {
+    "gold": 2117,
+    "glamour": 24
+   },
+   "messages": [
+    "Breaker of the Seal has cast Gold of the Korrigan.\n\nNo new magic sites were found in Karanaac.\n\n",
+    "An unexpected event has occured in Karanaac.\n\nThe gold of the korrigans has been successfully blessed and buried in Karanaac. Glamour power was gained in the exchange.##EFFGold +-900\nGlamour Gems +17\n"
+   ]
+  }
+ }
+}

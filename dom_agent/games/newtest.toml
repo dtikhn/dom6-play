@@ -1,0 +1,14 @@
+# Scratch game created by RE_LOG E16 in the dom_adapter corpus; both seats scripted (no model).
+[game]
+name = "newtest"
+save_dir = "C:/Dima/Pets/dom_adapter/corpus/scratch_save"
+
+[[seats]]
+nation_file = "mid_ind"
+controller = "llm"
+backend = "scripted"
+
+[[seats]]
+nation_file = "mid_pythium"
+controller = "llm"
+backend = "scripted"

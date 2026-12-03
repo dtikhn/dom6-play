@@ -1,0 +1,336 @@
+{
+ "hosted": true,
+ "turn_after": 2,
+ "rejected": [],
+ "cheat": [],
+ "before": {
+  "modnat_181": [
+   [
+    1506,
+    "Attunement to the Ark"
+   ],
+   [
+    1507,
+    "Attunement to the Ark"
+   ],
+   [
+    1636,
+    "Burn the Ground"
+   ],
+   [
+    1687,
+    "Burn the Library"
+   ],
+   [
+    1754,
+    "Proud Steed"
+   ],
+   [
+    1757,
+    "Heroic Manifestation"
+   ],
+   [
+    1860,
+    "Tribute to the League"
+   ],
+   [
+    1861,
+    "Tribute to the League"
+   ],
+   [
+    1862,
+    "Tribute to the League"
+   ],
+   [
+    1910,
+    "Reanimation"
+   ],
+   [
+    2582,
+    "Union for the Burden"
+   ],
+   [
+    3095,
+    "Flesh Stronger Than Stone"
+   ],
+   [
+    3098,
+    "Laestrygonian Feast"
+   ]
+  ],
+  "modnat_226": [
+   [
+    1506,
+    "Attunement to the Ark"
+   ],
+   [
+    1507,
+    "Attunement to the Ark"
+   ],
+   [
+    1636,
+    "Burn the Ground"
+   ],
+   [
+    1687,
+    "Burn the Library"
+   ],
+   [
+    1860,
+    "Tribute to the League"
+   ],
+   [
+    1861,
+    "Tribute to the League"
+   ],
+   [
+    1862,
+    "Tribute to the League"
+   ],
+   [
+    2582,
+    "Union for the Burden"
+   ],
+   [
+    2962,
+    "Elder Meditation"
+   ],
+   [
+    2963,
+    "Elder Meditation"
+   ],
+   [
+    2974,
+    "Armaerix Stone Circle Erected"
+   ],
+   [
+    2975,
+    "Armaerix Stone Circle"
+   ],
+   [
+    2976,
+    "Armaerix Oppidum Erected"
+   ],
+   [
+    2978,
+    "Geodetic Pathways"
+   ],
+   [
+    2985,
+    "Telluric Convergence"
+   ],
+   [
+    2986,
+    "Rain of Stones"
+   ],
+   [
+    2987,
+    "Rain of Stones"
+   ],
+   [
+    2988,
+    "Contact Hill Giant"
+   ],
+   [
+    2989,
+    "World Shard"
+   ],
+   [
+    2990,
+    "Ancient Tumulus"
+   ],
+   [
+    3095,
+    "Flesh Stronger Than Stone"
+   ],
+   [
+    3098,
+    "Laestrygonian Feast"
+   ]
+  ]
+ },
+ "after": {
+  "modnat_181": [
+   [
+    1506,
+    "Attunement to the Ark"
+   ],
+   [
+    1507,
+    "Attunement to the Ark"
+   ],
+   [
+    1636,
+    "Burn the Ground"
+   ],
+   [
+    1687,
+    "Burn the Library"
+   ],
+   [
+    1754,
+    "Proud Steed"
+   ],
+   [
+    1757,
+    "Heroic Manifestation"
+   ],
+   [
+    1860,
+    "Tribute to the League"
+   ],
+   [
+    1861,
+    "Tribute to the League"
+   ],
+   [
+    1862,
+    "Tribute to the League"
+   ],
+   [
+    1910,
+    "Reanimation"
+   ],
+   [
+    2586,
+    "Summon Crocodiles"
+   ],
+   [
+    3099,
+    "Supreme Architecture"
+   ],
+   [
+    3102,
+    "Carve Monumental Quarry"
+   ]
+  ],
+  "modnat_226": [
+   [
+    1506,
+    "Attunement to the Ark"
+   ],
+   [
+    1507,
+    "Attunement to the Ark"
+   ],
+   [
+    1636,
+    "Burn the Ground"
+   ],
+   [
+    1687,
+    "Burn the Library"
+   ],
+   [
+    1860,
+    "Tribute to the League"
+   ],
+   [
+    1861,
+    "Tribute to the League"
+   ],
+   [
+    1862,
+    "Tribute to the League"
+   ],
+   [
+    2586,
+    "Summon Crocodiles"
+   ],
+   [
+    2966,
+    "World Meditation"
+   ],
+   [
+    2967,
+    "Great Slumber"
+   ],
+   [
+    2978,
+    "Geodetic Pathways"
+   ],
+   [
+    2979,
+    "Geodetic Pathways"
+   ],
+   [
+    2980,
+    "Geodetic Pathways"
+   ],
+   [
+    2982,
+    "Dolmen Gate"
+   ],
+   [
+    2989,
+    "World Shard"
+   ],
+   [
+    2990,
+    "Ancient Tumulus"
+   ],
+   [
+    2991,
+    "Ancient Tumulus"
+   ],
+   [
+    2992,
+    "Ageless Cromlech"
+   ],
+   [
+    2993,
+    "Astral Megalith"
+   ],
+   [
+    2994,
+    "Ubiquitous Crystal"
+   ],
+   [
+    3099,
+    "Supreme Architecture"
+   ],
+   [
+    3102,
+    "Carve Monumental Quarry"
+   ]
+  ]
+ },
+ "modnat_181_lost": [
+  2582,
+  3095,
+  3098
+ ],
+ "modnat_181_gained": [
+  2586,
+  3099,
+  3102
+ ],
+ "modnat_226_lost": [
+  2582,
+  2962,
+  2963,
+  2974,
+  2975,
+  2976,
+  2985,
+  2986,
+  2987,
+  2988,
+  3095,
+  3098
+ ],
+ "modnat_226_gained": [
+  2586,
+  2966,
+  2967,
+  2979,
+  2980,
+  2982,
+  2991,
+  2992,
+  2993,
+  2994,
+  3099,
+  3102
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\ea_diff_game",
+ "months": [
+  {
+   "step": "empower",
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Muspelheim",
+     "gold": 0,
+     "gems": 75,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "mage": {
+    "earth": 6,
+    "astral": 5,
+    "nature": 6
+   },
+   "warnings": [],
+   "muspelheim": {
+    "turn": 26,
+    "enchantments": [],
+    "gems": {
+     "fire": 100,
+     "air": 105,
+     "water": 25,
+     "earth": 0,
+     "astral": 10,
+     "death": 52,
+     "nature": 12,
+     "glamour": 34,
+     "blood": 0
+    },
+    "messages": [
+     "Message from Host\n\nMuspelheim had an unexplainable increase of wealth (gold 0, gems 75, items 0) this turn. This could be caused by cheating.\n",
+     "Muspelstone successfully empowered himself in Astral. "
+    ]
+   },
+   "arcoscephale": {
+    "turn": 26,
+    "enchantments": [],
+    "gems": {
+     "fire": 0,
+     "air": 70,
+     "water": 20,
+     "earth": 86,
+     "astral": 27,
+     "death": 5,
+     "nature": 68,
+     "glamour": 40,
+     "blood": 0
+    },
+    "messages": [
+     "Message from Host\n\nMuspelheim had an unexplainable increase of wealth (gold 0, gems 75, items 0) this turn. This could be caused by cheating.\n"
+    ]
+   }
+  },
+  {
+   "step": "cast",
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Muspelheim",
+     "gold": 0,
+     "gems": 50,
+     "items": 0
+    }
+   ],
+   "cd_key": [],
+   "mage": {
+    "earth": 6,
+    "astral": 5,
+    "nature": 6
+   },
+   "warnings": [],
+   "muspelheim": {
+    "turn": 27,
+    "enchantments": [
+     {
+      "spell": {
+       "id": 1181,
+       "name": "The Eyes of God"
+      },
+      "nation": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "global": true,
+      "province": null,
+      "cast_from": {
+       "id": 65535,
+       "name": null
+      },
+      "_unconfirmed": {
+       "months": 999,
+       "argument": 15
+      }
+     }
+    ],
+    "gems": {
+     "fire": 100,
+     "air": 107,
+     "water": 21,
+     "earth": 0,
+     "astral": 5,
+     "death": 48,
+     "nature": 6,
+     "glamour": 30,
+     "blood": 0
+    },
+    "messages": [
+     "Message from Host\n\nMuspelheim had an unexplainable increase of wealth (gold 0, gems 50, items 0) this turn. This could be caused by cheating.\n",
+     "Muspelstone has cast The Eyes of God.\n\nA global enchantment for Muspelstone.\n\nAt the beginning of this month Muspelstone, He Who Tempers the Spirit, the Rock, Guardian of the Bridge, Symbol of Unchallenged Victory cast a great enchantment upon the sky, an enchantment that holds the seed of the omniscience reserved for he that is to rule all. That which is hidden has been revealed to Muspelstone,  the Rock that which is forgotten will be found.",
+     "The Eyes of God look upon this province.\n\nThe province contains about 154 enemy units. The army consists of mainly Shadows, Dust Walkers, Kithaironic Lions, Fire Snakes and Heavy Infantries. A huge Sphinx was seen towering over the army. The army appears to be commanded by Ushum'galkalamma the Sphinx who radiates power. ",
+     "The Eyes of God look upon this province.\n\nThe province contains about 281 enemy units. The army consists of mainly Enkidu Soldiers, Spring Hawks, Enkidu Archers, Horse Tribe Cavalries and Living Statues. A huge Hill Giant was seen towering over the army. A Umu-apkallu was also seen in the army, it radiated power. The army appears to be commanded by Ishtar the Annunaki of the Morning Star who radiates power. ",
+     "The Eyes of God look upon this province.\n\nThe province contains about 68 enemy units. The army consists of mainly Bekrydes, Bekryde Warriors and Bekryde Hunters. The army appears to be commanded by Woledar the Bekryde Champion. "
+    ]
+   },
+   "arcoscephale": {
+    "turn": 27,
+    "enchantments": [
+     {
+      "spell": {
+       "id": 1181,
+       "name": "The Eyes of God"
+      },
+      "nation": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "global": true,
+      "province": null,
+      "cast_from": {
+       "id": 65535,
+       "name": null
+      },
+      "_unconfirmed": {
+       "months": 999,
+       "argument": 15
+      }
+     }
+    ],
+    "gems": {
+     "fire": 0,
+     "air": 73,
+     "water": 21,
+     "earth": 91,
+     "astral": 30,
+     "death": 6,
+     "nature": 74,
+     "glamour": 43,
+     "blood": 0
+    },
+    "messages": [
+     "Message from Host\n\nMuspelheim had an unexplainable increase of wealth (gold 0, gems 50, items 0) this turn. This could be caused by cheating.\n"
+    ]
+   }
+  }
+ ]
+}

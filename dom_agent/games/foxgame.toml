@@ -1,0 +1,57 @@
+# foxgame: the real game on Illwinter's lobby (foxgame_test is its trial run with the same setup).
+#
+# MA, five nations: Marignon (Fable) and Ulm (GLM to turn 82, Opus from 83) are the agent seats, Vanarus is the
+# human, Shinuyama and Xibalba are the game's Normal AI. About 15 provinces per player, mostly land with some caves.
+# Thrones: three of level 1, two of level 2, one of level 3; all must be claimed to win.
+#
+# Run:  .venv\Scripts\domplay remote --game foxgame
+[game]
+name = "foxgame"
+# the agents' own folder, not the game client's savedgames: two writers in one folder overwrite each other
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/agent_saves"
+
+[remote]
+transport = "tcp"
+lobby_game = "foxgame"
+lobby_password = "foxter14"
+# If the human nation is played from the game client ON THIS MACHINE, uncomment the two lines below, as in
+# foxgame_test: the seats then wait for that nation's ended turn each month and write with its computer number.
+# Without it the host sees one CD key on two installations and throws away the orders of whoever uploaded later
+# (dom_adapter RE_LOG E68). A human on another installation needs nothing here.
+# follow_nation = "mid_rus"
+# follow_password = ""
+poll_seconds = 120
+submit_margin_minutes = 60    # only matters on a timed game
+
+[[seats]]
+nation_file = "mid_marignon"
+backend = "claude-code"
+model = "claude-fable-5-2"
+effort = "high"
+persona = "prompts/persona/against_human.md"
+national = "default"
+design = "designs/marignon_d1"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+session_max_turns = 8
+
+[[seats]]
+nation_file = "mid_ulm"
+backend = "claude-code"
+# GLM (provider "zai", model "glm-5.3[1m]") played turns 1-82; Opus from turn 83 (2026-12-01: both z.ai keys out
+# of quota), in a new conversation that starts from the seat's notes
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/against_human.md"
+national = "default"
+design = "designs/ulm_d2"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+session_max_turns = 8
+session_max_context_tokens = 500000

@@ -1,0 +1,134 @@
+{
+ "part": "m4",
+ "base": "t25_base",
+ "date": {
+  "month": "Spring",
+  "season": "spring",
+  "year": 2,
+  "cold_shift": 0,
+  "evidence": "confirmed"
+ },
+ "months": [
+  {
+   "hosted": true,
+   "turn_after": 26,
+   "rejected": [],
+   "cd_key": [],
+   "log": [],
+   "commanders": {
+    "early_arcoscephale": {},
+    "early_muspelheim": {
+     "40": {
+      "province": 6,
+      "order": [
+       0,
+       6,
+       0,
+       0
+      ]
+     },
+     "30": {
+      "province": 2,
+      "order": [
+       0,
+       2,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "hosted": true,
+   "turn_after": 27,
+   "rejected": [
+    {
+     "who": "Stanebor the Commander",
+     "order": 1,
+     "lnr": 2,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 0
+    },
+    {
+     "who": "Zanantes the Commander",
+     "order": 1,
+     "lnr": 6,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 0,
+     "sneaking": 0
+    }
+   ],
+   "cd_key": [],
+   "log": [
+    "*** Stanebor the Commander has an invalid host_order 1 (lnr 2, myland 1, myfort 1, lab 1, sneaking 0)",
+    "*** Zanantes the Commander has an invalid host_order 1 (lnr 6, myland 1, myfort 1, lab 0, sneaking 0)"
+   ],
+   "commanders": {
+    "early_arcoscephale": {},
+    "early_muspelheim": {
+     "40": {
+      "province": 6,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "30": {
+      "province": 2,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "written": {
+  "early_muspelheim": {
+   "40": [
+    1,
+    6,
+    0,
+    0
+   ],
+   "30": [
+    1,
+    2,
+    0,
+    0
+   ]
+  }
+ },
+ "before": {
+  "early_arcoscephale": {},
+  "early_muspelheim": {
+   "40": {
+    "province": 12,
+    "order": [
+     73,
+     0,
+     0,
+     0
+    ]
+   },
+   "30": {
+    "province": 5,
+    "order": [
+     73,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

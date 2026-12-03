@@ -1,0 +1,28 @@
+# Late Age, T'ien Ch'i vs Agartha, both seats played by Claude Code (Opus 5.5), to turn 20.
+# Created with: dom game new cc20 --pretender newlords/late_tienchi_1.2h --pretender newlords/late_agartha_0.2h --era 3 --randmap 10
+# Each nation plays every turn in one Claude Code conversation (persistent_session, the default for claude-code),
+# which starts with a read-only study phase: the manual, the game data (`dom static`), the dom CLI.
+[game]
+name = "cc20"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "late_tienchi"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "medium"
+persona = "prompts/persona/minmax.md"
+max_tool_calls = 500
+study_tool_calls = 100
+turn_timeout = 7200
+
+[[seats]]
+nation_file = "late_agartha"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "medium"
+persona = "prompts/persona/minmax.md"
+max_tool_calls = 500
+study_tool_calls = 100
+turn_timeout = 7200

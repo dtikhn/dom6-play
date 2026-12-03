@@ -1,0 +1,1051 @@
+{
+ "5": {
+  "section": "17.1",
+  "title": "Arcoscephale, Golden Era",
+  "dominion": "Scry (accurate and automatic military reports inside dominion)",
+  "priests": "Weak, healing. Sceptic preachers (reduces Dominion)"
+ },
+ "6": {
+  "section": "17.2",
+  "title": "Mekone, Brazen Giants",
+  "dominion": "Conflict bonus +1 (good at suppressing enemy dominion)",
+  "priests": "weak and few, inquisitors",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "7": {
+  "section": "17.3",
+  "title": "Pangaea, Age of Revelry",
+  "priests": "Average, can perform blood sacrifices",
+  "scale_limits": {
+   "turmoil": 1,
+   "growth": 1
+  }
+ },
+ "8": {
+  "section": "17.4",
+  "title": "Ermor, New Faith",
+  "priests": "Powerful, can heal afflictions.",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "9": {
+  "section": "17.5",
+  "title": "Sauromatia, Amazon Queens",
+  "priests": "Weak, can perform blood sacrifices"
+ },
+ "10": {
+  "section": "17.6",
+  "title": "Fomoria, The Cursed Ones",
+  "priests": "Mostly weak, Fomorian King of average skill"
+ },
+ "11": {
+  "section": "17.7",
+  "title": "Tir na n'Og, Land of the Ever Young",
+  "priests": "Average",
+  "scale_limits": {
+   "luck": 1,
+   "magic": 1
+  }
+ },
+ "12": {
+  "section": "17.8",
+  "title": "Marverni, Time of Druids",
+  "priests": "Medium, can perform blood sacrifices"
+ },
+ "13": {
+  "section": "17.9",
+  "title": "Ulm, Enigma of Steel",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Weak",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "14": {
+  "section": "17.10",
+  "title": "Pyrène, Kingdom of the Bekrydes",
+  "priests": "Weak."
+ },
+ "15": {
+  "section": "17.11",
+  "title": "Agartha, Pale Ones",
+  "priests": "Powerful",
+  "bless_points": 2
+ },
+ "16": {
+  "section": "17.12",
+  "title": "Abysia, Children of Flame",
+  "prefers": {
+   "scale": "heat",
+   "level": 3
+  },
+  "priests": "Powerful, can perform blood sacrifices",
+  "scale_limits": {
+   "heat": 2,
+   "death": 1
+  },
+  "bless_points": 2
+ },
+ "17": {
+  "section": "17.13",
+  "title": "Hinnom, Sons of the Fallen",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Weak, sacred Rephaite giants, can perform blood sacrifices.",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "18": {
+  "section": "17.14",
+  "title": "Ubar, Kingdom of the Unseen",
+  "prefers": {
+   "scale": "heat",
+   "level": 3
+  },
+  "dominion": "Dominion hides province ownership.",
+  "priests": "Weak, Guardian Spirits.",
+  "scale_limits": {
+   "heat": 1,
+   "magic": 1
+  }
+ },
+ "19": {
+  "section": "17.15",
+  "title": "Ur, The First City",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Strong, good at recalling a dead God. Recalled God doesn't lose magic skills. Sacred Mushussus.",
+  "scale_limits": {
+   "order": 1,
+   "heat": 1
+  }
+ },
+ "20": {
+  "section": "17.16",
+  "title": "Kailasa, Rise of the Ape Kings",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Weak",
+  "scale_limits": {
+   "heat": 1,
+   "magic": 1
+  }
+ },
+ "21": {
+  "section": "17.17",
+  "title": "Lanka, Land of Demons",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "dominion": "Blood hunts give more blood slaves in turmoil and less in order",
+  "priests": "Medium. National priests can reanimate the dead.",
+  "scale_limits": {
+   "turmoil": 1,
+   "heat": 1
+  }
+ },
+ "22": {
+  "section": "17.18",
+  "title": "T'ien Ch'i, Spring and Autumn",
+  "priests": "Average"
+ },
+ "23": {
+  "section": "17.19",
+  "title": "Yomi, Oni Kings",
+  "priests": "Weak, Provinces with temples spawn Oni",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "24": {
+  "section": "17.20",
+  "title": "Caelum, Eagle Kings",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Average, Guardian Spirits.",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "25": {
+  "section": "17.21",
+  "title": "Mictlan, Reign of Blood",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Powerful, can perform blood sacrifices, Dominion does not spread unless blood is sacrificed",
+  "scale_limits": {
+   "turmoil": 1,
+   "heat": 1
+  },
+  "bless_points": 3
+ },
+ "26": {
+  "section": "17.22",
+  "title": "Xibalba, Vigil of the Sun",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Average, can perform blood sacrifices",
+  "scale_limits": {
+   "sloth": 1,
+   "heat": 1
+  }
+ },
+ "27": {
+  "section": "17.23",
+  "title": "C'tis, Lizard Kings",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Powerful",
+  "scale_limits": {
+   "order": 1,
+   "heat": 1
+  }
+ },
+ "28": {
+  "section": "17.24",
+  "title": "Machaka, Lion Kings",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "29": {
+  "section": "17.25",
+  "title": "Berytos, The Phoenix Empire",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Strong, can perform blood sacrifices",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "30": {
+  "section": "17.26",
+  "title": "Vanheim, Age of Vanir",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average, can perform blood sacrifices",
+  "scale_limits": {
+   "cold": 1,
+   "magic": 1
+  }
+ },
+ "31": {
+  "section": "17.27",
+  "title": "Helheim, Dusk and Death",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average.",
+  "scale_limits": {
+   "cold": 1,
+   "death": 1,
+   "magic": 1
+  }
+ },
+ "32": {
+  "section": "17.28",
+  "title": "Rus, Sons of Heaven",
+  "priests": "Medium, but expensive and few.",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "33": {
+  "section": "17.29",
+  "title": "Niefelheim, Sons of Winter",
+  "prefers": {
+   "scale": "cold",
+   "level": 3
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "cold": 2
+  }
+ },
+ "34": {
+  "section": "17.30",
+  "title": "Muspelheim, Sons of Fire",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "40": {
+  "section": "17.31",
+  "title": "Pelagia, Pearl Kings",
+  "priests": "Powerful, weak on dry land",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "41": {
+  "section": "17.32",
+  "title": "Oceania, Coming of the Capricorns",
+  "dominion": "+2 turmoil in coastal provinces, +1 order in other provinces",
+  "priests": "Powerful, underwater only",
+  "scale_limits": {
+   "turmoil": 1,
+   "growth": 1
+  }
+ },
+ "42": {
+  "section": "17.33",
+  "title": "Therodos, Telkhine Spectre",
+  "dominion": "Kills population, Summons spectral troops. Death scale increases the numbers of ghosts summoned. Dominion kills population, but forts prevent the death of the entire population.",
+  "priests": "Average. Can incite fury in sacred war-dancers.",
+  "scale_limits": {
+   "death": 1,
+   "magic": 1
+  }
+ },
+ "43": {
+  "section": "17.34",
+  "title": "Atlantis, Emergence of the Deep Ones",
+  "priests": "Powerful"
+ },
+ "44": {
+  "section": "17.35",
+  "title": "R'lyeh, Time of Aboleths",
+  "priests": "Average",
+  "scale_limits": {
+   "magic": 1
+  }
+ },
+ "50": {
+  "section": "17.36",
+  "title": "Arcoscephale, The Old Kingdom",
+  "dominion": "Scry (accurate and automatic military reports inside dominion)",
+  "priests": "Average, healing",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "51": {
+  "section": "17.37",
+  "title": "Phlegra, Deformed Giants",
+  "dominion": "Increases unrest",
+  "priests": "Weak and few",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "52": {
+  "section": "17.38",
+  "title": "Pangaea, Age of Bronze",
+  "priests": "Average",
+  "scale_limits": {
+   "growth": 1
+  }
+ },
+ "53": {
+  "section": "17.39",
+  "title": "Asphodel, Carrion Woods",
+  "dominion": "Reanimates the unburied dead as manikins. Carrion beasts everywhere but more in forests. Temples and a growth scale increase reanimation rates. Magic scale increases the chance of better reanimations. Dominion kills population.",
+  "priests": "Average. Undead priests can reanimate carrions.",
+  "scale_limits": {
+   "growth": 2,
+   "magic": 1
+  }
+ },
+ "54": {
+  "section": "17.40",
+  "title": "Ermor, Ashen Empire",
+  "dominion": "Reanimates the dead. Kills population, senses corpses.",
+  "priests": "Powerful. All priests can reanimate the dead.",
+  "scale_limits": {
+   "death": 2,
+   "misfortune": 1
+  }
+ },
+ "55": {
+  "section": "17.41",
+  "title": "Sceleria, The Reformed Empire",
+  "priests": "National priests can reanimate the dead",
+  "scale_limits": {
+   "order": 1,
+   "death": 1
+  }
+ },
+ "56": {
+  "section": "17.42",
+  "title": "Pythium, Emerald Empire",
+  "priests": "Powerful",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "57": {
+  "section": "17.43",
+  "title": "Man, Tower of Avalon",
+  "priests": "Weak, divinely inspired researchers."
+ },
+ "58": {
+  "section": "17.44",
+  "title": "Eriu, Last of the Tuatha",
+  "priests": "Average",
+  "scale_limits": {
+   "luck": 1
+  }
+ },
+ "59": {
+  "section": "17.45",
+  "title": "Agartha, Golem Cult",
+  "dominion": "Constructs receive increased HP inside dominion",
+  "priests": "Powerful",
+  "bless_points": 1
+ },
+ "60": {
+  "section": "17.46",
+  "title": "Ulm, Forges of Ulm",
+  "priests": "Weak, inquisitors",
+  "scale_limits": {
+   "productivity": 1,
+   "drain": 1
+  }
+ },
+ "61": {
+  "section": "17.47",
+  "title": "Marignon, Fiery Justice",
+  "priests": "Powerful, Inquisitors",
+  "scale_limits": {
+   "order": 1
+  },
+  "bless_points": 3
+ },
+ "62": {
+  "section": "17.48",
+  "title": "Pyrène, Time of the Akelarre",
+  "priests": "Average, can perform blood sacrifices.",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "63": {
+  "section": "17.49",
+  "title": "Abysia, Blood and Fire",
+  "prefers": {
+   "scale": "heat",
+   "level": 3
+  },
+  "priests": "Powerful, can perform blood sacrifices",
+  "scale_limits": {
+   "heat": 2,
+   "death": 1
+  },
+  "bless_points": 1
+ },
+ "64": {
+  "section": "17.50",
+  "title": "Ashdod, Reign of the Anakim",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Weak, with one medium priest, sacred Anakite giants",
+  "scale_limits": {
+   "heat": 1,
+   "death": 1
+  }
+ },
+ "65": {
+  "section": "17.51",
+  "title": "Na'Ba, Queens of the Desert",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "dominion": "Dominion hides province ownership.",
+  "priests": "Average.",
+  "scale_limits": {
+   "heat": 1,
+   "magic": 1
+  }
+ },
+ "66": {
+  "section": "17.52",
+  "title": "Uruk, City States",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Strong, good at recalling a dead God.",
+  "scale_limits": {
+   "order": 1,
+   "heat": 1
+  }
+ },
+ "67": {
+  "section": "17.53",
+  "title": "Ind, Magnificent Kingdom of Exalted Virtue",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "dominion": "Conflict bonus -2. Dominion hides province ownership.",
+  "priests": "Powerful. All commanders are priests. Only high ranking priests can become prophets. Every temple adds one to the sacred recruit limit.",
+  "scale_limits": {
+   "turmoil": 1,
+   "heat": 1,
+   "magic": 1
+  },
+  "bless_points": 2
+ },
+ "68": {
+  "section": "17.54",
+  "title": "Bandar Log, Land of the Apes",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Weak",
+  "scale_limits": {
+   "order": 1,
+   "heat": 1
+  }
+ },
+ "69": {
+  "section": "17.55",
+  "title": "T'ien Ch'i, Imperial Bureaucracy",
+  "priests": "Average.",
+  "scale_limits": {
+   "order": 1,
+   "misfortune": 1
+  }
+ },
+ "70": {
+  "section": "17.56",
+  "title": "Shinuyama, Land of the Bakemono",
+  "priests": "Weak",
+  "scale_limits": {
+   "turmoil": 1,
+   "magic": 1
+  }
+ },
+ "71": {
+  "section": "17.57",
+  "title": "Caelum, Reign of the Seraphim",
+  "prefers": {
+   "scale": "cold",
+   "level": 3
+  },
+  "priests": "Weak, Guardian Spirits.",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "72": {
+  "section": "17.58",
+  "title": "Nazca, Kingdom of the Sun",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Powerful, undead priests can reanimate the dead",
+  "scale_limits": {
+   "order": 1,
+   "cold": 1,
+   "death": 1
+  }
+ },
+ "73": {
+  "section": "17.59",
+  "title": "Mictlan, Reign of the Lawgiver",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Powerful",
+  "scale_limits": {
+   "heat": 1
+  },
+  "bless_points": 3
+ },
+ "74": {
+  "section": "17.60",
+  "title": "Xibalba, Flooded Caves",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "sloth": 1,
+   "heat": 1
+  }
+ },
+ "75": {
+  "section": "17.61",
+  "title": "C'tis, Miasma",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "dominion": "Transforms lands to swamps, increases own income, reduces income for everyone else, diseases non-coldblooded units.",
+  "priests": "Powerful",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "76": {
+  "section": "17.62",
+  "title": "Machaka, Reign of Sorcerors",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "77": {
+  "section": "17.63",
+  "title": "Phaeacia, Isle of the Dark Ships",
+  "dominion": "All commanders can use the dark vessels to cross oceans between two provinces with the Pretender's dominion.",
+  "priests": "Few of medium power",
+  "scale_limits": {
+   "productivity": 1,
+   "magic": 1
+  }
+ },
+ "78": {
+  "section": "17.64",
+  "title": "Vanheim, Arrival of Man",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average, can perform blood sacrifices"
+ },
+ "79": {
+  "section": "17.65",
+  "title": "Vanarus, Land of the Chuds",
+  "priests": "Medium, but expensive and few. Can perform blood sacrifices.",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "80": {
+  "section": "17.66",
+  "title": "Jotunheim, Iron Woods",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "81": {
+  "section": "17.67",
+  "title": "Nidavangr, Bear, Wolf and Crow",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "dominion": "Scry (accurate and automatic military reports inside dominion)",
+  "priests": "Weak, can perform blood sacrifices.",
+  "scale_limits": {
+   "turmoil": 1,
+   "cold": 1
+  }
+ },
+ "85": {
+  "section": "17.68",
+  "title": "Ys, Morgen Queens",
+  "priests": "Average",
+  "scale_limits": {
+   "luck": 1,
+   "magic": 1
+  }
+ },
+ "86": {
+  "section": "17.69",
+  "title": "Pelagia, Triton Kings",
+  "priests": "Medium, weak on dry land",
+  "scale_limits": {
+   "order": 1,
+   "productivity": 1
+  }
+ },
+ "87": {
+  "section": "17.70",
+  "title": "Oceania, Mermidons",
+  "dominion": "+1 turmoil in coastal provinces, +1 order in other provinces",
+  "priests": "Powerful, underwater only",
+  "scale_limits": {
+   "turmoil": 1,
+   "growth": 1
+  }
+ },
+ "88": {
+  "section": "17.71",
+  "title": "Atlantis, Kings of the Deep",
+  "priests": "Powerful",
+  "scale_limits": {
+   "productivity": 1
+  }
+ },
+ "89": {
+  "section": "17.72",
+  "title": "R'lyeh, Fallen Star",
+  "priests": "Average, can summon Void Beings",
+  "scale_limits": {
+   "magic": 1
+  }
+ },
+ "95": {
+  "section": "17.73",
+  "title": "Arcoscephale, Sibylline Guidance",
+  "dominion": "Scry (accurate and automatic military reports inside dominion)",
+  "priests": "Average, healing",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "96": {
+  "section": "17.74",
+  "title": "Phlegra, Sleeping Giants",
+  "dominion": "Increases unrest",
+  "priests": "Weak and few",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "97": {
+  "section": "17.75",
+  "title": "Pangaea, New Era",
+  "priests": "Weak"
+ },
+ "98": {
+  "section": "17.76",
+  "title": "Pythium, Serpent Cult",
+  "priests": "Weak, one available priest of average level. Heretical mystics who lower Dominion.",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "99": {
+  "section": "17.77",
+  "title": "Lemuria, Soul Gates",
+  "dominion": "Summons ghosts and shadows. Kills population.",
+  "priests": "Powerful. Immortal. All priests can call shadows and spirits.",
+  "scale_limits": {
+   "death": 2,
+   "magic": 1
+  }
+ },
+ "100": {
+  "section": "17.78",
+  "title": "Man, Towers of Chelms",
+  "priests": "Average, inquisitors",
+  "scale_limits": {
+   "drain": 1
+  }
+ },
+ "101": {
+  "section": "17.79",
+  "title": "Ulm, Black Forest",
+  "priests": "Weak, inquisitors",
+  "scale_limits": {
+   "turmoil": 1,
+   "magic": 1
+  }
+ },
+ "102": {
+  "section": "17.80",
+  "title": "Agartha, Ktonian Dead",
+  "priests": "Average",
+  "scale_limits": {
+   "productivity": 1,
+   "death": 1
+  }
+ },
+ "103": {
+  "section": "17.81",
+  "title": "Marignon, Conquerors of the Sea",
+  "priests": "Powerful, Inquisitors, can perform blood sacrifices",
+  "scale_limits": {
+   "order": 1,
+   "productivity": 1
+  },
+  "bless_points": 3
+ },
+ "104": {
+  "section": "17.82",
+  "title": "Abysia, Blood of Humans",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Powerful, can perform blood sacrifices",
+  "scale_limits": {
+   "heat": 1,
+   "death": 1
+  }
+ },
+ "105": {
+  "section": "17.83",
+  "title": "Ragha, Dual Kingdom",
+  "priests": "Average, Guardian spirits, Temples expensive but generate fire gems.",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "106": {
+  "section": "17.84",
+  "title": "Caelum, Return of the Raptors",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "107": {
+  "section": "17.85",
+  "title": "Gath, Last of the Giants",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Medium with powerful priest at capital, sacred Gibborite giants, can perform blood sacrifices.",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "108": {
+  "section": "17.86",
+  "title": "Patala, Reign of the Nagas",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "order": 1,
+   "heat": 1
+  }
+ },
+ "109": {
+  "section": "17.87",
+  "title": "T'ien Ch'i, Barbarian Kings",
+  "priests": "Weak"
+ },
+ "110": {
+  "section": "17.88",
+  "title": "Jomon, Human Daimyos",
+  "priests": "Average"
+ },
+ "111": {
+  "section": "17.89",
+  "title": "Mictlan, Blood and Rain",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Powerful, can perform blood sacrifices, Dominion does not spread unless blood is sacrificed",
+  "scale_limits": {
+   "turmoil": 1,
+   "sloth": 1,
+   "heat": 1
+  },
+  "bless_points": 3
+ },
+ "112": {
+  "section": "17.90",
+  "title": "Xibalba, Return of the Zotz",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Powerful, can perform blood sacrifices",
+  "scale_limits": {
+   "sloth": 1,
+   "heat": 1
+  }
+ },
+ "113": {
+  "section": "17.91",
+  "title": "C'tis, Desert Tombs",
+  "prefers": {
+   "scale": "heat",
+   "level": 2
+  },
+  "dominion": "Temples inside dominion spawn longdead (more in strong dominion)",
+  "priests": "Powerful, undead priests can reanimate the dead",
+  "scale_limits": {
+   "heat": 1,
+   "death": 1
+  }
+ },
+ "115": {
+  "section": "17.92",
+  "title": "Midgård, Age of Men",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average, can perform blood sacrifices",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "116": {
+  "section": "17.93",
+  "title": "Bogarus, Age of Heroes",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Powerful",
+  "scale_limits": {
+   "cold": 1,
+   "misfortune": 1
+  }
+ },
+ "117": {
+  "section": "17.94",
+  "title": "Utgård, Well of Urd",
+  "prefers": {
+   "scale": "cold",
+   "level": 1
+  },
+  "priests": "Average",
+  "scale_limits": {
+   "cold": 1,
+   "luck": 1
+  }
+ },
+ "118": {
+  "section": "17.95",
+  "title": "Vaettiheim, Wolf Kin Jarldom",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Weak",
+  "scale_limits": {
+   "cold": 1
+  }
+ },
+ "119": {
+  "section": "17.96",
+  "title": "Feminie, Sage-Queens",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "dominion": "Dominion hides province ownership.",
+  "priests": "Medium, divinely inspired researchers.",
+  "scale_limits": {
+   "magic": 1
+  }
+ },
+ "120": {
+  "section": "17.97",
+  "title": "Piconye, Legacy of the Prester King",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Powerful. Most commanders are priests. Every temple adds one to the sacred recruit limit.",
+  "scale_limits": {
+   "order": 1
+  },
+  "bless_points": 1
+ },
+ "121": {
+  "section": "17.98",
+  "title": "Andramania, Dog Republic",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Mostly weak.",
+  "scale_limits": {
+   "order": 1
+  }
+ },
+ "123": {
+  "section": "17.99",
+  "title": "Pyrène, Cambion Kings",
+  "priests": "Average, can perform blood sacrifices.",
+  "scale_limits": {
+   "turmoil": 1
+  }
+ },
+ "125": {
+  "section": "17.100",
+  "title": "Erytheia, Kingdom of Two Worlds",
+  "prefers": {
+   "scale": "heat",
+   "level": 1
+  },
+  "priests": "Strong, but possibly insane.",
+  "scale_limits": {
+   "heat": 1
+  }
+ },
+ "126": {
+  "section": "17.101",
+  "title": "Atlantis, Frozen Sea",
+  "prefers": {
+   "scale": "cold",
+   "level": 2
+  },
+  "priests": "Medium",
+  "scale_limits": {
+   "cold": 1,
+   "death": 1
+  }
+ },
+ "127": {
+  "section": "17.102",
+  "title": "R'lyeh, Dreamlands",
+  "priests": "Average, can summon Void Beings, might get additional insane prophets",
+  "scale_limits": {
+   "sloth": 1,
+   "magic": 1
+  }
+ }
+}

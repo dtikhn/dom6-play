@@ -1,0 +1,783 @@
+{
+ "move": {
+  "variants": {
+   "A": {
+    "cnr": 39,
+    "written": [
+     1,
+     2,
+     23,
+     0
+    ]
+   },
+   "A2": {
+    "cnr": 93,
+    "written": [
+     1,
+     8,
+     4,
+     0
+    ]
+   },
+   "B": {
+    "cnr": 32,
+    "written": [
+     1,
+     12,
+     12,
+     0
+    ]
+   },
+   "B2": {
+    "cnr": 54,
+    "written": [
+     1,
+     3,
+     12,
+     0
+    ]
+   },
+   "B3": {
+    "cnr": 62,
+    "written": [
+     1,
+     12,
+     0,
+     0
+    ]
+   },
+   "C": {
+    "cnr": 117,
+    "written": [
+     1,
+     7,
+     12,
+     0
+    ]
+   },
+   "D": {
+    "cnr": 123,
+    "written": [
+     1,
+     9,
+     8,
+     1
+    ]
+   },
+   "D2": {
+    "cnr": 128,
+    "written": [
+     1,
+     8,
+     0,
+     0
+    ]
+   },
+   "E": {
+    "cnr": 129,
+    "written": [
+     1,
+     2,
+     10,
+     0
+    ]
+   },
+   "F": {
+    "cnr": 44,
+    "written": [
+     2,
+     36,
+     43,
+     0
+    ]
+   },
+   "G": {
+    "cnr": 50,
+    "written": [
+     1,
+     2,
+     23,
+     0
+    ]
+   },
+   "H": {
+    "cnr": 55,
+    "written": [
+     1,
+     7,
+     23,
+     0
+    ]
+   }
+  },
+  "months": [
+   {
+    "hosted": true,
+    "turn_after": 25,
+    "rejected": [
+     {
+      "who": "Heidr the Muspeldottir",
+      "order": 1,
+      "lnr": 3,
+      "myland": 1,
+      "myfort": 1,
+      "lab": 1,
+      "sneaking": 0
+     },
+     {
+      "who": "GÃ¶thild the Muspeldottir",
+      "order": 1,
+      "lnr": 3,
+      "myland": 1,
+      "myfort": 1,
+      "lab": 1,
+      "sneaking": 0
+     }
+    ],
+    "cd_key": [],
+    "log": [
+     "*** Heidr the Muspeldottir has an invalid host_order 1 (lnr 3, myland 1, myfort 1, lab 1, sneaking 0)",
+     "*** GÃ¶thild the Muspeldottir has an invalid host_order 1 (lnr 3, myland 1, myfort 1, lab 1, sneaking 0)"
+    ],
+    "commanders": {
+     "39": {
+      "province": 2,
+      "order": [
+       1,
+       7,
+       23,
+       0
+      ]
+     },
+     "93": {
+      "province": 8,
+      "order": [
+       1,
+       4,
+       0,
+       0
+      ]
+     },
+     "32": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "54": {
+      "province": 3,
+      "order": [
+       1,
+       8,
+       12,
+       0
+      ]
+     },
+     "62": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "117": {
+      "province": 7,
+      "order": [
+       1,
+       5,
+       12,
+       0
+      ]
+     },
+     "123": {
+      "province": 9,
+      "order": [
+       1,
+       8,
+       0,
+       0
+      ]
+     },
+     "128": {
+      "province": 8,
+      "order": [
+       0,
+       8,
+       0,
+       0
+      ]
+     },
+     "129": {
+      "province": 2,
+      "order": [
+       1,
+       10,
+       0,
+       0
+      ]
+     },
+     "44": {
+      "province": 36,
+      "order": [
+       2,
+       0,
+       43,
+       0
+      ]
+     },
+     "50": {
+      "province": 2,
+      "order": [
+       1,
+       11,
+       23,
+       0
+      ]
+     },
+     "55": {
+      "province": 7,
+      "order": [
+       1,
+       23,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": []
+   },
+   {
+    "hosted": true,
+    "turn_after": 26,
+    "rejected": [],
+    "cd_key": [],
+    "log": [],
+    "commanders": {
+     "39": {
+      "province": 7,
+      "order": [
+       1,
+       11,
+       23,
+       0
+      ]
+     },
+     "93": {
+      "province": 4,
+      "order": [
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     "32": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "54": {
+      "province": 8,
+      "order": [
+       1,
+       12,
+       0,
+       0
+      ]
+     },
+     "62": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "117": {
+      "province": 5,
+      "order": [
+       1,
+       12,
+       0,
+       0
+      ]
+     },
+     "123": {
+      "province": 8,
+      "order": [
+       0,
+       8,
+       0,
+       0
+      ]
+     },
+     "128": {
+      "province": 8,
+      "order": [
+       0,
+       8,
+       0,
+       0
+      ]
+     },
+     "129": {
+      "province": 10,
+      "order": [
+       0,
+       10,
+       0,
+       0
+      ]
+     },
+     "44": {
+      "province": 36,
+      "order": [
+       2,
+       0,
+       43,
+       0
+      ]
+     },
+     "50": {
+      "province": 11,
+      "order": [
+       1,
+       23,
+       0,
+       0
+      ]
+     },
+     "55": {
+      "province": 23,
+      "order": [
+       0,
+       23,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": []
+   },
+   {
+    "hosted": true,
+    "turn_after": 27,
+    "rejected": [],
+    "cd_key": [],
+    "log": [],
+    "commanders": {
+     "39": {
+      "province": 11,
+      "order": [
+       1,
+       23,
+       0,
+       0
+      ]
+     },
+     "93": {
+      "province": 4,
+      "order": [
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     "32": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "54": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     },
+     "62": {
+      "province": 3,
+      "order": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "117": {
+      "province": 12,
+      "order": [
+       0,
+       12,
+       0,
+       0
+      ]
+     },
+     "123": {
+      "province": 8,
+      "order": [
+       0,
+       8,
+       0,
+       0
+      ]
+     },
+     "128": {
+      "province": 8,
+      "order": [
+       0,
+       8,
+       0,
+       0
+      ]
+     },
+     "129": {
+      "province": 10,
+      "order": [
+       0,
+       10,
+       0,
+       0
+      ]
+     },
+     "44": {
+      "province": 36,
+      "order": [
+       2,
+       0,
+       43,
+       0
+      ]
+     },
+     "50": {
+      "province": 23,
+      "order": [
+       0,
+       23,
+       0,
+       0
+      ]
+     },
+     "55": {
+      "province": 23,
+      "order": [
+       0,
+       23,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": []
+   }
+  ],
+  "before": {
+   "39": {
+    "province": 5,
+    "order": [
+     0,
+     5,
+     0,
+     0
+    ]
+   },
+   "93": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "32": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "54": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "62": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "117": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "123": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "128": {
+    "province": 3,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "129": {
+    "province": 5,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   },
+   "44": {
+    "province": 27,
+    "order": [
+     74,
+     0,
+     0,
+     0
+    ]
+   },
+   "50": {
+    "province": 5,
+    "order": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "55": {
+    "province": 5,
+    "order": [
+     4,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "sneak": {
+  "variants": {
+   "F2": {
+    "cnr": 42,
+    "written": [
+     2,
+     31,
+     37,
+     0
+    ]
+   },
+   "F3": {
+    "cnr": 64,
+    "written": [
+     2,
+     30,
+     37,
+     1
+    ]
+   },
+   "F4": {
+    "cnr": 51,
+    "written": [
+     2,
+     30,
+     31,
+     0
+    ]
+   }
+  },
+  "months": [
+   {
+    "hosted": true,
+    "turn_after": 25,
+    "rejected": [],
+    "cd_key": [],
+    "log": [],
+    "commanders": {
+     "42": {
+      "province": 31,
+      "order": [
+       2,
+       30,
+       37,
+       1
+      ]
+     },
+     "64": {
+      "province": 30,
+      "order": [
+       2,
+       37,
+       0,
+       0
+      ]
+     },
+     "51": {
+      "province": 30,
+      "order": [
+       2,
+       31,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": [
+     "There was a battle in Gold Mountains.\n\nOur military force has been beaten by a stronger force from Special Monsters. The enemy now controls our province.\n",
+     "There was a battle in Troll Woods.\n\nOur military force has been beaten by a stronger force from Independents. The enemy now controls our province.\n",
+     "2 battle afflictions were cured.\n\nAmong the healed were Oros the Engineer.\n\n"
+    ]
+   },
+   {
+    "hosted": true,
+    "turn_after": 26,
+    "rejected": [],
+    "cd_key": [],
+    "log": [],
+    "commanders": {
+     "42": {
+      "province": 30,
+      "order": [
+       2,
+       37,
+       0,
+       0
+      ]
+     },
+     "64": {
+      "province": 37,
+      "order": [
+       2,
+       0,
+       0,
+       0
+      ]
+     },
+     "51": {
+      "province": 31,
+      "order": [
+       2,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": [
+     "1 battle afflictions were cured.\n\nAmong the healed were Makar the Engineer.\n\n"
+    ]
+   },
+   {
+    "hosted": true,
+    "turn_after": 27,
+    "rejected": [],
+    "cd_key": [],
+    "log": [],
+    "commanders": {
+     "42": {
+      "province": 37,
+      "order": [
+       2,
+       0,
+       0,
+       0
+      ]
+     },
+     "64": {
+      "province": 37,
+      "order": [
+       2,
+       0,
+       0,
+       0
+      ]
+     },
+     "51": {
+      "province": 31,
+      "order": [
+       2,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "messages": [
+     "1 battle afflictions were cured.\n\nAmong the healed were Makar the Engineer.\n\n"
+    ]
+   }
+  ],
+  "before": {
+   "42": {
+    "province": 31,
+    "order": [
+     73,
+     24,
+     0,
+     0
+    ]
+   },
+   "64": {
+    "province": 31,
+    "order": [
+     73,
+     0,
+     0,
+     0
+    ]
+   },
+   "51": {
+    "province": 37,
+    "order": [
+     74,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+dom6-play
+Copyright (C) 2026 the dom6-play authors
+Licensed under the GNU General Public License v3.0 or later (see LICENSE).
+
+Not affiliated with or endorsed by Illwinter Game Design. Dominions 6 and its game data, text and manuals
+are (C) Illwinter Game Design. Game data and file fixtures are included only so the tools and tests work.
+
+Third-party material included in this repository:
+
+- dom_adapter/src/dom_adapter/staticdata/vanilla/ (the *.csv game tables)
+  From dom6inspector by larzm42, https://github.com/larzm42/dom6inspector, GPL-3.0.
+  Details and the source commit: staticdata/vanilla/SOURCE.md.
+
+- dom_adapter/tools/poptype_table_source.txt
+  Transcribed from Dom6Browser by torybash, https://github.com/torybash/Dom6Browser, GPL-3.0.
+
+- dom_agent/data/hellenika/Hellenika v3.00 changelist.txt
+  The changelist of the Hellenika mod by AetherNomad (Steam Workshop item 3845043202,
+  short link https://tinyurl.com/dom6hellenika), redistributed unchanged for reference.
+  The mod itself is not included.

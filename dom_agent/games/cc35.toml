@@ -1,0 +1,39 @@
+# Late Age, T'ien Ch'i vs Agartha, both seats played by Claude Code (Opus 5.5, high effort) as experimentators, to turn 20.
+# Created with:
+#   dom game new cc35 --pretender newlords/late_tienchi_1.2h --pretender newlords/late_agartha_0.2h --era 3 --randmap 20
+#     --flag=--blueprint --flag=data/maplayout2-1.tga --flag=--caveblueprint --flag=data/cavelayout3-0.tga
+# Map: 20 provinces per player, the GUI's "Small Lakes" layout (map layout 2, variant 1: three lakes) and its
+# "One Cave" underground (cave layout 3, variant 0); the blueprint paths are relative to the Dominions6 install
+# folder. The default cave plane is nearly all cave wall, which is why cc20's Agartha started on the surface.
+# Result: 46 surface provinces (3 sea); The Realm Beneath 47-76 (10 caves, 20 cave walls). Agartha starts
+# underground in 50, T'ien Ch'i on the surface in 46; cave entrances 12<->57, 20<->61, 21<->60; capitals 7 hops apart.
+# Each nation plays every turn in one Claude Code conversation (persistent_session, the default for claude-code),
+# which starts with a read-only study phase: the manual, the game data (`dom static`), the dom CLI.
+[game]
+name = "cc35"
+# pinned: a DOM6_SAVE left over in the shell (tools/play_van3.cmd sets one) must not move the game
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+
+[[seats]]
+nation_file = "late_tienchi"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 500
+turn_timeout = 7200
+
+[[seats]]
+nation_file = "late_agartha"
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 500
+turn_timeout = 7200

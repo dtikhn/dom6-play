@@ -1,0 +1,219 @@
+{
+ "lord": [
+  {
+   "orders": [
+    {
+     "kind": "empower",
+     "cnr": 294,
+     "path": "death"
+    }
+   ],
+   "before": {
+    "turn": 1,
+    "cnr": 294,
+    "type": {
+     "id": 1027,
+     "name": "Carrion Lord"
+    },
+    "hp": 63,
+    "magic": {
+     "death": 5,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 1,
+     "nature": 7,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "after": {
+    "turn": 2,
+    "cnr": 294,
+    "type": {
+     "id": 1027,
+     "name": "Carrion Lord"
+    },
+    "hp": 63,
+    "magic": {
+     "death": 6,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 1,
+     "nature": 7,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Asphodel",
+     "gold": 0,
+     "gems": 45,
+     "items": 0
+    }
+   ],
+   "log": [
+    "Asphodel had an unexplainable increase of wealth (gold 0, gems 45, items 0) this turn. This could be caused by cheating."
+   ],
+   "messages": [
+    "The Carrion Wyrm successfully empowered himself in Death. "
+   ]
+  }
+ ],
+ "dragon": [
+  {
+   "orders": [
+    {
+     "kind": "change_shape",
+     "cnr": 294
+    }
+   ],
+   "before": {
+    "turn": 1,
+    "cnr": 294,
+    "type": {
+     "id": 1027,
+     "name": "Carrion Lord"
+    },
+    "hp": 63,
+    "magic": {
+     "death": 5,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 1,
+     "nature": 7,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "after": {
+    "turn": 2,
+    "cnr": 294,
+    "type": {
+     "id": 1026,
+     "name": "Carrion Dragon"
+    },
+    "hp": 260,
+    "magic": {
+     "death": 5,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 2,
+     "nature": 14,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [],
+   "messages": []
+  },
+  {
+   "orders": [
+    {
+     "kind": "empower",
+     "cnr": 294,
+     "path": "death"
+    }
+   ],
+   "before": {
+    "turn": 2,
+    "cnr": 294,
+    "type": {
+     "id": 1026,
+     "name": "Carrion Dragon"
+    },
+    "hp": 260,
+    "magic": {
+     "death": 5,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 2,
+     "nature": 14,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "after": {
+    "turn": 3,
+    "cnr": 294,
+    "type": {
+     "id": 1026,
+     "name": "Carrion Dragon"
+    },
+    "hp": 260,
+    "magic": {
+     "death": 6,
+     "nature": 5
+    },
+    "location": 3,
+    "gems": {
+     "fire": 0,
+     "air": 0,
+     "water": 0,
+     "earth": 0,
+     "astral": 0,
+     "death": 1,
+     "nature": 7,
+     "glamour": 0,
+     "blood": 0
+    }
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [
+    {
+     "who": "Asphodel",
+     "gold": 0,
+     "gems": 45,
+     "items": 0
+    }
+   ],
+   "log": [
+    "Asphodel had an unexplainable increase of wealth (gold 0, gems 45, items 0) this turn. This could be caused by cheating."
+   ],
+   "messages": [
+    "The Carrion Wyrm successfully empowered himself in Death. "
+   ]
+  }
+ ]
+}

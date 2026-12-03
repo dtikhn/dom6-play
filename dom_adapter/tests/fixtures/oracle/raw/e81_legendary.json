@@ -1,0 +1,511 @@
+{
+ "base": "C:\\Users\\dt-hu\\AppData\\Roaming\\Dominions6\\savedgames\\ulm60",
+ "start": {
+  "turn": 76,
+  "legendary_n": 1,
+  "legendary": [
+   -1
+  ],
+  "levels": {
+   "conjuration": 8,
+   "alteration": 8,
+   "evocation": 8,
+   "construction": 8,
+   "enchantment": 6,
+   "thaumaturgy": 6,
+   "blood": 0
+  },
+  "progress": {
+   "conjuration": 0,
+   "alteration": 0,
+   "evocation": 0,
+   "construction": 600,
+   "enchantment": 0,
+   "thaumaturgy": 0,
+   "blood": 0
+  },
+  "queue": [
+   "construction"
+  ],
+  "messages": [
+   "Research in Evocation is completed\n\nEvocation has been researched to level 8.\nNext to be researched is Construction level 9."
+  ]
+ },
+ "months": [
+  {
+   "step": "legendary_spells",
+   "queue": [
+    748,
+    1076
+   ],
+   "progress_written": {
+    "evocation": 8090
+   },
+   "before": {
+    "turn": 76,
+    "legendary_n": 1,
+    "legendary": [
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 0,
+     "construction": 600,
+     "enchantment": 0,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [
+     "construction"
+    ],
+    "messages": [
+     "Research in Evocation is completed\n\nEvocation has been researched to level 8.\nNext to be researched is Construction level 9."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "research school p57 sc5 s0 (t 0, minl 2)",
+    "research school p89 sc4 s0 (t 0, minl 5)",
+    "msg to 57: 'Research in Conjuration is completed",
+    "msg to 57: 'Conjuration has been researched to level 5.",
+    "msg to 57: 'Next to be researched is Thaumaturgy level 4.'",
+    "msg to 57: 'Research in Thaumaturgy is completed",
+    "msg to 57: 'Thaumaturgy has been researched to level 4.",
+    "msg to 57: 'Nothing next in research queue.'",
+    "epic research, spell 'Flames from the Sky'",
+    "msg to 60: 'Research in Evocation is completed",
+    "msg to 60: 'Flames from the Sky has been researched.",
+    "msg to 60: 'Next to be researched is Call Ancient Presence.'",
+    "epic research, spell 'Call Ancient Presence'",
+    "msg to 89: 'Research in Enchantment is completed",
+    "msg to 89: 'Enchantment has been researched to level 4.",
+    "msg to 89: 'Next to be researched is Enchantment level 5.'",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score440)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score371)",
+    "spellpoint check 0 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score167)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score173)",
+    " Rlimshaikoth the Slave Mage cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 28)",
+    "best spell so far: Gift of Cheated Fate at 23,8 (score1000173)",
+    "castspell: cnr121 spl781 (Gift of Cheated Fate) vis0 x23 y8 spldmg1",
+    " Cyaega the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 10)",
+    "best spell so far: Gift of Cheated Fate at 8,8 (score1000049)",
+    "castspell: cnr490 spl781 (Gift of Cheated Fate) vis0 x8 y8 spldmg1"
+   ],
+   "after": {
+    "turn": 77,
+    "legendary_n": 2,
+    "legendary": [
+     748,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 1039,
+     "alteration": 0,
+     "evocation": 0,
+     "construction": 600,
+     "enchantment": 0,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [
+     1076
+    ],
+    "messages": [
+     "Research in Evocation is completed\n\nFlames from the Sky has been researched.\nNext to be researched is Call Ancient Presence."
+    ]
+   },
+   "new_spells": [
+    748,
+    1474
+   ],
+   "patches": [
+    "{'kind': 'research_queue', 'target': 'nation', 'changes': {'0': [3, 748], '1': [-1, 1076]}}"
+   ]
+  },
+  {
+   "step": "second_legendary",
+   "queue": [
+    1076,
+    750
+   ],
+   "progress_written": {
+    "conjuration": 8090
+   },
+   "before": {
+    "turn": 77,
+    "legendary_n": 2,
+    "legendary": [
+     748,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 1039,
+     "alteration": 0,
+     "evocation": 0,
+     "construction": 600,
+     "enchantment": 0,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [
+     1076
+    ],
+    "messages": [
+     "Research in Evocation is completed\n\nFlames from the Sky has been researched.\nNext to be researched is Call Ancient Presence."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "research school p57 sc0 s0 (t 0, minl 0)",
+    "research school p57 sc3 s0 (t 1, minl 1)",
+    "research school p89 sc4 s0 (t 1, minl 5)",
+    "epic research, spell 'Call Ancient Presence'",
+    "msg to 60: 'Research in Conjuration is completed",
+    "msg to 60: 'Call Ancient Presence has been researched.",
+    "msg to 60: 'Next to be researched is Flame Storm.'",
+    "epic research, spell 'Flame Storm'",
+    "msg to 89: 'Research in Enchantment is completed",
+    "msg to 89: 'Enchantment has been researched to level 5.",
+    "msg to 89: 'Next to be researched is Enchantment level 6.'",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score347)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score136)",
+    " Tehom the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 11)",
+    "best spell so far: Gift of Cheated Fate at 10,8 (score1000101)",
+    "castspell: cnr33 spl781 (Gift of Cheated Fate) vis0 x10 y8 spldmg1",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score25)",
+    " Tehom the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 11)",
+    "best spell so far: Gift of Cheated Fate at 20,8 (score1000027)",
+    "castspell: cnr33 spl781 (Gift of Cheated Fate) vis1 x20 y8 spldmg1",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score348)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score162)",
+    " Aklozabaoth the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 11)",
+    "best spell so far: Gift of Cheated Fate at 1,1 (score1000156)",
+    "castspell: cnr390 spl781 (Gift of Cheated Fate) vis0 x1 y1 spldmg1"
+   ],
+   "after": {
+    "turn": 78,
+    "legendary_n": 3,
+    "legendary": [
+     748,
+     1076,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 1040,
+     "construction": 600,
+     "enchantment": 0,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [
+     750
+    ],
+    "messages": [
+     "Research in Conjuration is completed\n\nCall Ancient Presence has been researched.\nNext to be researched is Flame Storm."
+    ]
+   },
+   "new_spells": [
+    1076
+   ],
+   "patches": [
+    "{'kind': 'research_queue', 'target': 'nation', 'changes': {'1': [-1, 750]}}"
+   ]
+  },
+  {
+   "step": "school_at_8",
+   "queue": [
+    "alteration"
+   ],
+   "progress_written": {
+    "alteration": 8090
+   },
+   "before": {
+    "turn": 78,
+    "legendary_n": 3,
+    "legendary": [
+     748,
+     1076,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 1040,
+     "construction": 600,
+     "enchantment": 0,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [
+     750
+    ],
+    "messages": [
+     "Research in Conjuration is completed\n\nCall Ancient Presence has been researched.\nNext to be researched is Flame Storm."
+    ]
+   },
+   "hosted": true,
+   "rejected": [],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "research school p89 sc5 s0 (t 0, minl 4)",
+    "msg to 57: 'Research in Conjuration is completed",
+    "msg to 57: 'Conjuration has been researched to level 6.",
+    "msg to 57: 'Next to be researched is Construction level 4.'",
+    "msg to 60: 'Research in Alteration is completed",
+    "msg to 60: 'Alteration has been researched to level 8.",
+    "msg to 60: 'Nothing next in research queue.'",
+    "dedicated researcher: Zothaqqoth the Starspawn",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score290)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score493)"
+   ],
+   "after": {
+    "turn": 79,
+    "legendary_n": 3,
+    "legendary": [
+     748,
+     1076,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 1040,
+     "construction": 600,
+     "enchantment": 1044,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [],
+    "messages": [
+     "Research in Alteration is completed\n\nAlteration has been researched to level 8.\nNothing next in research queue."
+    ]
+   },
+   "new_spells": [],
+   "patches": [
+    "{'kind': 'research_queue', 'target': 'nation', 'changes': {'0': [750, 1]}}"
+   ]
+  },
+  {
+   "step": "legendary_below_8",
+   "queue": [
+    1245
+   ],
+   "progress_written": {
+    "enchantment": 2390
+   },
+   "before": {
+    "turn": 79,
+    "legendary_n": 3,
+    "legendary": [
+     748,
+     1076,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 6,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 1040,
+     "construction": 600,
+     "enchantment": 1044,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [],
+    "messages": [
+     "Research in Alteration is completed\n\nAlteration has been researched to level 8.\nNothing next in research queue."
+    ]
+   },
+   "hosted": true,
+   "rejected": [
+    {
+     "who": "Thorismund the Master Smith",
+     "order": 4,
+     "lnr": 39,
+     "myland": 1,
+     "myfort": 1,
+     "lab": 1,
+     "sneaking": 0
+    }
+   ],
+   "cheat": [],
+   "log": [
+    "ParseModInfo 2 'C:\\Program Files (x86)\\Steam\\steamapps\\workshop\\content\\2511500\\3083231618' '3083231618' 'Debug6_normal_research.dm'",
+    "research school p57 sc3 s0 (t 0, minl 5)",
+    "msg to 57: 'Research in Construction is completed",
+    "msg to 57: 'Construction has been researched to level 4.",
+    "msg to 57: 'Next to be researched is Construction level 5.'",
+    "illegalresgoal p60 'Lichcraft' ss4 (lvl 6) c0",
+    "msg to 60: 'Research in Enchantment is completed",
+    "msg to 60: 'Enchantment has been researched to level 7.",
+    "msg to 60: 'Nothing next in research queue.'",
+    "msg to 89: 'Research in Enchantment is completed",
+    "msg to 89: 'Enchantment has been researched to level 6.",
+    "msg to 89: 'Next to be researched is Thaumaturgy level 4.'",
+    "msg to 89: 'Research in Thaumaturgy is completed",
+    "msg to 89: 'Thaumaturgy has been researched to level 4.",
+    "msg to 89: 'Nothing next in research queue.'",
+    "dedicated researcher: Soggoth the Slave Mage",
+    "dedicated researcher: Ynghilde the Mother of Avalon",
+    "dedicated researcher: Aesc the Monk",
+    "dedicated researcher: Otyg the Star Child",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score362)",
+    "spellpoint check 89 Gift of Cheated Fate",
+    "best spell so far  Gift of Cheated Fate (score176)",
+    " Annolith the Star Child cast spell (favspell Gift of Cheated Fate) (mayusegems 1, choices 11)",
+    "best spell so far: Gift of Cheated Fate at 1,1 (score1000240)",
+    "castspell: cnr491 spl781 (Gift of Cheated Fate) vis0 x1 y1 spldmg1",
+    "A disaster while researching resulted in a lost eye for one of your mages.'",
+    "eventlog turn 79: (A disaster while researching r) rare 2, lnr 80, code 0->0, uniq 1",
+    "*** Thorismund the Master Smith has an invalid host_order 4 (lnr 39, myland 1, myfort 1, lab 1, sneaking 0)"
+   ],
+   "after": {
+    "turn": 80,
+    "legendary_n": 3,
+    "legendary": [
+     748,
+     1076,
+     -1
+    ],
+    "levels": {
+     "conjuration": 8,
+     "alteration": 8,
+     "evocation": 8,
+     "construction": 8,
+     "enchantment": 7,
+     "thaumaturgy": 6,
+     "blood": 0
+    },
+    "progress": {
+     "conjuration": 0,
+     "alteration": 0,
+     "evocation": 1040,
+     "construction": 600,
+     "enchantment": 1049,
+     "thaumaturgy": 0,
+     "blood": 0
+    },
+    "queue": [],
+    "messages": [
+     "Research in Enchantment is completed\n\nEnchantment has been researched to level 7.\nNothing next in research queue."
+    ]
+   },
+   "new_spells": [
+    1215,
+    1216,
+    1217,
+    1218,
+    1219,
+    1220,
+    1221,
+    1222,
+    1223,
+    1224,
+    1225,
+    1226,
+    1227,
+    1228,
+    1229,
+    1230,
+    1231,
+    1232,
+    1233,
+    1234,
+    1235,
+    1236,
+    1237,
+    1238,
+    1239,
+    1462,
+    1463
+   ],
+   "patches": [
+    "{'kind': 'research_queue', 'target': 'nation', 'changes': {'0': [-1, 1245]}}"
+   ]
+  }
+ ]
+}

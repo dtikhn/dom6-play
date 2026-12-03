@@ -1,0 +1,1153 @@
+{
+ "results": [
+  {
+   "from": 3,
+   "to": 2,
+   "via": [
+    7
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 6,
+   "now": 2,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 8,
+   "via": [
+    1,
+    9
+   ],
+   "points": 16,
+   "enemy": [
+    1
+   ],
+   "cnr": 20,
+   "now": 8,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 10,
+   "via": [
+    7
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 24,
+   "now": 10,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 14,
+   "via": [
+    7,
+    11
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 32,
+   "now": 14,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "via": [
+    9
+   ],
+   "points": 16,
+   "enemy": [
+    15
+   ],
+   "cnr": 54,
+   "now": 3,
+   "arrived": false
+  },
+  {
+   "from": 3,
+   "to": 22,
+   "via": [
+    11
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 62,
+   "now": 22,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 23,
+   "via": [
+    9,
+    11
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 115,
+   "now": 23,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 2,
+   "via": [
+    7
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 7,
+   "now": 2,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "via": [
+    2
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 30,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "via": [
+    2
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 21,
+   "now": 7,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "via": [
+    2
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 50,
+   "now": 10,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 12,
+   "via": [
+    6,
+    16
+   ],
+   "points": 16,
+   "enemy": [
+    16
+   ],
+   "cnr": 55,
+   "now": 12,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 25,
+   "via": [
+    16
+   ],
+   "points": 16,
+   "enemy": [
+    25,
+    16
+   ],
+   "cnr": 72,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 27,
+   "via": [
+    16
+   ],
+   "points": 16,
+   "enemy": [
+    27,
+    16
+   ],
+   "cnr": 129,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 7,
+   "via": [
+    2
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 28,
+   "now": 7,
+   "arrived": true
+  },
+  {
+   "from": 8,
+   "to": 3,
+   "via": [
+    1,
+    9
+   ],
+   "points": 14,
+   "enemy": [
+    1
+   ],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 3,
+   "via": [
+    1,
+    9
+   ],
+   "points": 16,
+   "enemy": [
+    1
+   ],
+   "cnr": 93,
+   "now": 3,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 3,
+   "via": [
+    7
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 101,
+   "now": 3,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 5,
+   "via": [
+    2
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 118,
+   "now": 5,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 1,
+   "via": [
+    8
+   ],
+   "points": 14,
+   "enemy": [
+    1
+   ],
+   "cnr": 40,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 1,
+   "via": [
+    8
+   ],
+   "points": 16,
+   "enemy": [
+    1
+   ],
+   "cnr": 11,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 5,
+   "via": [
+    6,
+    16
+   ],
+   "points": 16,
+   "enemy": [
+    16
+   ],
+   "cnr": 120,
+   "now": 5,
+   "arrived": true
+  },
+  {
+   "from": 23,
+   "to": 1,
+   "via": [
+    9
+   ],
+   "points": 18,
+   "enemy": [
+    1
+   ],
+   "cnr": 107,
+   "now": 23,
+   "arrived": false
+  },
+  {
+   "from": 26,
+   "to": 8,
+   "via": [
+    17
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 97,
+   "now": 8,
+   "arrived": true
+  },
+  {
+   "from": 32,
+   "to": 11,
+   "via": [
+    22
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 105,
+   "now": 11,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 8,
+   "via": [
+    1,
+    9
+   ],
+   "points": 18,
+   "enemy": [
+    1
+   ],
+   "cnr": 7,
+   "now": 8,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "via": [
+    2
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 30,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "via": [
+    2
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 28,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 6,
+   "via": [
+    12
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 6,
+   "via": [
+    12
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 93,
+   "now": 6,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 11,
+   "via": [
+    7,
+    14
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 101,
+   "now": 11,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 20,
+   "via": [
+    19
+   ],
+   "points": 16,
+   "enemy": [
+    20,
+    19
+   ],
+   "cnr": 118,
+   "now": 10,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 5,
+   "via": [
+    6,
+    16
+   ],
+   "points": 14,
+   "enemy": [
+    16
+   ],
+   "cnr": 40,
+   "now": 5,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 9,
+   "via": [
+    8
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 11,
+   "now": 9,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 17,
+   "via": [
+    8,
+    18
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 120,
+   "now": 17,
+   "arrived": true
+  },
+  {
+   "from": 23,
+   "to": 3,
+   "via": [
+    9,
+    11
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 107,
+   "now": 3,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 9,
+   "via": [
+    15,
+    23
+   ],
+   "points": 16,
+   "enemy": [
+    15
+   ],
+   "cnr": 97,
+   "now": 9,
+   "arrived": true
+  },
+  {
+   "from": 32,
+   "to": 14,
+   "via": [
+    22
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 105,
+   "now": 14,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 10,
+   "via": [
+    7
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 7,
+   "now": 10,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 12,
+   "via": [
+    6,
+    16
+   ],
+   "points": 14,
+   "enemy": [
+    16
+   ],
+   "cnr": 30,
+   "now": 12,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 12,
+   "via": [
+    6,
+    16
+   ],
+   "points": 18,
+   "enemy": [
+    16
+   ],
+   "cnr": 28,
+   "now": 12,
+   "arrived": true
+  },
+  {
+   "from": 8,
+   "to": 11,
+   "via": [
+    9
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 11,
+   "via": [
+    9
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 93,
+   "now": 11,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 22,
+   "via": [
+    14
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 101,
+   "now": 22,
+   "arrived": true
+  },
+  {
+   "from": 10,
+   "to": 28,
+   "via": [
+    19
+   ],
+   "points": 16,
+   "enemy": [
+    28,
+    19
+   ],
+   "cnr": 118,
+   "now": 10,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 9,
+   "via": [
+    8
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 40,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 26,
+   "via": [
+    18,
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    25
+   ],
+   "cnr": 11,
+   "now": 26,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 27,
+   "via": [
+    16,
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    27,
+    16,
+    25
+   ],
+   "cnr": 120,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 23,
+   "to": 7,
+   "via": [
+    11
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 107,
+   "now": 7,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 11,
+   "via": [
+    23
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 97,
+   "now": 11,
+   "arrived": true
+  },
+  {
+   "from": 32,
+   "to": 23,
+   "via": [
+    22,
+    29
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 105,
+   "now": 23,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 14,
+   "via": [
+    7,
+    11
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 7,
+   "now": 14,
+   "arrived": true
+  },
+  {
+   "from": 5,
+   "to": 25,
+   "via": [
+    16
+   ],
+   "points": 14,
+   "enemy": [
+    25,
+    16
+   ],
+   "cnr": 30,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 25,
+   "via": [
+    16
+   ],
+   "points": 18,
+   "enemy": [
+    25,
+    16
+   ],
+   "cnr": 28,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 16,
+   "via": [
+    12
+   ],
+   "points": 14,
+   "enemy": [
+    16
+   ],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 16,
+   "via": [
+    12
+   ],
+   "points": 16,
+   "enemy": [
+    16
+   ],
+   "cnr": 93,
+   "now": null,
+   "arrived": false
+  },
+  {
+   "from": 10,
+   "to": 30,
+   "via": [
+    19
+   ],
+   "points": 16,
+   "enemy": [
+    30,
+    19
+   ],
+   "cnr": 101,
+   "now": 10,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 17,
+   "via": [
+    8,
+    18
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 40,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 35,
+   "via": [
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    35,
+    25
+   ],
+   "cnr": 11,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 23,
+   "to": 8,
+   "via": [
+    9
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 107,
+   "now": 8,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 12,
+   "via": [
+    18,
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    25
+   ],
+   "cnr": 97,
+   "now": 12,
+   "arrived": true
+  },
+  {
+   "from": 32,
+   "to": 30,
+   "via": [
+    37
+   ],
+   "points": 18,
+   "enemy": [
+    30,
+    37
+   ],
+   "cnr": 105,
+   "now": 32,
+   "arrived": false
+  },
+  {
+   "from": 3,
+   "to": 15,
+   "via": [
+    9
+   ],
+   "points": 18,
+   "enemy": [
+    15
+   ],
+   "cnr": 7,
+   "now": 3,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 27,
+   "via": [
+    16
+   ],
+   "points": 14,
+   "enemy": [
+    27,
+    16
+   ],
+   "cnr": 30,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 5,
+   "to": 27,
+   "via": [
+    16
+   ],
+   "points": 18,
+   "enemy": [
+    27,
+    16
+   ],
+   "cnr": 28,
+   "now": 5,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 23,
+   "via": [
+    9
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 23,
+   "via": [
+    9
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 93,
+   "now": 23,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 26,
+   "via": [
+    18,
+    25
+   ],
+   "points": 14,
+   "enemy": [
+    25
+   ],
+   "cnr": 40,
+   "now": 26,
+   "arrived": true
+  },
+  {
+   "from": 23,
+   "to": 14,
+   "via": [
+    11,
+    22
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 107,
+   "now": 14,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 16,
+   "via": [
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    16,
+    25
+   ],
+   "cnr": 97,
+   "now": 26,
+   "arrived": false
+  },
+  {
+   "from": 32,
+   "to": 44,
+   "via": [
+    37,
+    39
+   ],
+   "points": 18,
+   "enemy": [
+    44,
+    37,
+    39
+   ],
+   "cnr": 105,
+   "now": 32,
+   "arrived": false
+  },
+  {
+   "from": 3,
+   "to": 22,
+   "via": [
+    11
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 7,
+   "now": 22,
+   "arrived": true
+  },
+  {
+   "from": 8,
+   "to": 25,
+   "via": [
+    12
+   ],
+   "points": 14,
+   "enemy": [
+    25
+   ],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 25,
+   "via": [
+    12
+   ],
+   "points": 16,
+   "enemy": [
+    25
+   ],
+   "cnr": 93,
+   "now": null,
+   "arrived": false
+  },
+  {
+   "from": 12,
+   "to": 27,
+   "via": [
+    16,
+    25
+   ],
+   "points": 14,
+   "enemy": [
+    27,
+    16,
+    25
+   ],
+   "cnr": 40,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 23,
+   "to": 17,
+   "via": [
+    15,
+    26
+   ],
+   "points": 18,
+   "enemy": [
+    15
+   ],
+   "cnr": 107,
+   "now": 17,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 22,
+   "via": [
+    23
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 97,
+   "now": 22,
+   "arrived": true
+  },
+  {
+   "from": 3,
+   "to": 23,
+   "via": [
+    9,
+    11
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 7,
+   "now": 23,
+   "arrived": true
+  },
+  {
+   "from": 8,
+   "to": 26,
+   "via": [
+    17
+   ],
+   "points": 14,
+   "enemy": [],
+   "cnr": 134,
+   "now": 8,
+   "arrived": false
+  },
+  {
+   "from": 8,
+   "to": 26,
+   "via": [
+    17
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 93,
+   "now": 26,
+   "arrived": true
+  },
+  {
+   "from": 12,
+   "to": 35,
+   "via": [
+    25
+   ],
+   "points": 14,
+   "enemy": [
+    35,
+    25
+   ],
+   "cnr": 40,
+   "now": 12,
+   "arrived": false
+  },
+  {
+   "from": 23,
+   "to": 18,
+   "via": [
+    26
+   ],
+   "points": 18,
+   "enemy": [],
+   "cnr": 107,
+   "now": 18,
+   "arrived": true
+  },
+  {
+   "from": 26,
+   "to": 27,
+   "via": [
+    25
+   ],
+   "points": 16,
+   "enemy": [
+    27,
+    25
+   ],
+   "cnr": 97,
+   "now": 26,
+   "arrived": false
+  },
+  {
+   "from": 23,
+   "to": 21,
+   "via": [
+    22
+   ],
+   "points": 18,
+   "enemy": [
+    21
+   ],
+   "cnr": 107,
+   "now": 23,
+   "arrived": false
+  },
+  {
+   "from": 26,
+   "to": 29,
+   "via": [
+    23
+   ],
+   "points": 16,
+   "enemy": [],
+   "cnr": 97,
+   "now": 29,
+   "arrived": true
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "_doc": "Site recruits checked against the host (RE_LOG E33): value true = accepted in a province with the site, false = listed for the site in the data tables but thrown out. Built by tools/build_poptype_recruits.py.",
+ "entries": [
+  {
+   "key": "site:573:unit:1066",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "site": "Merman Village",
+   "unit": "Merman",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ]
+  },
+  {
+   "key": "site:573:unit:1068",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "site": "Merman Village",
+   "unit": "Merman Captain",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ]
+  },
+  {
+   "key": "site:574:unit:1292",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "site": "Turtle Village",
+   "unit": "Turtle Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 20 Troll Woods"
+   ]
+  },
+  {
+   "key": "site:691:unit:478",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "site": "Sages Guild",
+   "unit": "Sage",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 8 Nifel"
+   ]
+  },
+  {
+   "key": "site:874:unit:450",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "site": "Horses Vale",
+   "unit": "Horse Brother",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 23 Phalicia"
+   ]
+  },
+  {
+   "key": "site:874:unit:451",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "site": "Horses Vale",
+   "unit": "Horse Brother",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 23 Phalicia"
+   ]
+  },
+  {
+   "key": "site:1258:unit:206",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "site": "Shambler Reef",
+   "unit": "Shambler",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor"
+   ]
+  },
+  {
+   "key": "site:1258:unit:207",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "site": "Shambler Reef",
+   "unit": "Shambler Chief",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor"
+   ]
+  },
+  {
+   "key": "site:573:unit:1065",
+   "value": false,
+   "evidence": "confirmed",
+   "site": "Merman Village",
+   "unit": "Merman",
+   "source": "RE_LOG E33: in the site data, but the host took unit 1066 of the same name there instead",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ]
+  },
+  {
+   "key": "site:573:unit:1067",
+   "value": false,
+   "evidence": "confirmed",
+   "site": "Merman Village",
+   "unit": "Merman Captain",
+   "source": "RE_LOG E33: in the site data, but the host took unit 1068 of the same name there instead",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ]
+  }
+ ]
+}

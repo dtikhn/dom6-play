@@ -1,0 +1,47 @@
+# hellenika2 (dom_adapter plan 21): a replay of the Hellenika game from its turn 1 (same map, start positions,
+# thrones, province names and pretenders; made by dom_adapter tools/replay_game.py from runs/hellenika/turns/t001,
+# with the known-spell numbers moved to the current Hellenika file). You play U; two LLM seats play Makedon and
+# Karanaac; the game's AI plays Knoss (180), Subartu (23) and Nephelococcygia (222).
+# The seats are not told which of their two non-AI rivals is the person and which the LLM (roster = "masked", design
+# notes designs/*_h2).
+# Run: domplay run --game hellenika2 --host headless
+[game]
+name = "hellenika2"
+save_dir = "C:/Users/dt-hu/AppData/Roaming/Dominions6/savedgames"
+mods = ["Hellenika_v3_00.dm"]   # dom reads the mod's data; the seats get docs/MODS.md + prompts/mods/hellenika/rules.md
+roster = "masked"               # every seat is told which nations the game's AI plays; the others only as "an LLM agent or a person"
+horizon = "no fixed turn limit: the game is won with 10 of the 12 throne points (three level-2 and two level-3 thrones)"   # told to each seat every turn
+
+[[seats]]
+nation_file = "modnat_229"      # U
+controller = "gui"
+
+[[seats]]
+nation_file = "modnat_181"      # Makedon
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "hellenika"
+design = "designs/makedon_h2"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+message_screen = "off"           # no screening of messages
+
+[[seats]]
+nation_file = "modnat_226"      # Karanaac
+backend = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+persona = "prompts/persona/experimentator.md"
+national = "hellenika"
+design = "designs/karanaac_h2"
+allow_unconfirmed = true
+strip_unconfirmed = false
+max_tool_calls = 300
+study_tool_calls = 200
+turn_timeout = 7200
+message_screen = "off"           # no screening of messages

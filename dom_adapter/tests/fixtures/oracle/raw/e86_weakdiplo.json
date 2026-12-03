@@ -1,0 +1,543 @@
+{
+ "binding": {
+  "start": {
+   "unk5": {
+    "ftherlnd": "0x5a50",
+    "early_arcoscephale.trn": "0x5a50"
+   },
+   "12": {
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "early_arcoscephale": {
+    "turn": 23,
+    "relations": [
+     {
+      "nation": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "code": 14,
+      "state": "fought",
+      "fought": 14
+     }
+    ],
+    "diplomacy": []
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "relations": [
+     {
+      "nation": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "code": 14,
+      "state": "fought",
+      "fought": 14
+     }
+    ],
+    "diplomacy": []
+   }
+  },
+  "months": [
+   {
+    "month": "m1 propose",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x5a50",
+      "early_arcoscephale.trn": "0x5a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 34
+     },
+     "early_arcoscephale": {
+      "turn": 24,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": 14,
+        "state": "fought",
+        "fought": 14
+       }
+      ],
+      "diplomacy": []
+     },
+     "early_muspelheim": {
+      "turn": 24,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": 14,
+        "state": "fought",
+        "fought": 14
+       }
+      ],
+      "diplomacy": [
+       {
+        "kind": "diplomacy",
+        "text": "A herald has arrived from Arcoscephale.\n\n Let it be known that Gorgona, Goddess of Arcoscephale, Guide of Souls, the Watcher of the Gallows proposes peace and a"
+       }
+      ]
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = 14",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = 14",
+     "diplomsg, nap prop from 5 to 34",
+     " Let it be known that Gorgona, Goddess of Arcoscephale, Guide of Souls, the Watcher of the Gallows proposes peace and a non-aggression pact between our nations. As part of the deal, once Guide of Souls has ascended the people of Muspelheim will be remembered for this peace and treated favorably.'",
+     "  1 vs 34 in lnr 0 (castlemode 0) lsatt1 lsdef0 xvcr-1",
+     "initbattle lnr0 speclnr2 castlemode0 fort0 landowner34 highfarkillrit -1 (check=20552)",
+     "initbg squaresize: 5, batcastle 0, speclnr 2",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'Bekryde Warriors'",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '",
+     "warmatrix before:",
+     "spreadwartodis: Arcoscephale",
+     "spreadwartodis: Muspelheim",
+     "warmatrix after:"
+    ]
+   },
+   {
+    "month": "m2 accept",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x5a50",
+      "early_arcoscephale.trn": "0x5a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 34
+     },
+     "early_arcoscephale": {
+      "turn": 25,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": [
+       {
+        "kind": "diplomacy",
+        "text": "Our herald sent to Muspelheim has returned.\n\n The proposed peace and non-aggression pact between Arcoscephale and Muspelheim has been accepted.\n##EFF Non-aggres"
+       }
+      ]
+     },
+     "early_muspelheim": {
+      "turn": 25,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": []
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = 14",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = 14",
+     "remmsg: rem diplomsg from 5 to 34",
+     " The proposed peace and non-aggression pact between Arcoscephale and Muspelheim has been accepted.",
+     "##EFF Non-aggression pact with Muspelheim'",
+     "setwarlevel Muspelheim-Arcoscephale -> -13",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = -13",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = -13",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "important rider/mount died (War Horse (unr 40, hp 0, lnr 1))",
+     "Separate War Horse (unr 40, hp 0, lnr 1) from group (master Heavy Cavalry (unr 39, hp 10, lnr 1))",
+     "separated: War Horse (unr 40, hp 0, lnr 1)",
+     "expirebattleenches War Horse (unr 40, hp 0, lnr 1)",
+     "War Horse (unr 40, hp 0, lnr 1) died from disease",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'Bekryde Warriors'",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '",
+     "warmatrix before:",
+     "spreadwartodis: Arcoscephale",
+     "spreadwartodis: Muspelheim",
+     "warmatrix after:"
+    ]
+   },
+   {
+    "month": "m3 storm",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x5a50",
+      "early_arcoscephale.trn": "0x5a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 34
+     },
+     "early_arcoscephale": {
+      "turn": 26,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": []
+     },
+     "early_muspelheim": {
+      "turn": 26,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": []
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'Bekryde Warriors'",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '",
+     "warmatrix before:",
+     "spreadwartodis: Arcoscephale",
+     "spreadwartodis: Muspelheim",
+     "warmatrix after:"
+    ]
+   }
+  ]
+ },
+ "weak": {
+  "start": {
+   "unk5": {
+    "ftherlnd": "0x15a50",
+    "early_arcoscephale.trn": "0x15a50"
+   },
+   "12": {
+    "owner": 5,
+    "fort_owner": 34
+   },
+   "early_arcoscephale": {
+    "turn": 23,
+    "relations": [
+     {
+      "nation": {
+       "id": 34,
+       "name": "Muspelheim"
+      },
+      "code": 14,
+      "state": "fought",
+      "fought": 14
+     }
+    ],
+    "diplomacy": []
+   },
+   "early_muspelheim": {
+    "turn": 23,
+    "relations": [
+     {
+      "nation": {
+       "id": 5,
+       "name": "Arcoscephale"
+      },
+      "code": 14,
+      "state": "fought",
+      "fought": 14
+     }
+    ],
+    "diplomacy": []
+   }
+  },
+  "months": [
+   {
+    "month": "m1 propose",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x15a50",
+      "early_arcoscephale.trn": "0x15a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 34
+     },
+     "early_arcoscephale": {
+      "turn": 24,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": 14,
+        "state": "fought",
+        "fought": 14
+       }
+      ],
+      "diplomacy": []
+     },
+     "early_muspelheim": {
+      "turn": 24,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": 14,
+        "state": "fought",
+        "fought": 14
+       }
+      ],
+      "diplomacy": [
+       {
+        "kind": "diplomacy",
+        "text": "A herald has arrived from Arcoscephale.\n\n Let it be known that Gorgona, Goddess of Arcoscephale, Guide of Souls, the Watcher of the Gallows proposes peace and a"
+       }
+      ]
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = 14",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = 14",
+     "diplomsg, nap prop from 5 to 34",
+     " Let it be known that Gorgona, Goddess of Arcoscephale, Guide of Souls, the Watcher of the Gallows proposes peace and a non-aggression pact between our nations. As part of the deal, once  the Watcher of the Gallows has ascended the people of Muspelheim will be remembered for this peace and treated favorably.'",
+     "  1 vs 34 in lnr 0 (castlemode 0) lsatt1 lsdef0 xvcr-1",
+     "initbattle lnr0 speclnr26 castlemode0 fort0 landowner34 highfarkillrit -1 (check=36779)",
+     "initbg squaresize: 13, batcastle 0, speclnr 26",
+     "msg to 5: 'The entrance to the fortification in Vertlyn has been breached. We can storm the fort any time now.'",
+     "msg to 34: 'The entrance to the fortification in Vertlyn has been breached. The enemy might storm the fort any time now.'",
+     "msg to 5: 'There is a Giant Fortress located here. The Giant Fortress must be sieged and conquered if we are to take full control of this province. '",
+     "msg to 34: 'Bekryde Warriors'",
+     "msg to 34: 'There is a Castle located here. The Castle must be sieged and conquered if we are to take full control of this province. '",
+     "warmatrix before:",
+     "spreadwartodis: Arcoscephale",
+     "spreadwartodis: Muspelheim",
+     "warmatrix after:"
+    ]
+   },
+   {
+    "month": "m2 accept",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x15a50",
+      "early_arcoscephale.trn": "0x15a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 34
+     },
+     "early_arcoscephale": {
+      "turn": 25,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": [
+       {
+        "kind": "diplomacy",
+        "text": "Our herald sent to Muspelheim has returned.\n\n The proposed peace and non-aggression pact between Arcoscephale and Muspelheim has been accepted.\n##EFF Non-aggres"
+       }
+      ]
+     },
+     "early_muspelheim": {
+      "turn": 25,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": -13,
+        "state": "pact"
+       }
+      ],
+      "diplomacy": []
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = 14",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = 14",
+     "remmsg: rem diplomsg from 5 to 34",
+     " The proposed peace and non-aggression pact between Arcoscephale and Muspelheim has been accepted.",
+     "##EFF Non-aggression pact with Muspelheim'",
+     "setwarlevel Muspelheim-Arcoscephale -> -13",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = -13",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = -13",
+     "  0 vs 5 in lnr 20 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+     "initbattle lnr20 speclnr20 castlemode2 fort0 landowner5 highfarkillrit -1 (check=174441)",
+     "initbg squaresize: 69, batcastle 0, speclnr 20",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Foul Spawn, dist 13, evals 7",
+     "Removing flyatt order for 345 Soulless Warrior (1106 -1)",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Foul Spawn, dist 8, evals 6",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Foul Spawn, dist 12, evals 6",
+     "Removing flyatt order for 345 Soulless Warrior (1099 -1)",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Dark Vines, dist 30, evals 5",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Dark Vines, dist 32, evals 5",
+     "Removing flyatt order for 346 Soulless Warrior (1104 -1)",
+     "Get an order for Soulless Warrior, ord 0, (oldord 0)",
+     "receiveorder Soulless Warrior",
+     "Closest enemy (for Soulless Warrior, w 0) = Dark Vines, dist 18, evals 4",
+     "Removing flyatt order for 345 Soulless Warrior (1098 -1)"
+    ]
+   },
+   {
+    "month": "m3 storm",
+    "hosted": true,
+    "state": {
+     "unk5": {
+      "ftherlnd": "0x15a50",
+      "early_arcoscephale.trn": "0x15a50"
+     },
+     "12": {
+      "owner": 5,
+      "fort_owner": 5
+     },
+     "early_arcoscephale": {
+      "turn": 26,
+      "relations": [
+       {
+        "nation": {
+         "id": 34,
+         "name": "Muspelheim"
+        },
+        "code": 5,
+        "state": "fought",
+        "fought": 5
+       }
+      ],
+      "diplomacy": []
+     },
+     "early_muspelheim": {
+      "turn": 26,
+      "relations": [
+       {
+        "nation": {
+         "id": 5,
+         "name": "Arcoscephale"
+        },
+        "code": 5,
+        "state": "fought",
+        "fought": 5
+       }
+      ],
+      "diplomacy": []
+     }
+    },
+    "log": [
+     "get_warmatrix",
+     "get_lastdiplo",
+     "get_negdiplo",
+     "setwarlevel Arcoscephale-Muspelheim -> 5",
+     "spreadwarlevel 5-34",
+     "spreadwarlevel = 5",
+     "spreadwarlevel 34-5",
+     "spreadwarlevel = 5",
+     "  5 vs 34 in lnr 12 (castlemode 1) lsatt0 lsdef1 xvcr-1",
+     "initbattle lnr12 speclnr12 castlemode1 fort15 landowner5 highfarkillrit -1 (check=34708096)",
+     "initbg squaresize: 725, batcastle 15, speclnr 12",
+     "Creating castle defence for lnr12, p34, fort15, def10",
+     "loadbatmap: randomcastle (randomcastle) lnr 12, hfseed 0, planttrees 0",
+     "CreateCastleWalls",
+     "deploy Jotun Herse on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "deploy Jotun Hurler on castle wall",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 23, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 23, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 23, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 23, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 21, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 17, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 15, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 13, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 11, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 7, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 5, evals 26",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 2, evals 26",
+     "realbatmelee Jotun Warrior strikes Myrmidon with Spear (reach 1)",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 2, evals 26",
+     "realbatmelee Jotun Warrior strikes Myrmidon with Spear (reach 1)",
+     "realbatmelee Myrmidon strikes Jotun Warrior with Bronze Sword (reach 1)",
+     "realbatmelee Myrmidon strikes Jotun Warrior with Bronze Sword (reach 1)",
+     "realbatmelee Myrmidon strikes Jotun Warrior with Bronze Sword (reach 1)",
+     "Closest enemy (for Myrmidon, w 0) = Jotun Warrior, dist 1, evals 26"
+    ]
+   }
+  ]
+ }
+}

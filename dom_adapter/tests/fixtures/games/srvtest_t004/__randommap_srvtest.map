@@ -1,0 +1,168 @@
+--
+-- Random map file for Dominions 6
+--
+-- Illwinter Game Design
+-- www.illwinter.com
+--
+
+#dom2title __randommap_srvtest
+#imagefile __randommap_srvtest.d6m
+#mapsize 3584 2784
+#domversion 575
+#hwraparound
+-- defaultmapzoom is not used in Dominions 6, 5 or 4, but it is here if you want the map for Dominions 3
+#defaultmapzoom 0.249217
+
+#description "This is a randomly created map. It has 33 provinces and is 3584 x 2784 pixels large."
+
+#neighbour 1 4
+#neighbourspec 1 4 36
+#neighbour 1 5
+#neighbourspec 1 5 16
+#neighbour 1 8
+#neighbour 2 3
+#neighbour 2 6
+#neighbour 2 9
+#neighbourspec 2 9 2
+#neighbour 2 10
+#neighbour 3 4
+#neighbour 3 7
+#neighbour 3 10
+#neighbourspec 3 10 2
+#neighbour 3 12
+#neighbour 4 8
+#neighbour 4 12
+#neighbourspec 4 12 2
+#neighbour 4 13
+#neighbourspec 4 13 2
+#neighbour 5 8
+#neighbourspec 5 8 2
+#neighbour 5 11
+#neighbour 6 9
+#neighbour 6 11
+#neighbour 6 15
+#neighbour 7 10
+#neighbour 7 12
+#neighbour 8 11
+#neighbour 8 13
+#neighbour 9 10
+#neighbourspec 9 10 2
+#neighbour 9 14
+#neighbourspec 9 14 2
+#neighbour 9 15
+#neighbour 10 12
+#neighbour 10 14
+#neighbourspec 10 14 16
+#neighbour 11 13
+#neighbour 11 15
+#neighbour 11 16
+#neighbour 11 19
+#neighbour 12 13
+#neighbour 12 14
+#neighbourspec 12 14 2
+#neighbour 12 17
+#neighbourspec 12 17 2
+#neighbour 12 20
+#neighbour 13 16
+#neighbour 13 20
+#neighbour 14 15
+#neighbour 14 17
+#neighbour 14 18
+#neighbour 15 18
+#neighbour 15 19
+#neighbour 15 21
+#neighbour 16 19
+#neighbourspec 16 19 2
+#neighbour 16 20
+#neighbour 16 23
+#neighbourspec 16 23 2
+#neighbour 17 18
+#neighbour 17 20
+#neighbour 17 22
+#neighbour 17 25
+#neighbourspec 17 25 2
+#neighbour 18 21
+#neighbourspec 18 21 2
+#neighbour 18 22
+#neighbour 18 26
+#neighbourspec 18 26 16
+#neighbour 19 21
+#neighbour 19 23
+#neighbourspec 19 23 2
+#neighbour 19 24
+#neighbourspec 19 24 16
+#neighbour 19 29
+#neighbour 20 23
+#neighbour 20 25
+#neighbour 20 28
+#neighbour 21 26
+#neighbour 21 29
+#neighbourspec 21 29 36
+#neighbour 22 25
+#neighbour 22 26
+#neighbourspec 22 26 2
+#neighbour 22 27
+#neighbour 23 24
+#neighbour 23 28
+#neighbourspec 23 28 2
+#neighbour 23 31
+#neighbour 24 29
+#neighbourspec 24 29 2
+#neighbour 24 31
+#neighbour 25 27
+#neighbour 25 28
+#neighbour 25 32
+#neighbour 26 27
+#neighbourspec 26 27 2
+#neighbour 26 29
+#neighbour 26 30
+#neighbour 27 30
+#neighbourspec 27 30 2
+#neighbour 27 32
+#neighbour 27 33
+#neighbourspec 27 33 2
+#neighbour 28 31
+#neighbour 28 32
+#neighbourspec 28 32 33
+#neighbour 29 30
+#neighbour 29 31
+#neighbourspec 29 31 2
+#neighbour 30 33
+#neighbour 32 33
+#neighbourspec 32 33 2
+
+#terrain 1 8388617
+#terrain 2 9
+#terrain 3 8
+#terrain 4 8388616
+#terrain 5 9
+#terrain 6 4
+#terrain 7 5
+#terrain 8 9
+#terrain 9 8
+#terrain 10 8
+#terrain 11 6
+#terrain 12 10
+#terrain 13 8
+#terrain 14 8
+#terrain 15 4
+#terrain 16 8
+#terrain 17 8
+#terrain 18 8
+#terrain 19 8
+#terrain 20 2052
+#terrain 21 8388616
+#terrain 22 8
+#terrain 23 10
+#terrain 24 8
+#terrain 25 8
+#terrain 26 8
+#terrain 27 8
+#terrain 28 8388618
+#terrain 29 8388618
+#terrain 30 8
+#terrain 31 8
+#terrain 32 8388616
+#terrain 33 9
+
+

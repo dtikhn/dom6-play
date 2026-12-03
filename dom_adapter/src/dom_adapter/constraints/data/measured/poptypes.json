@@ -1,0 +1,1462 @@
+{
+ "_doc": "Independent recruits of a population type. key poptype:<id>:unit:<id> = the host accepted this unit in a province of that type (kind: the queue it must go to, troop or commander); poptype:<id>:complete = every unit id was tried there (RE_LOG E33, tools/oracle/exp_e33.py), so a unit that is not listed is refused. Entries from RE_LOG E29 were seen in dom_agent runs. Built by tools/build_poptype_recruits.py.",
+ "entries": [
+  {
+   "key": "poptype:25:unit:139",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Barbarians",
+   "unit": "Barbarian",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 4 Birman Highs",
+    "ea23 early_muspelheim province 26 Blackdale"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:25:unit:140",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Barbarians",
+   "unit": "Barbarian",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 4 Birman Highs",
+    "ea23 early_muspelheim province 26 Blackdale"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:25:unit:141",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Barbarians",
+   "unit": "Barbarian Chief",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 4 Birman Highs",
+    "ea23 early_muspelheim province 26 Blackdale"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:26:unit:136",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Horse Tribe",
+   "unit": "Horse Tribe Chief",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 16 Takregus"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:26:unit:137",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Horse Tribe",
+   "unit": "Horse Tribe Cavalry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 16 Takregus"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:29:unit:31",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Hvy Inf",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 32 Giant's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:29:unit:32",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Hvy Inf",
+   "unit": "Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 32 Giant's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:29:unit:40",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Hvy Inf",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 32 Giant's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:35:unit:34",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Slingers",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 27 Gold Mountains"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:35:unit:50",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Slingers",
+   "unit": "Slinger",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 27 Gold Mountains"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:36:unit:423",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Lizards",
+   "unit": "Lizard Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 41 Greendale"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:37:unit:125",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Woodsmen",
+   "unit": "Woodsman Blowpipe",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 20 Troll Woods",
+    "ea23 early_muspelheim province 10 Watronia"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:37:unit:126",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Woodsmen",
+   "unit": "Woodsman",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 20 Troll Woods",
+    "ea23 early_muspelheim province 10 Watronia"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:18",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:29",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Light Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:33",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:34",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:240",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Priest",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:39:unit:426",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "unit": "Scout",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:42:unit:354",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Amazon, Jade",
+   "unit": "Amazon",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 22 Oak Halls"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:42:unit:370",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Amazon, Jade",
+   "unit": "Jade Maiden",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 22 Oak Halls"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:48:unit:28",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Light Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:48:unit:30",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:48:unit:34",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:48:unit:38",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:48:unit:240",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Priest",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:50:unit:29",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Light Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 47 Silverham"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:50:unit:31",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 47 Silverham"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:50:unit:40",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 47 Silverham"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:51:unit:20",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "unit": "Heavy Cavalry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:51:unit:24",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "unit": "Light Cavalry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:51:unit:30",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:51:unit:46",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "unit": "Mounted Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:51:unit:240",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "unit": "Priest",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:54:unit:20",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Hvy Inf, Hvy Cavalry",
+   "unit": "Heavy Cavalry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 18 Behemoth's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:54:unit:38",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Hvy Inf, Hvy Cavalry",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 18 Behemoth's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:54:unit:46",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Hvy Inf, Hvy Cavalry",
+   "unit": "Mounted Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 18 Behemoth's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:54:unit:240",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Hvy Inf, Hvy Cavalry",
+   "unit": "Priest",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 18 Behemoth's Rest"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:59:unit:17",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range",
+    "van3 mid_ind province 18 Greendale"
+   ],
+   "in_provinces": "4 of 4"
+  },
+  {
+   "key": "poptype:59:unit:28",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Light Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range",
+    "van3 mid_ind province 18 Greendale"
+   ],
+   "in_provinces": "4 of 4"
+  },
+  {
+   "key": "poptype:59:unit:30",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range",
+    "van3 mid_ind province 18 Greendale"
+   ],
+   "in_provinces": "4 of 4"
+  },
+  {
+   "key": "poptype:59:unit:34",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range"
+   ],
+   "in_provinces": "3 of 4"
+  },
+  {
+   "key": "poptype:59:unit:240",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Priest",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range"
+   ],
+   "in_provinces": "3 of 4"
+  },
+  {
+   "key": "poptype:60:unit:18",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Militia",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 53 Agenor"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:60:unit:29",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Light Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 53 Agenor"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:60:unit:33",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "unit": "Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "van3 mid_ind province 53 Agenor"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:62:unit:1594",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Deer",
+   "unit": "Deer Tribe Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 17 Ard",
+    "ea23 early_muspelheim province 23 Phalicia"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:62:unit:1595",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Deer",
+   "unit": "Deer Tribe Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 17 Ard",
+    "ea23 early_muspelheim province 23 Phalicia"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:62:unit:1598",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Deer",
+   "unit": "Deer Tribe Shaman",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 23 Phalicia"
+   ],
+   "in_provinces": "1 of 2"
+  },
+  {
+   "key": "poptype:63:unit:174",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tritons",
+   "unit": "Triton",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 13 Nuptia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:63:unit:175",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tritons",
+   "unit": "Triton Guard",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 13 Nuptia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:63:unit:176",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tritons",
+   "unit": "Triton",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 13 Nuptia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:63:unit:406",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Tritons",
+   "unit": "Triton Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 13 Nuptia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:78:unit:123",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Wolf",
+   "unit": "Wolf Tribe Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 35 Scarce Hope Wastes",
+    "ea23 early_muspelheim province 11 Trencebor",
+    "van3 mid_ind province 33 Latien",
+    "van3 mid_ind province 40 Grey Barrier"
+   ],
+   "in_provinces": "4 of 4"
+  },
+  {
+   "key": "poptype:78:unit:124",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Wolf",
+   "unit": "Wolf Tribe Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 35 Scarce Hope Wastes",
+    "ea23 early_muspelheim province 11 Trencebor",
+    "van3 mid_ind province 33 Latien",
+    "van3 mid_ind province 40 Grey Barrier"
+   ],
+   "in_provinces": "4 of 4"
+  },
+  {
+   "key": "poptype:79:unit:1592",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Bear",
+   "unit": "Bear Tribe Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 33 Shamballac"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:79:unit:1593",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Bear",
+   "unit": "Bear Tribe Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 33 Shamballac"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:80:unit:1600",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Lion",
+   "unit": "Lion Tribe Warrior",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor",
+    "ea23 early_muspelheim province 9 High Woods"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:80:unit:1601",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Lion",
+   "unit": "Lion Tribe Archer",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor",
+    "ea23 early_muspelheim province 9 High Woods"
+   ],
+   "in_provinces": "2 of 2"
+  },
+  {
+   "key": "poptype:80:unit:1602",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Tribals, Lion",
+   "unit": "Lion Tribe Witch Doctor",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor"
+   ],
+   "in_provinces": "1 of 2"
+  },
+  {
+   "key": "poptype:95:unit:974",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Ichtyids with Shaman",
+   "unit": "Ichtyid",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 5 Cliffport"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:95:unit:2804",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Ichtyids with Shaman",
+   "unit": "Ichtyid Shaman",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 5 Cliffport"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:96:unit:2817",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bone Tribe",
+   "unit": "Bone Tribe Hunter",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 32 Dural Woods"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:96:unit:2818",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bone Tribe",
+   "unit": "Bone Tribe Beast Hunter",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 32 Dural Woods"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:96:unit:2819",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Bone Tribe",
+   "unit": "Bone Tribe Head Hunter",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 32 Dural Woods"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:99:unit:50",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hoplites",
+   "unit": "Slinger",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 7 Questria",
+    "ea23 early_muspelheim province 8 Nifel",
+    "ea23 early_muspelheim province 14 Norville"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:99:unit:3182",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hoplites",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 7 Questria",
+    "ea23 early_muspelheim province 8 Nifel",
+    "ea23 early_muspelheim province 14 Norville"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:99:unit:3183",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hoplites",
+   "unit": "Ekdromos",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 7 Questria",
+    "ea23 early_muspelheim province 8 Nifel",
+    "ea23 early_muspelheim province 14 Norville"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:99:unit:3184",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hoplites",
+   "unit": "Hoplite",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 7 Questria",
+    "ea23 early_muspelheim province 8 Nifel",
+    "ea23 early_muspelheim province 14 Norville"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:100:unit:50",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Inf",
+   "unit": "Slinger",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 21 Resting Heights",
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ],
+   "in_provinces": "2 of 3"
+  },
+  {
+   "key": "poptype:100:unit:3185",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Inf",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 21 Resting Heights",
+    "ea23 early_arcoscephale province 38 Genumia",
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:100:unit:3186",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Inf",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 21 Resting Heights",
+    "ea23 early_arcoscephale province 38 Genumia",
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ],
+   "in_provinces": "3 of 3"
+  },
+  {
+   "key": "poptype:102:unit:50",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Spear",
+   "unit": "Slinger",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 42 Estanophia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:102:unit:3186",
+   "value": true,
+   "kind": "commander",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Spear",
+   "unit": "Commander",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 42 Estanophia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:102:unit:3188",
+   "value": true,
+   "kind": "troop",
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Spear",
+   "unit": "Heavy Infantry",
+   "source": "RE_LOG E33 (host sweep)",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 42 Estanophia"
+   ],
+   "in_provinces": "1 of 1"
+  },
+  {
+   "key": "poptype:25:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Barbarians",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 4 Birman Highs",
+    "ea23 early_muspelheim province 26 Blackdale"
+   ]
+  },
+  {
+   "key": "poptype:26:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Horse Tribe",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 16 Takregus"
+   ]
+  },
+  {
+   "key": "poptype:27:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Hvy Inf",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 12 Vertlyn"
+   ]
+  },
+  {
+   "key": "poptype:35:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Slingers",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 27 Gold Mountains"
+   ]
+  },
+  {
+   "key": "poptype:36:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Lizards",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 41 Greendale"
+   ]
+  },
+  {
+   "key": "poptype:37:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Woodsmen",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 20 Troll Woods",
+    "ea23 early_muspelheim province 10 Watronia"
+   ]
+  },
+  {
+   "key": "poptype:39:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Militia, Archers, Lt Inf",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 30 Melma",
+    "ea23 early_arcoscephale province 31 Hubbarton"
+   ]
+  },
+  {
+   "key": "poptype:42:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Amazon, Jade",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 22 Oak Halls"
+   ]
+  },
+  {
+   "key": "poptype:48:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Hvy Inf",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 39 Kishia",
+    "ea23 early_arcoscephale province 45 Sottera"
+   ]
+  },
+  {
+   "key": "poptype:51:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Cav, Hvy Cav",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 24 Palame"
+   ]
+  },
+  {
+   "key": "poptype:54:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Hvy Inf, Hvy Cavalry",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 18 Behemoth's Rest"
+   ]
+  },
+  {
+   "key": "poptype:59:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Militia, Lt Inf, Archers",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 19 Emain",
+    "ea23 early_arcoscephale province 44 Morn Woods",
+    "ea23 early_muspelheim province 6 Lost Canyon Range",
+    "van3 mid_ind province 18 Greendale"
+   ]
+  },
+  {
+   "key": "poptype:62:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Tribals, Deer",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 17 Ard",
+    "ea23 early_muspelheim province 23 Phalicia"
+   ]
+  },
+  {
+   "key": "poptype:63:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Tritons",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 13 Nuptia"
+   ]
+  },
+  {
+   "key": "poptype:78:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Tribals, Wolf",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 35 Scarce Hope Wastes",
+    "ea23 early_muspelheim province 11 Trencebor",
+    "van3 mid_ind province 33 Latien",
+    "van3 mid_ind province 40 Grey Barrier"
+   ]
+  },
+  {
+   "key": "poptype:79:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Tribals, Bear",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 33 Shamballac"
+   ]
+  },
+  {
+   "key": "poptype:80:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Tribals, Lion",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 2 Kolermegor",
+    "ea23 early_muspelheim province 9 High Woods"
+   ]
+  },
+  {
+   "key": "poptype:95:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Ichtyids with Shaman",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 5 Cliffport"
+   ]
+  },
+  {
+   "key": "poptype:96:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Bone Tribe",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 32 Dural Woods"
+   ]
+  },
+  {
+   "key": "poptype:99:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Bronze Hoplites",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_muspelheim province 7 Questria",
+    "ea23 early_muspelheim province 8 Nifel",
+    "ea23 early_muspelheim province 14 Norville"
+   ]
+  },
+  {
+   "key": "poptype:100:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Inf",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 21 Resting Heights",
+    "ea23 early_arcoscephale province 38 Genumia",
+    "ea23 early_muspelheim province 29 Kingdom of Dhara"
+   ]
+  },
+  {
+   "key": "poptype:102:complete",
+   "value": true,
+   "evidence": "confirmed",
+   "poptype": "Bronze Hvy Spear",
+   "source": "RE_LOG E33: every unit id queued in both queues; anything not listed was thrown out",
+   "date": "2026-11-12",
+   "exe": "6.37",
+   "seen": [
+    "ea23 early_arcoscephale province 42 Estanophia"
+   ]
+  }
+ ]
+}

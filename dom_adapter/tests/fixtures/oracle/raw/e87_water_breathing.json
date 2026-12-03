@@ -1,0 +1,200 @@
+{
+ "pills1": {
+  "items": [
+   351
+  ],
+  "before": {
+   "turn": 23,
+   "commander": 44,
+   "items": [
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    }
+   ],
+   "cardaces_by_province": {
+    "44": 40,
+    "31": 45,
+    "12": 40,
+    "38": 100
+   },
+   "battles": [
+    {
+     "p": 44,
+     "kind": "field"
+    },
+    {
+     "p": 28,
+     "kind": "field"
+    }
+   ]
+  },
+  "after": {
+   "turn": 24,
+   "commander": 44,
+   "items": [
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    }
+   ],
+   "cardaces_by_province": {
+    "44": 40,
+    "31": 62,
+    "12": 40,
+    "38": 100
+   },
+   "battles": []
+  },
+  "hosted": true,
+  "log": [
+   "*** Stentor the Myrmidon Champion has an invalid host_order 1 (lnr 44, myland 1, myfort 1, lab 0, sneaking 0)"
+  ]
+ },
+ "manual1": {
+  "items": [
+   364
+  ],
+  "before": {
+   "turn": 23,
+   "commander": 44,
+   "items": [
+    {
+     "id": 364,
+     "name": "Manual of Water Breathing"
+    }
+   ],
+   "cardaces_by_province": {
+    "44": 40,
+    "31": 45,
+    "12": 40,
+    "38": 100
+   },
+   "battles": [
+    {
+     "p": 44,
+     "kind": "field"
+    },
+    {
+     "p": 28,
+     "kind": "field"
+    }
+   ]
+  },
+  "after": {
+   "turn": 24,
+   "commander": null,
+   "items": [],
+   "cardaces_by_province": {
+    "31": 62,
+    "12": 40,
+    "38": 100
+   },
+   "battles": [
+    {
+     "p": 40,
+     "kind": "field"
+    }
+   ]
+  },
+  "hosted": true,
+  "log": [
+   "defender: landowner Azatoth the Shambler Chief (unr 3334, hp 22, lnr 40)",
+   "  5 vs 0 in lnr 40 (castlemode 2) lsatt0 lsdef0 xvcr-1",
+   "initbg squaresize: 257, batcastle 0, speclnr 40",
+   "tmpgems lnr 40",
+   "gemlong: do lnr 40 (act 0)",
+   "dobatl: 5 vs 0, hu 3374, hc 90, endcond 0, bgsize 100x50, inter 0, speclnr 40, activeplane 0, batmap ''",
+   "loadbatmap: random (random) lnr 40, hfseed 0, planttrees 0",
+   "deploybfterrain: lnr 40 (Dark Blue Sea), rand 6538, cold 0, death -2",
+   "expirebattleenches Cardaces (unr 53, hp -4, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 476, hp 0, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 477, hp -4, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 442, hp -10, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1109, hp -2, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1110, hp 0, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 470, hp -8, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 440, hp 0, lnr 40 [-1,-1])",
+   "expirebattleenches Shambler (unr 3338, hp -1, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1119, hp -1, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1117, hp -9, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 116, hp -10, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1122, hp -3, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1123, hp -3, lnr 40 [-1,-1])",
+   "expirebattleenches Atlantian Militia (unr 3371, hp -1, lnr 40 [-1,-1])",
+   "expirebattleenches Atlantian Militia (unr 3358, hp -10, lnr 40 [-1,-1])",
+   "expirebattleenches Atlantian Militia (unr 3355, hp -2, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1121, hp -11, lnr 40 [-1,-1])",
+   "expirebattleenches Atlantian Militia (unr 3372, hp -4, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1112, hp 0, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1108, hp -13, lnr 40 [-1,-1])",
+   "expirebattleenches Cardaces (unr 1114, hp 0, lnr 40 [-1,-1])"
+  ]
+ },
+ "pills2": {
+  "items": [
+   351,
+   351
+  ],
+  "before": {
+   "turn": 23,
+   "commander": 44,
+   "items": [
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    },
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    }
+   ],
+   "cardaces_by_province": {
+    "44": 40,
+    "31": 45,
+    "12": 40,
+    "38": 100
+   },
+   "battles": [
+    {
+     "p": 44,
+     "kind": "field"
+    },
+    {
+     "p": 28,
+     "kind": "field"
+    }
+   ]
+  },
+  "after": {
+   "turn": 24,
+   "commander": 44,
+   "items": [
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    },
+    {
+     "id": 351,
+     "name": "Pills of Water Breathing"
+    }
+   ],
+   "cardaces_by_province": {
+    "44": 40,
+    "31": 62,
+    "12": 40,
+    "38": 100
+   },
+   "battles": [
+    {
+     "p": 20,
+     "kind": "field"
+    }
+   ]
+  },
+  "hosted": true,
+  "log": [
+   "*** Stentor the Myrmidon Champion has an invalid host_order 1 (lnr 44, myland 1, myfort 1, lab 0, sneaking 0)"
+  ]
+ }
+}

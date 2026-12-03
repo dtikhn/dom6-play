@@ -1,0 +1,334 @@
+{
+ "_source": "foxgame (2026-11/12, MA, Ulm 60 and Marignon 61): the province-defence group of the battle summary in the turn file of the battle (unit id: count, commanders included); pd_shown is the PD in the previous turn's file (what a brief showed), pd_fought the PD in the battle turn's file (a PD raised in the turn fights at its new value); fort_type is the fort before the battle; a storm meets the wall defenders. RE_LOG E89.",
+ "cases": [
+  {
+   "turn": 99,
+   "province": 73,
+   "name": "Ulm",
+   "kind": "storm",
+   "nation": 60,
+   "pd_shown": 25,
+   "pd_fought": 25,
+   "fort_type": 4,
+   "poptype": 68,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "79": 48,
+    "114": 1,
+    "417": 48,
+    "748": 1
+   },
+   "total": 98
+  },
+  {
+   "turn": 96,
+   "province": 30,
+   "name": "Villia",
+   "kind": "storm",
+   "nation": 60,
+   "pd_shown": 15,
+   "pd_fought": 15,
+   "fort_type": 3,
+   "poptype": 30,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "79": 36,
+    "114": 1,
+    "417": 36,
+    "748": 1
+   },
+   "total": 74
+  },
+  {
+   "turn": 31,
+   "province": 52,
+   "name": "Black Forest",
+   "kind": "storm",
+   "nation": 60,
+   "pd_shown": 0,
+   "pd_fought": 0,
+   "fort_type": 1,
+   "poptype": 80,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "79": 12,
+    "114": 1,
+    "417": 12,
+    "748": 1
+   },
+   "total": 26
+  },
+  {
+   "turn": 39,
+   "province": 49,
+   "name": "Strongbay",
+   "kind": "storm",
+   "nation": 61,
+   "pd_shown": 0,
+   "pd_fought": 1,
+   "fort_type": 2,
+   "poptype": 32,
+   "underwater": false,
+   "enchantments": [
+    "Astral Window"
+   ],
+   "defenders": {
+    "149": 1,
+    "218": 32,
+    "220": 30,
+    "3010": 1
+   },
+   "total": 64
+  },
+  {
+   "turn": 74,
+   "province": 55,
+   "name": "Spring Spires",
+   "kind": "storm",
+   "nation": 61,
+   "pd_shown": 20,
+   "pd_fought": 20,
+   "fort_type": 3,
+   "poptype": 71,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "149": 1,
+    "218": 48,
+    "220": 45,
+    "3010": 1
+   },
+   "total": 95
+  },
+  {
+   "turn": 96,
+   "province": 31,
+   "name": "Faircliff",
+   "kind": "sneaker_found",
+   "nation": 61,
+   "pd_shown": 50,
+   "pd_fought": 50,
+   "fort_type": 3,
+   "poptype": 33,
+   "underwater": false,
+   "enchantments": [
+    "Mechanical Militia"
+   ],
+   "defenders": {
+    "148": 1,
+    "218": 50,
+    "219": 31,
+    "220": 31,
+    "221": 50,
+    "440": 1,
+    "532": 101,
+    "3232": 32
+   },
+   "total": 297
+  },
+  {
+   "turn": 101,
+   "province": 78,
+   "name": "Gennom",
+   "kind": "field",
+   "nation": 61,
+   "pd_shown": 1,
+   "pd_fought": 60,
+   "fort_type": 0,
+   "poptype": 72,
+   "underwater": true,
+   "enchantments": [
+    "Mechanical Militia"
+   ],
+   "defenders": {
+    "532": 121,
+    "1065": 120,
+    "1067": 2,
+    "3232": 42
+   },
+   "total": 285
+  },
+  {
+   "turn": 97,
+   "province": 26,
+   "name": "Alluvia",
+   "kind": "field",
+   "nation": 61,
+   "pd_shown": 20,
+   "pd_fought": 20,
+   "fort_type": 0,
+   "poptype": 63,
+   "underwater": true,
+   "enchantments": [
+    "Astral Projection",
+    "Mechanical Militia"
+   ],
+   "defenders": {
+    "174": 20,
+    "175": 6,
+    "176": 20,
+    "406": 2,
+    "532": 41,
+    "3232": 2
+   },
+   "total": 91
+  },
+  {
+   "turn": 93,
+   "province": 26,
+   "name": "Alluvia",
+   "kind": "field",
+   "nation": 60,
+   "pd_shown": 30,
+   "pd_fought": 30,
+   "fort_type": 0,
+   "poptype": 63,
+   "underwater": true,
+   "enchantments": [],
+   "defenders": {
+    "174": 30,
+    "175": 9,
+    "176": 30,
+    "406": 2
+   },
+   "total": 71
+  },
+  {
+   "turn": 94,
+   "province": 11,
+   "name": "White Water",
+   "kind": "sneaker_found",
+   "nation": 61,
+   "pd_shown": 20,
+   "pd_fought": 20,
+   "fort_type": 24,
+   "poptype": 63,
+   "underwater": true,
+   "enchantments": [
+    "Astral Window"
+   ],
+   "defenders": {
+    "174": 20,
+    "175": 6,
+    "176": 20,
+    "406": 2
+   },
+   "total": 48
+  },
+  {
+   "turn": 47,
+   "province": 65,
+   "name": "Range of Shadow",
+   "kind": "field",
+   "nation": 60,
+   "pd_shown": 25,
+   "pd_fought": 25,
+   "fort_type": 0,
+   "poptype": 79,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "67": 3,
+    "114": 1,
+    "417": 6,
+    "1592": 25,
+    "1593": 25,
+    "1597": 1
+   },
+   "total": 61
+  },
+  {
+   "turn": 98,
+   "province": 79,
+   "name": "Bonelands",
+   "kind": "field",
+   "nation": 60,
+   "pd_shown": 35,
+   "pd_fought": 35,
+   "fort_type": 3,
+   "poptype": 78,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "67": 17,
+    "79": 16,
+    "114": 1,
+    "417": 35,
+    "1974": 1
+   },
+   "total": 70
+  },
+  {
+   "turn": 95,
+   "province": 31,
+   "name": "Faircliff",
+   "kind": "field",
+   "nation": 61,
+   "pd_shown": 30,
+   "pd_fought": 50,
+   "fort_type": 3,
+   "poptype": 33,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "148": 1,
+    "218": 50,
+    "219": 31,
+    "220": 31,
+    "221": 50,
+    "440": 1
+   },
+   "total": 164
+  },
+  {
+   "turn": 71,
+   "province": 134,
+   "name": "Litho",
+   "kind": "field",
+   "nation": 61,
+   "pd_shown": 30,
+   "pd_fought": 30,
+   "fort_type": 0,
+   "poptype": 86,
+   "underwater": false,
+   "enchantments": [],
+   "defenders": {
+    "148": 1,
+    "218": 11,
+    "221": 11,
+    "1394": 45,
+    "1845": 1
+   },
+   "total": 69
+  },
+  {
+   "turn": 101,
+   "province": 129,
+   "name": "Gehennom",
+   "kind": "sneaker_found",
+   "nation": 61,
+   "pd_shown": 30,
+   "pd_fought": 50,
+   "fort_type": 2,
+   "poptype": 81,
+   "underwater": false,
+   "enchantments": [
+    "Mechanical Militia"
+   ],
+   "defenders": {
+    "148": 1,
+    "218": 50,
+    "219": 31,
+    "220": 31,
+    "221": 50,
+    "440": 1,
+    "532": 101,
+    "3232": 32
+   },
+   "total": 297
+  }
+ ]
+}

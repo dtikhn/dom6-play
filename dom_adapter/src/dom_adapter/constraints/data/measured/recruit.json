@@ -1,0 +1,31 @@
+{
+  "_doc": "Recruitment as the host carried it out (tools/oracle/exp_phase1.py hosts 'recruits', 'unrecruit', 'csc_legal' and the commander-point probes on van3 turn 21, RE_LOG E19). key 'phrase:<manual location phrase>' = the host enforces that location rule ('default' = no phrase: forts).",
+  "entries": [
+    {"key": "phrase:can only be recruited in the capital", "value": "enforced", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "recruits: Baculite queued in 33 (no fort) dropped; Mirror Guard, Soldier Priest, Baculite, Abbot Magus Supreme bought in the capital"},
+    {"key": "phrase:default", "value": "enforced", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "recruits: Abbot Sage (forts) queued in 32 (no fort) dropped; bought in the Palisades of 40"},
+    {"key": "phrase:can be recruited in non-fort provinces", "value": "enforced", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "recruits: Bishop Vicomte queued in the capital dropped; unrecruit: Viceroy Primate queued in the Palisades of 40 not bought; Cannibal Warlord bought in 53"},
+    {"key": "not_national", "value": "enforced", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "recruits: Ind's Baculite queued by Pythium in its capital dropped"},
+    {"key": "max_per_month", "value": "enforced", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "recruits: 5 Mirror Guards (max 3/month) queued, 3 bought"},
+    {"key": "commander_points:nonfort", "value": 1, "evidence": "confirmed", "date": "2026-11-08",
+     "source": "2 Cannibal Warlords (Rec 1) queued in 53: 1 bought, 1 waits; a Cannibal Shaman Chief (Rec 2) in 33 bought on the second month: points accumulate for the queued commander"},
+    {"key": "commander_points:palisades", "value": ">=2", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "an Abbot Sage (Rec 2) bought in the Palisades of 40 the same month"},
+    {"key": "commander_points:capital", "value": ">=4", "evidence": "confirmed", "date": "2026-11-08",
+     "source": "an Abbot Magus Supreme (Rec 4) bought in the capital (Fortified City) the same month"},
+    {"key": "open:nonfort_dropped", "value": "settled by E27", "evidence": "confirmed", "date": "2026-11-10",
+     "source": "a Cannibal Shaman Chief (a mage) queued in 47/53 (no lab) was dropped, one in 33 (lab) waited: see mage_no_lab_dropped"},
+    {"key": "commander_points:palisades", "value": 1, "evidence": "confirmed", "date": "2026-11-10",
+     "source": "cc35 (E27): Palisades 61 and 40 gave 1 a month (land com_points_stored 1 after a month with a 2-point commander waiting); the E19 'bought the same month' Abbot Sage had 1 point stored already"},
+    {"key": "commander_points:citadel_capital", "value": 3, "evidence": "confirmed", "date": "2026-11-10",
+     "source": "cc35 (E27): Agartha's Citadel capital and T'ien Ch'i's capital gave 3 a month (Necromancer 4 and Celestial Master 4 arrived in month 2 with 3 stored)"},
+    {"key": "commander_points:stored", "value": "land com_points_stored", "evidence": "confirmed", "date": "2026-11-10",
+     "source": "cc35 (E27): the points left after the month's commanders carry over while a commander waits; 0 when the queue empties"},
+    {"key": "mage_no_lab_dropped", "value": "dropped", "evidence": "confirmed", "date": "2026-11-10",
+     "source": "E27 host probe on cc35 t28: an Attendant of the Dead (mage, Rec 2) queued in Palisades 8 (no lab) and a Spirit Master in Palisades 42 (no lab) were dropped ('illegal com ... liberal 0'); the same mage in Palisades 61 (lab) waited; a Gate Lord (no magic, Rec 2) in Palisades 12 (no lab) waited. Matches every cc35 and van3 case; a mage paid in full in its first month is bought without a lab (van3 Abbot Sage in 40)"}
+  ]
+}

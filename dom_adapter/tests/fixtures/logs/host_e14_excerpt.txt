@@ -1,0 +1,19 @@
+playturn: van3
+playturn: autohost 0 readypl 0 humanpl 0
+Host it
+Generating new turn
+Pythium's 2h file is too old
+msg to 56: 'Stale Turn
+Your 2h file was too old. You have not given any new orders this last turn.'
+Ind had an unexplainable increase of wealth (gold 300, gems 0, items 0) this turn. This could be caused by cheating.
+*** Peitevins the Cannibal Shaman Chief has an invalid host_order 1 (lnr 40, myland 1, myfort 1, lab 0, sneaking 0)
+eventlog turn 21: (A heatwave has struck the land) rare 2, lnr 16, code 0->0, uniq 1
+eventlog turn 21: (A trader vessel has arrived fr) rare -1, lnr 34, code 0->0, uniq 1
+eventlog turn 21: (Some of your followers were se) rare -1, lnr 36, code 0->0, uniq 1
+eventlog turn 21: (The tax collection went unexpe) rare -1, lnr 14, code 0->0, uniq 1
+eventlog turn 21: (A hurricane has struck the lan) rare 1, lnr 53, code 0->0, uniq 1
+eventlog turn 21: (Meddling with dark arts, your ) rare 1, lnr 40, code 0->0, uniq 1
+createfileheader: gname van3 realm -1 turn 22 turnfile 1
+createfileheader: gname van3 realm 56 turn 22 turnfile 1
+createfileheader: gname van3 realm 67 turn 22 turnfile 1
+hostack 1 (0 'van3')
